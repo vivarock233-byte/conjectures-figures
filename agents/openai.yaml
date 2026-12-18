@@ -1,4 +1,4 @@
 interface:
-  display_name: "Conjectures 科研制图"
-  short_description: "参考八章研究图和配套论文，绘制可编辑的科学示意图与数据图"
-  default_prompt: "请用 $conjectures-figures 根据我的数据选择版式，绘制可编辑的机制与证据组图。"
+  display_name: "Conjectures Figures"
+  short_description: "Create editable diagrams and publication figures from scientific data"
+  default_prompt: "Use $conjectures-figures to find a relevant layout and turn my data into an editable figure with a caption."

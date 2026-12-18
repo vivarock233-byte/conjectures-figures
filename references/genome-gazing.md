@@ -1,333 +1,329 @@
-# Genome Gazing · 八章配图索引
+# Genome Gazing · All 270 figure guides
 
-[官网首辑](https://conjectures.claude.com/genome-gazing) · [24 幅主图解读](theme-style.md) · [16 幅证据图选型](evidence-style.md) · [逐图参数](atlas.json) · [论文索引](chapters.md)
+Every entry below has its own visual walkthrough. Select a number to see how the panels work together and to find its supporting graphics. The source link opens the original entry. Titles are editorial summaries, and the original numbering has gaps.
 
-编号链接到原始条目。中文题名为归纳，版式为主图中面板字母的位置关系。每条都有主图与分享封面，表中另列独立证据图与实验图的文件数。标题中的“可能”保留了推断性质。
+[Source catalog](https://conjectures.claude.com/genome-gazing) · [How measurements were taken](web-standard.md) · [Paper guide](chapters.md)
 
-## 1　新核苷酸与遗传密码
+| Chapter | Entries | Evidence | Experimental | Scientific files |
+|---|---:|---:|---:|---:|
+| [1. New nucleotides and genetic codes](entries/01.md) | 44 | 116 | 0 | 160 |
+| [2. Nature's gene editors](entries/02.md) | 60 | 189 | 3 | 252 |
+| [3. Novelties and oddities in splicing](entries/03.md) | 43 | 114 | 0 | 157 |
+| [4. Extensions of the central dogma](entries/04.md) | 3 | 14 | 0 | 17 |
+| [5. Genome rearrangement and chromosome biology](entries/05.md) | 33 | 92 | 0 | 125 |
+| [6. Mobile DNA and gene transfer](entries/06.md) | 33 | 97 | 2 | 132 |
+| [7. Origins of cellular complexity](entries/07.md) | 33 | 90 | 1 | 124 |
+| [8. Animal and human biology](entries/08.md) | 21 | 54 | 0 | 75 |
+| Total | 270 | 766 | 6 | 1,042 |
 
-44 条，160 个科研图文件。
+Every entry has one main figure and one social preview. The preview is outside the scientific count. The 270 main diagrams, 766 evidence figures and six experimental files are listed individually in the chapter guides.
 
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#4](https://conjectures.claude.com/genome-gazing/4) | GAA 可能指定第 23 种氨基酸 | 上 1 下 2 | 4 | 0 |
-| [#72](https://conjectures.claude.com/genome-gazing/72) | 土壤病毒的五碱基解码 | 上 1 下 2 | 3 | 0 |
-| [#5](https://conjectures.claude.com/genome-gazing/5) | 赫氏艾米里藻的编码链标记 | 上 1 下 2 | 2 | 0 |
-| [#29](https://conjectures.claude.com/genome-gazing/29) | 带两个识别环的病毒 tRNA | 上 1 下 2 | 3 | 0 |
-| [#27](https://conjectures.claude.com/genome-gazing/27) | 同一噬菌体或同时替换 A 和 T | 上 1 下 2 | 2 | 0 |
-| [#28](https://conjectures.claude.com/genome-gazing/28) | 填埋场病毒可能大量替换腺嘌呤 | 上 1 下 2 | 2 | 0 |
-| [#30](https://conjectures.claude.com/genome-gazing/30) | 两种海洋原生生物的四联脯氨酸密码子 | 上 1 下 2 | 4 | 0 |
-| [#48](https://conjectures.claude.com/genome-gazing/48) | SR1 细菌可能借宿主翻译部分基因 | 上 1 下 2 | 2 | 0 |
-| [#20](https://conjectures.claude.com/genome-gazing/20) | 钩虾精巢内的多次终止读穿 | 上 1 下 2 | 1 | 0 |
-| [#63](https://conjectures.claude.com/genome-gazing/63) | D 环超长的细菌 tRNA | 上 1 下 2 | 3 | 0 |
-| [#66](https://conjectures.claude.com/genome-gazing/66) | 真菌线粒体或拆分 AGU 与 AGC | 上下双层 | 2 | 0 |
-| [#67](https://conjectures.claude.com/genome-gazing/67) | 缬氨酸 tRNA 可能跨过终止信号 | 上 1 下 2 | 3 | 0 |
-| [#74](https://conjectures.claude.com/genome-gazing/74) | 共生甲藻逆转座子的连续回移 | 上 1 下 2 | 3 | 0 |
-| [#81](https://conjectures.claude.com/genome-gazing/81) | 含 11–20 个 UAG 的细菌小基因 | 上 1 下 2 | 3 | 0 |
-| [#86](https://conjectures.claude.com/genome-gazing/86) | 海洋寄生甲藻的 UAG 后移码 | 上 1 下 2 | 4 | 0 |
-| [#89](https://conjectures.claude.com/genome-gazing/89) | 鼠妇线粒体或分开解读 UGU 和 UGC | 上 1 下 2 | 1 | 0 |
-| [#90](https://conjectures.claude.com/genome-gazing/90) | 噬菌体或以同义密码子安排 DNA 标记 | 上 1 下 2 | 3 | 0 |
-| [#11](https://conjectures.claude.com/genome-gazing/11) | 拟杆菌 RGATCY 位点的未知修饰 | 上 1 下 2 · 错位 | 1 | 0 |
-| [#109](https://conjectures.claude.com/genome-gazing/109) | 有孔虫或逐一感知氨酰 tRNA 短缺 | 上 1 下 2 | 3 | 0 |
-| [#42](https://conjectures.claude.com/genome-gazing/42) | 大型噬菌体的 CGGN 四联体 | 上 1 下 2 | 1 | 0 |
-| [#118](https://conjectures.claude.com/genome-gazing/118) | UAG 可能是四联密码子的开头 | 上 1 下 2 | 3 | 0 |
-| [#119](https://conjectures.claude.com/genome-gazing/119) | 耐格里阿米巴的间隔回文甲基化 | 上 1 下 2 | 3 | 0 |
-| [#121](https://conjectures.claude.com/genome-gazing/121) | 寄生蜂线粒体或以 CU 编码苏氨酸 | 上 1 下 2 | 4 | 0 |
-| [#126](https://conjectures.claude.com/genome-gazing/126) | 有尾噬菌体的基序特异修饰 | 上 1 下 2 | 4 | 0 |
-| [#127](https://conjectures.claude.com/genome-gazing/127) | AAA 和 AAG 或对应不同形式的赖氨酸 | 上 1 下 2 | 3 | 0 |
-| [#132](https://conjectures.claude.com/genome-gazing/132) | 湖泊巨型 DNA 元件或重分配 AUA | 上 1 下 2 | 3 | 0 |
-| [#165](https://conjectures.claude.com/genome-gazing/165) | 反义 RNA 或抑制异常 tRNA | 上 1 下 2 | 3 | 0 |
-| [#180](https://conjectures.claude.com/genome-gazing/180) | 泥炭细菌 ACA 位点的磺基丙氨酸候选 | 上 1 下 2 | 1 | 0 |
-| [#182](https://conjectures.claude.com/genome-gazing/182) | 淡水巨病毒或分阶段切换密码表 | 上 1 下 2 | 2 | 0 |
-| [#191](https://conjectures.claude.com/genome-gazing/191) | 丝状噬菌体样病毒或以 UCG 编码甘氨酸 | 左 1 右 2 | 1 | 0 |
-| [#193](https://conjectures.claude.com/genome-gazing/193) | 拟杆菌门部分基因或局部重编码 UGA | 上 1 下 2 | 4 | 0 |
-| [#199](https://conjectures.claude.com/genome-gazing/199) | 极小基因组古菌或以 CAG 编码谷氨酸 | 上 1 下 2 | 2 | 0 |
-| [#200](https://conjectures.claude.com/genome-gazing/200) | 病毒 tRNA 的第二段反密码子样序列 | 上 1 下 2 | 1 | 0 |
-| [#221](https://conjectures.claude.com/genome-gazing/221) | 单链极缺 G 的移动元件 | 上 1 下 2 | 4 | 0 |
-| [#222](https://conjectures.claude.com/genome-gazing/222) | SAR11 核糖体或跨越发夹插入 | 上 1 下 2 | 3 | 0 |
-| [#224](https://conjectures.claude.com/genome-gazing/224) | 单个线粒体基因或跨越约 50 个插入 | 上 1 下 2 | 4 | 0 |
-| [#246](https://conjectures.claude.com/genome-gazing/246) | 古菌硒代半胱氨酸插入或借助另一条 RNA | 上 1 下 2 | 2 | 0 |
-| [#255](https://conjectures.claude.com/genome-gazing/255) | 肠道 Gubaphage 的高密度胞嘧啶标记 | 上 1 下 2 | 4 | 0 |
-| [#256](https://conjectures.claude.com/genome-gazing/256) | 粉蚧核基因或帮助线粒体跨越移码 | 上 1 下 2 | 2 | 0 |
-| [#43](https://conjectures.claude.com/genome-gazing/43) | 肠道梭菌的四联甘氨酸候选 | 上 1 下 2 | 1 | 0 |
-| [#265](https://conjectures.claude.com/genome-gazing/265) | AGG 可能成为噬菌体起始密码子 | 上 1 下 2 | 4 | 0 |
-| [#280](https://conjectures.claude.com/genome-gazing/280) | 细菌或借 PurZ 同源酶参与防御 | 上 1 下 2 | 4 | 0 |
-| [#291](https://conjectures.claude.com/genome-gazing/291) | 肠道梭菌可能将 UAG 改读为谷氨酸 | 上 1 下 2 | 1 | 0 |
-| [#302](https://conjectures.claude.com/genome-gazing/302) | 黏细菌 UUA 或成为第四种终止信号 | 上 1 下 2 | 3 | 0 |
+## [1. New nucleotides and genetic codes](entries/01.md)
 
-## 2　自然界的基因编辑机制
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#4](entries/01.md#entry-4) | GAA could specify a 23rd amino acid in soil bacteria | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/4) |
+| [#72](entries/01.md#entry-72) | Soil viruses may read UUACC as a single codon | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/72) |
+| [#5](entries/01.md#entry-5) | A possible DNA modification on the coding strand of Emiliania huxleyi | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/5) |
+| [#29](entries/01.md#entry-29) | A viral tRNA with two potential codon recognition loops | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/29) |
+| [#27](entries/01.md#entry-27) | Both A and T may have modified counterparts in one phage genome | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/27) |
+| [#28](entries/01.md#entry-28) | A landfill virus may replace adenine extensively in its genome | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/28) |
+| [#30](entries/01.md#entry-30) | Possible four-base proline codons in the mitochondria of two marine protists | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/30) |
+| [#48](entries/01.md#entry-48) | SR1 bacteria may rely on their hosts to translate certain genes | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/48) |
+| [#20](entries/01.md#entry-20) | Evidence for repeated stop codon readthrough in amphipod testes | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/20) |
+| [#63](entries/01.md#entry-63) | Unusually long D loops in bacterial tRNAs | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/63) |
+| [#66](entries/01.md#entry-66) | Fungal mitochondria may assign different amino acids to AGU and AGC | Stacked pair | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/66) |
+| [#67](entries/01.md#entry-67) | A mitochondrial valine tRNA may skip past stop signals | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/67) |
+| [#74](entries/01.md#entry-74) | Possible repeated backward frameshifts in a symbiotic dinoflagellate retrotransposon | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/74) |
+| [#81](entries/01.md#entry-81) | Short bacterial genes with 11–20 in-frame UAG codons | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/81) |
+| [#86](entries/01.md#entry-86) | A possible frameshift after UAG in marine parasitic dinoflagellates | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/86) |
+| [#89](entries/01.md#entry-89) | Woodlouse mitochondria may interpret UGU and UGC differently | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/89) |
+| [#90](entries/01.md#entry-90) | Synonymous codon choice may determine the spacing of phage DNA modifications | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/90) |
+| [#11](entries/01.md#entry-11) | An unidentified candidate modification at Bacteroides RGATCY sites | Offset lower pair | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/11) |
+| [#109](entries/01.md#entry-109) | Foraminifera may sense shortages of individual charged tRNAs | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/109) |
+| [#42](entries/01.md#entry-42) | Large phages may read CGGN as a four-base codon | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/42) |
+| [#118](entries/01.md#entry-118) | UAG may begin a four-base codon in viral capsid genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/118) |
+| [#119](entries/01.md#entry-119) | Methylation at spaced palindromic DNA motifs in Naegleria | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/119) |
+| [#121](entries/01.md#entry-121) | Parasitoid wasp mitochondria may read CU alone as threonine | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/121) |
+| [#126](entries/01.md#entry-126) | Tailed phages may modify DNA at distinct sequence motifs | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/126) |
+| [#127](entries/01.md#entry-127) | AAA and AAG may specify chemically distinct forms of lysine | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/127) |
+| [#132](entries/01.md#entry-132) | A giant DNA element from a lake may reassign AUA to leucine | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/132) |
+| [#165](entries/01.md#entry-165) | Antisense RNAs may suppress atypical tRNAs in bacteria | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/165) |
+| [#180](entries/01.md#entry-180) | A candidate cysteate residue at an ACA codon in peat bacteria | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/180) |
+| [#182](entries/01.md#entry-182) | A freshwater giant virus may switch genetic codes during infection | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/182) |
+| [#191](entries/01.md#entry-191) | A filamentous phage relative may read UCG as glycine | Tall left panel | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/191) |
+| [#193](entries/01.md#entry-193) | Some Bacteroidota genes may locally reassign UGA to glycine | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/193) |
+| [#199](entries/01.md#entry-199) | Archaea with tiny genomes may use CAG for glutamate | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/199) |
+| [#200](entries/01.md#entry-200) | A second anticodon-like sequence in a viral tRNA hairpin | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/200) |
+| [#221](entries/01.md#entry-221) | Mobile DNA elements with one strand almost devoid of guanine | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/221) |
+| [#222](entries/01.md#entry-222) | SAR11 ribosomes may bypass hairpin insertions during translation | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/222) |
+| [#224](entries/01.md#entry-224) | Ribosomes may bypass as many as 50 insertions in one mitochondrial gene | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/224) |
+| [#246](entries/01.md#entry-246) | A separate RNA may help archaea incorporate selenocysteine | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/246) |
+| [#255](entries/01.md#entry-255) | Signs of widespread cytosine modification in gut Gubaphages | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/255) |
+| [#256](entries/01.md#entry-256) | Nuclear genes may help mealybug mitochondria translate across frameshifts | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/256) |
+| [#43](entries/01.md#entry-43) | Possible four-base glycine codons in gut Clostridia | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/43) |
+| [#265](entries/01.md#entry-265) | Phages may initiate translation at AGG codons | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/265) |
+| [#280](entries/01.md#entry-280) | Bacterial relatives of PurZ may contribute to defense | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/280) |
+| [#291](entries/01.md#entry-291) | Gut Clostridia may translate UAG as glutamate | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/291) |
+| [#302](entries/01.md#entry-302) | A possible fourth stop signal at UUA in myxobacteria | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/302) |
 
-60 条，252 个科研图文件。
+## [2. Nature's gene editors](entries/02.md)
 
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#31](https://conjectures.claude.com/genome-gazing/31) | FRIDGE 短 RNA 引导的 DNA 切割 | 上 1 下 2 | 1 | 2 |
-| [#33](https://conjectures.claude.com/genome-gazing/33) | 石珊瑚的 Eco29kI 同源核酸酶 | 上 1 下 2 | 2 | 1 |
-| [#44](https://conjectures.claude.com/genome-gazing/44) | 巨病毒的锌指核酸酶样融合蛋白 | 上 1 下 2 | 4 | 0 |
-| [#7](https://conjectures.claude.com/genome-gazing/7) | 类 CRISPR 阵列或捕获整个基因 | 上 1 下 2 | 2 | 0 |
-| [#6](https://conjectures.claude.com/genome-gazing/6) | 噬菌体 Dam 类酶的短重复识别规则 | 上 1 下 2 | 3 | 0 |
-| [#37](https://conjectures.claude.com/genome-gazing/37) | 沃尔巴克氏体或影响昆虫 rRNA 基因遗传变异 | 上 1 下 2 | 5 | 0 |
-| [#51](https://conjectures.claude.com/genome-gazing/51) | GIY-YIG 核酸酶或每个重复识别两碱基 | 上 1 下 2 | 4 | 0 |
-| [#53](https://conjectures.claude.com/genome-gazing/53) | 褐藻的减数分裂交换定位 | 上 1 下 2 | 3 | 0 |
-| [#21](https://conjectures.claude.com/genome-gazing/21) | 基因岛锌指或分段识别插入点 | 上 1 下 2 | 4 | 0 |
-| [#56](https://conjectures.claude.com/genome-gazing/56) | 细菌重复蛋白或按三个密码子识别病毒基因 | 上 1 下 2 | 4 | 0 |
-| [#58](https://conjectures.claude.com/genome-gazing/58) | 古菌 Cas12f 的两条引导相关 RNA 或经剪接相连 | 上 1 下 2 | 2 | 0 |
-| [#18](https://conjectures.claude.com/genome-gazing/18) | 芝麻 L1 元件或把宿主 mRNA 复制进核糖体 DNA | 上 1 下 2 | 2 | 0 |
-| [#77](https://conjectures.claude.com/genome-gazing/77) | 被囊动物 Polinton 的反义基因片段库 | 上 1 下 2 | 4 | 0 |
-| [#82](https://conjectures.claude.com/genome-gazing/82) | TIGR-Tas 的两个识别半位点或重叠 | 上 1 下 2 | 2 | 0 |
-| [#84](https://conjectures.claude.com/genome-gazing/84) | 泥炭原生生物的线粒体 RNA 定位系统 | 上 1 下 2 | 3 | 0 |
-| [#23](https://conjectures.claude.com/genome-gazing/23) | 昆虫和共生菌的逐碱基识别蛋白 | 上 1 下 2 | 4 | 0 |
-| [#87](https://conjectures.claude.com/genome-gazing/87) | 蕉麻线粒体 DNA 变化或留下 RNA 编辑痕迹 | 上 1 下 2 | 2 | 0 |
-| [#98](https://conjectures.claude.com/genome-gazing/98) | 移动元件或借宿主 CRISPR 引导 DNA 修饰 | 上 1 下 2 | 3 | 0 |
-| [#105](https://conjectures.claude.com/genome-gazing/105) | 微囊藻或从翻译中的外源 RNA 获取间隔 | 上 1 下 2 | 4 | 0 |
-| [#59](https://conjectures.claude.com/genome-gazing/59) | DUF7487 重复或逐密码子识别邻近基因 | 上 1 下 2 | 4 | 0 |
-| [#108](https://conjectures.claude.com/genome-gazing/108) | 湖泊噬菌体可能把宿主片段编入蛋白 | 上 1 下 2 | 1 | 0 |
-| [#129](https://conjectures.claude.com/genome-gazing/129) | 质粒 Upf31 或在结合位点外固定距离修饰 DNA | 上 1 下 2 | 4 | 0 |
-| [#131](https://conjectures.claude.com/genome-gazing/131) | 黏膜细菌的 CRISPR 间隔可能来自动物宿主 | 上 1 下 2 | 3 | 0 |
-| [#133](https://conjectures.claude.com/genome-gazing/133) | 海洋移动基因或编码自己的插入偏好 | 上 1 下 2 | 4 | 0 |
-| [#134](https://conjectures.claude.com/genome-gazing/134) | 绿藻移动元件的末端外显子与插入基序 | 上 1 下 2 | 4 | 0 |
-| [#135](https://conjectures.claude.com/genome-gazing/135) | 昆虫 Helitron 转座酶对元件首端的识别 | 上 1 下 2 | 4 | 0 |
-| [#140](https://conjectures.claude.com/genome-gazing/140) | 逆转录酶与 Cas1 的融合体或整合完整基因 | 上 1 下 2 | 3 | 0 |
-| [#142](https://conjectures.claude.com/genome-gazing/142) | 寄生甲藻或沿用植物 PPR 识别规则 | 上 1 下 2 | 4 | 0 |
-| [#155](https://conjectures.claude.com/genome-gazing/155) | 甲藻细胞核可能保留原核型 Argonaute | 上 1 下 2 | 0 | 0 |
-| [#168](https://conjectures.claude.com/genome-gazing/168) | 海绵、海葵与猫鲨样本中的限制样切割 | 上 1 下 2 | 3 | 0 |
-| [#172](https://conjectures.claude.com/genome-gazing/172) | 质粒或借重排的Ⅱ类核酶启动接合 | 上 1 下 2 | 2 | 0 |
-| [#174](https://conjectures.claude.com/genome-gazing/174) | 珊瑚共生藻叶绿体的 G 到 C 编辑 | 上 1 下 2 | 3 | 0 |
-| [#178](https://conjectures.claude.com/genome-gazing/178) | 蛋白可能结合自身编码区内的回文 | 上 1 下 2 | 5 | 0 |
-| [#183](https://conjectures.claude.com/genome-gazing/183) | CRISPR 相关转座子或替换两端之间的 DNA | 上 1 下 2 | 3 | 0 |
-| [#184](https://conjectures.claude.com/genome-gazing/184) | 沼泽孔雀鱼 SINE 的成簇 A 到 G 变化 | 上 1 下 2 | 4 | 0 |
-| [#189](https://conjectures.claude.com/genome-gazing/189) | 噬菌体核酸酶基因内的阵列或可翻译 | 上 1 下 2 | 4 | 0 |
-| [#201](https://conjectures.claude.com/genome-gazing/201) | 古菌 TasR 可能识别空插入位点 | 上 1 下 2 | 1 | 0 |
-| [#218](https://conjectures.claude.com/genome-gazing/218) | 前噬菌体或借宿主Ⅲ型 CRISPR 识别近缘转录本 | 上 1 下 2 | 3 | 0 |
-| [#225](https://conjectures.claude.com/genome-gazing/225) | 黄杆菌解离酶或组装基因盒阵列 | 上 1 下 2 | 3 | 0 |
-| [#228](https://conjectures.claude.com/genome-gazing/228) | 带 σ54 样结构域的核酸酶与短重复长度 | 上 1 下 2 | 4 | 0 |
-| [#230](https://conjectures.claude.com/genome-gazing/230) | IS1380 元件或借自身 RNA 靠近 tRNA 基因 | 上 1 下 2 | 3 | 0 |
-| [#231](https://conjectures.claude.com/genome-gazing/231) | 蓝细菌 GUN4 感受器的末端替换 | 上 1 下 2 | 3 | 0 |
-| [#234](https://conjectures.claude.com/genome-gazing/234) | 肠道细菌双锌指阵列的病毒基因识别假说 | 上 1 下 2 | 3 | 0 |
-| [#238](https://conjectures.claude.com/genome-gazing/238) | Cas13a 家族或保留祖传 rRNA 引导序列 | 上 1 下 2 | 3 | 0 |
-| [#243](https://conjectures.claude.com/genome-gazing/243) | CRISPR 或记录 DRT2 产生的重复 DNA | 上 1 下 2 | 4 | 0 |
-| [#261](https://conjectures.claude.com/genome-gazing/261) | 两种海藻的高变 snoRNA 样引导分子 | 上 1 下 2 | 4 | 0 |
-| [#264](https://conjectures.claude.com/genome-gazing/264) | 噬菌体的孤立限制酶与自身位点缺失 | 上 1 下 2 | 4 | 0 |
-| [#272](https://conjectures.claude.com/genome-gazing/272) | 无阵列的分枝杆菌 CRISPR 或识别自身质粒 | 上 1 下 2 | 3 | 0 |
-| [#274](https://conjectures.claude.com/genome-gazing/274) | 酵母近缘真菌或驯化 Fanzor2 及引导 RNA | 上 1 下 2 | 2 | 0 |
-| [#276](https://conjectures.claude.com/genome-gazing/276) | VIPR 引导 RNA 或能连续配对三个位点 | 上 1 下 2 | 4 | 0 |
-| [#282](https://conjectures.claude.com/genome-gazing/282) | Cas12f 样融合蛋白或改用 GIY-YIG 催化 | 上 1 下 2 | 4 | 0 |
-| [#283](https://conjectures.claude.com/genome-gazing/283) | 天然 Fanzor 与修饰酶的融合 | 上 1 下 2 | 4 | 0 |
-| [#284](https://conjectures.claude.com/genome-gazing/284) | 古菌 TnpB 近缘蛋白或转向 RNA 底物 | 上 1 下 2 | 2 | 0 |
-| [#287](https://conjectures.claude.com/genome-gazing/287) | Cas9 所需的 tracrRNA 或内置于长重复 | 上 1 下 2 | 3 | 0 |
-| [#301](https://conjectures.claude.com/genome-gazing/301) | DUF6261 蛋白或识别上游串联重复 | 上 1 下 2 | 3 | 0 |
-| [#303](https://conjectures.claude.com/genome-gazing/303) | 一个移动元件或用多个 RNA 环识别不同位点 | 上 1 下 2 | 4 | 0 |
-| [#318](https://conjectures.claude.com/genome-gazing/318) | 海藻的一条转录本连接三类功能域 | 上 1 下 2 | 3 | 0 |
-| [#319](https://conjectures.claude.com/genome-gazing/319) | 动物转座酶或跨核小体两圈读取 DNA | 上 1 下 2 | 3 | 0 |
-| [#320](https://conjectures.claude.com/genome-gazing/320) | 拟杆菌门元件或用小蛋白与 RNA 替代引物酶 | 上 1 下 2 | 4 | 0 |
-| [#323](https://conjectures.claude.com/genome-gazing/323) | 硫酸盐还原菌的 CRISPR 与酪氨酸重组酶 | 上 1 下 2 | 2 | 0 |
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#31](entries/02.md#entry-31) | FRIDGE nucleases may use short RNAs to guide DNA cleavage | One above two | 1 | 2 | [Source](https://conjectures.claude.com/genome-gazing/31) |
+| [#33](entries/02.md#entry-33) | Some stony corals encode relatives of the Eco29kI nuclease | One above two | 2 | 1 | [Source](https://conjectures.claude.com/genome-gazing/33) |
+| [#44](entries/02.md#entry-44) | Zinc finger arrays fused to putative nucleases in giant viruses | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/44) |
+| [#7](entries/02.md#entry-7) | A CRISPR-like array may capture entire genes | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/7) |
+| [#6](entries/02.md#entry-6) | Short repeats may determine sequence recognition by phage Dam-like enzymes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/6) |
+| [#37](entries/02.md#entry-37) | Wolbachia may influence heritable variation in insect rRNA genes | One above two | 5 | 0 | [Source](https://conjectures.claude.com/genome-gazing/37) |
+| [#51](entries/02.md#entry-51) | Each repeat in a GIY-YIG nuclease may recognize two DNA bases | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/51) |
+| [#53](entries/02.md#entry-53) | A repeat protein may help position meiotic crossovers in brown algae | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/53) |
+| [#21](entries/02.md#entry-21) | Zinc fingers on genomic islands may recognize separate segments of insertion sites | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/21) |
+| [#56](entries/02.md#entry-56) | Bacterial repeat proteins may recognize phage genes three codons at a time | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/56) |
+| [#58](entries/02.md#entry-58) | Splicing may join archaeal Cas12f tracrRNA and crRNA | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/58) |
+| [#18](entries/02.md#entry-18) | Host mRNA copies in sesame ribosomal DNA may originate from L1 activity | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/18) |
+| [#77](entries/02.md#entry-77) | Antisense gene fragments in tunicate Polinton arrays | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/77) |
+| [#82](entries/02.md#entry-82) | The two DNA half-sites recognized by TIGR-Tas may overlap | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/82) |
+| [#84](entries/02.md#entry-84) | Repeat proteins may specify mitochondrial RNA editing sites in a peat protist | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/84) |
+| [#23](entries/02.md#entry-23) | Insect and Wolbachia proteins may recognize rRNA genes one base per repeat | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/23) |
+| [#87](entries/02.md#entry-87) | Mitochondrial DNA changes in abaca may bear traces of RNA editing | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/87) |
+| [#98](entries/02.md#entry-98) | Mobile elements may enlist host CRISPR systems to guide DNA modification | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/98) |
+| [#105](entries/02.md#entry-105) | Microcystis may acquire CRISPR spacers from foreign RNAs undergoing translation | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/105) |
+| [#59](entries/02.md#entry-59) | DUF7487 repeats may recognize neighboring genes one codon at a time | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/59) |
+| [#108](entries/02.md#entry-108) | Lake phages may incorporate host gene fragments into their proteins | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/108) |
+| [#129](entries/02.md#entry-129) | Possible DNA modification at a fixed offset from predicted Upf31 binding sites | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/129) |
+| [#131](entries/02.md#entry-131) | Animal host DNA as a possible source of mucosal bacterial CRISPR spacers | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/131) |
+| [#133](entries/02.md#entry-133) | Insertion preferences may be encoded within mobile genes of marine plankton | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/133) |
+| [#134](entries/02.md#entry-134) | Green algal mobile elements show links between final exons and insertion motifs | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/134) |
+| [#135](entries/02.md#entry-135) | Insect Helitron transposases may recognize the 5′ ends of their elements | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/135) |
+| [#140](entries/02.md#entry-140) | A reverse transcriptase–Cas1 fusion may integrate entire genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/140) |
+| [#142](entries/02.md#entry-142) | Parasitic dinoflagellates may share the plant PPR code for RNA recognition | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/142) |
+| [#155](entries/02.md#entry-155) | Dinoflagellate nuclear genomes may encode prokaryotic-type Argonautes | One above two | 0 | 0 | [Source](https://conjectures.claude.com/genome-gazing/155) |
+| [#168](entries/02.md#entry-168) | Signs of restriction-like DNA cleavage in sponge, anemone and catshark samples | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/168) |
+| [#172](entries/02.md#entry-172) | A rearranged group II ribozyme may initiate plasmid conjugation | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/172) |
+| [#174](entries/02.md#entry-174) | G-to-C RNA editing in chloroplasts of coral symbionts | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/174) |
+| [#178](entries/02.md#entry-178) | Some proteins may recognize palindromic DNA within the genes encoding them | One above two | 5 | 0 | [Source](https://conjectures.claude.com/genome-gazing/178) |
+| [#183](entries/02.md#entry-183) | CRISPR-associated transposons may replace DNA between two target sites | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/183) |
+| [#184](entries/02.md#entry-184) | Clusters of A-to-G substitutions in swamp guppy SINEs | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/184) |
+| [#189](entries/02.md#entry-189) | Repeat arrays inside phage nuclease genes may undergo translation | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/189) |
+| [#201](entries/02.md#entry-201) | Archaeal TasR may recognize unoccupied insertion sites | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/201) |
+| [#218](entries/02.md#entry-218) | Prophages may use host type III CRISPR to recognize related phage transcripts | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/218) |
+| [#225](entries/02.md#entry-225) | Flavobacterial resolvases may assemble arrays of gene cassettes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/225) |
+| [#228](entries/02.md#entry-228) | A nuclease with a σ54-like domain may alter short repeat lengths | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/228) |
+| [#230](entries/02.md#entry-230) | IS1380 elements may use their own RNA to locate nearby tRNA genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/230) |
+| [#231](entries/02.md#entry-231) | Replacement of the 3′ ends of cyanobacterial GUN4 sensor genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/231) |
+| [#234](entries/02.md#entry-234) | Paired zinc finger arrays in gut bacteria may recognize viral genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/234) |
+| [#238](entries/02.md#entry-238) | A Cas13a lineage may retain ancestral guides complementary to rRNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/238) |
+| [#243](entries/02.md#entry-243) | CRISPR spacers may record repetitive DNA produced by DRT2 | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/243) |
+| [#261](entries/02.md#entry-261) | Highly variable snoRNA-like guides in two marine algae | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/261) |
+| [#264](entries/02.md#entry-264) | Phages with putative solitary restriction enzymes show depletion of predicted recognition sites | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/264) |
+| [#272](entries/02.md#entry-272) | Mycobacterial CRISPR systems without arrays may target resident plasmids | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/272) |
+| [#274](entries/02.md#entry-274) | Yeast relatives may have domesticated Fanzor2 along with its guide RNA | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/274) |
+| [#276](entries/02.md#entry-276) | Some VIPR guides may pair with three consecutive DNA bases | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/276) |
+| [#282](entries/02.md#entry-282) | Cas12f-like fusion proteins may rely on GIY-YIG for catalysis | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/282) |
+| [#283](entries/02.md#entry-283) | Natural fusions of Fanzor nucleases with nucleic acid modification enzymes | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/283) |
+| [#284](entries/02.md#entry-284) | Archaeal relatives of TnpB may have shifted to RNA substrates | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/284) |
+| [#287](entries/02.md#entry-287) | Long CRISPR repeats may encode the tracrRNA required by Cas9 | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/287) |
+| [#301](entries/02.md#entry-301) | DUF6261 proteins may recognize upstream arrays of tandem repeats | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/301) |
+| [#303](entries/02.md#entry-303) | Multiple RNA loops may let one mobile element recognize distinct insertion sites | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/303) |
+| [#318](entries/02.md#entry-318) | One marine algal transcript encodes deaminase, glycosylase and zinc finger domains | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/318) |
+| [#319](entries/02.md#entry-319) | Animal transposases may read adjacent turns of DNA around a nucleosome | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/319) |
+| [#320](entries/02.md#entry-320) | Bacteroidota elements may replace primase with a small protein and RNA | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/320) |
+| [#323](entries/02.md#entry-323) | A possible link between CRISPR and tyrosine recombinases in sulfate-reducing bacteria | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/323) |
 
-## 3　剪接的新机制与例外
+## [3. Novelties and oddities in splicing](entries/03.md)
 
-43 条，157 个科研图文件。
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#1](entries/03.md#entry-1) | Ciliates may assemble codons from one- and two-nucleotide exons | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/1) |
+| [#46](entries/03.md#entry-46) | Marine plankton transcripts may share a leader encoding a signal peptide | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/46) |
+| [#2](entries/03.md#entry-2) | Cladophora chloroplast mRNAs may lose insertions that disrupt reading frames | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/2) |
+| [#297](entries/03.md#entry-297) | Spiders and horseshoe crabs may splice zinc finger exons across chromosomes | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/297) |
+| [#69](entries/03.md#entry-69) | Asgard archaea may use tRNA splicing enzymes to process mRNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/69) |
+| [#10](entries/03.md#entry-10) | Widespread U-to-G discrepancies in mitochondrial RNA from soil protists | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/10) |
+| [#57](entries/03.md#entry-57) | Possible guanosine or inosine insertions in kinetoplastid mitochondrial mRNAs | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/57) |
+| [#70](entries/03.md#entry-70) | Around 90 candidate nuclear rRNA editing sites in a benthic euglenid | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/70) |
+| [#83](entries/03.md#entry-83) | A group I ribozyme without a 5′ exon may circularize downstream RNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/83) |
+| [#85](entries/03.md#entry-85) | Double-stranded RNA viruses may acquire host exons through splicing | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/85) |
+| [#88](entries/03.md#entry-88) | Male-biased trans-splicing of Z-linked transcripts in a caddisfly | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/88) |
+| [#93](entries/03.md#entry-93) | How testate amoebae may specify adenosine insertion sites in mitochondrial RNA | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/93) |
+| [#97](entries/03.md#entry-97) | Template strand ends in isolated Filamoeba mitochondrial DNA coincide with RNA editing sites | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/97) |
+| [#99](entries/03.md#entry-99) | In dinoflagellates, nascent peptides may shape how their own mRNAs are modified | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/99) |
+| [#100](entries/03.md#entry-100) | Plant double-stranded RNA viruses may use the host spliceosome | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/100) |
+| [#101](entries/03.md#entry-101) | Short intron splicing may vary with developmental stage in Toxoplasma | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/101) |
+| [#113](entries/03.md#entry-113) | Thorny-headed worms may excise hairpin introns without a spliceosome | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/113) |
+| [#17](entries/03.md#entry-17) | Polychaete transcripts may share exons encoding putative signal peptides | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/17) |
+| [#92](entries/03.md#entry-92) | Arrays of single-codon exons upstream of fungal HET domains | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/92) |
+| [#114](entries/03.md#entry-114) | A ciliate long noncoding RNA may select recipients of spliced leaders | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/114) |
+| [#122](entries/03.md#entry-122) | Corals, some fungi and amoebae may harbor a third type of spliceosome | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/122) |
+| [#143](entries/03.md#entry-143) | Permuted 5S rRNA in Asgard archaea may form circles | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/143) |
+| [#144](entries/03.md#entry-144) | Human HSP70 transcripts may splice to transcripts from distant genes | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/144) |
+| [#148](entries/03.md#entry-148) | Possible preferential editing at AU sites in some termite gut flagellate transcripts | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/148) |
+| [#150](entries/03.md#entry-150) | Group I intron-like elements may splice into other RNAs | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/150) |
+| [#157](entries/03.md#entry-157) | C-to-U changes in walnut RNA during Colletotrichum infection | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/157) |
+| [#169](entries/03.md#entry-169) | Bichir mRNAs may acquire an exon of viral origin | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/169) |
+| [#171](entries/03.md#entry-171) | RNA editing in the fruit fly fat body during Beauveria infection | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/171) |
+| [#175](entries/03.md#entry-175) | Some introns may carry an RNA required for their own splicing | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/175) |
+| [#186](entries/03.md#entry-186) | RNA circles in molds may arise from cleavage at a specific downstream motif | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/186) |
+| [#187](entries/03.md#entry-187) | Bacterial group II introns may join distant exons encoding surface proteins | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/187) |
+| [#202](entries/03.md#entry-202) | Proteins may excise insertions from phage tRNAs | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/202) |
+| [#213](entries/03.md#entry-213) | A possible hammerhead ribozyme cleavage site in the Euglena mRNA leader | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/213) |
+| [#226](entries/03.md#entry-226) | Distinct genes in a calcareous sponge may share 3′ coding exons | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/226) |
+| [#250](entries/03.md#entry-250) | Radiolarians may correct premature stop codons according to reading frame | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/250) |
+| [#260](entries/03.md#entry-260) | Group II introns in Lokiarchaeota may end in guanosine | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/260) |
+| [#288](entries/03.md#entry-288) | An archaeal tyrosine tRNA intron may guide modification of its own precursor | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/288) |
+| [#304](entries/03.md#entry-304) | Human retrocopies may preserve a record of ADAR editing | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/304) |
+| [#306](entries/03.md#entry-306) | A phage split intein may have a 12-residue N-terminal fragment | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/306) |
+| [#308](entries/03.md#entry-308) | Signs of both cytidine and adenosine deamination in microbial RNA from marine sediments | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/308) |
+| [#312](entries/03.md#entry-312) | Hundreds of single-gene RNAs may form one enormous segmented genome | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/312) |
+| [#316](entries/03.md#entry-316) | A permuted group II ribozyme may splice onto Thermus host RNAs | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/316) |
+| [#322](entries/03.md#entry-322) | Human MITD1 and the rare excision of mRNA segments | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/322) |
 
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#1](https://conjectures.claude.com/genome-gazing/1) | 纤毛虫或用 1 和 2 nt 外显子拼密码子 | 上 1 下 2 | 2 | 0 |
-| [#46](https://conjectures.claude.com/genome-gazing/46) | 海洋浮游生物或共享信号肽前导序列 | 上 1 下 2 | 2 | 0 |
-| [#2](https://conjectures.claude.com/genome-gazing/2) | 刚毛藻叶绿体 mRNA 或去除移码插入 | 上 1 下 2 | 4 | 0 |
-| [#297](https://conjectures.claude.com/genome-gazing/297) | 蜘蛛和鲎可能跨染色体拼接锌指蛋白 | 上 1 下 2 | 1 | 0 |
-| [#69](https://conjectures.claude.com/genome-gazing/69) | 阿斯加德古菌或借 tRNA 酶剪接 mRNA | 上 1 下 2 | 3 | 0 |
-| [#10](https://conjectures.claude.com/genome-gazing/10) | 土壤原生生物线粒体的大规模 U 到 G 差异 | 上 1 下 2 | 2 | 0 |
-| [#57](https://conjectures.claude.com/genome-gazing/57) | 动基体生物或向线粒体 mRNA 插入 G 或 I | 上 1 下 2 | 1 | 0 |
-| [#70](https://conjectures.claude.com/genome-gazing/70) | 海底裸藻类核 rRNA 的约 90 个编辑位点 | 上 1 下 2 | 3 | 0 |
-| [#83](https://conjectures.claude.com/genome-gazing/83) | 缺失 5′ 外显子的Ⅰ类核酶或形成环状 RNA | 上 1 下 2 | 3 | 0 |
-| [#85](https://conjectures.claude.com/genome-gazing/85) | 双链 RNA 病毒可能获得宿主外显子 | 上 1 下 2 | 3 | 0 |
-| [#88](https://conjectures.claude.com/genome-gazing/88) | 石蛾的雄性偏向跨分子剪接 | 上 1 下 2 | 2 | 0 |
-| [#93](https://conjectures.claude.com/genome-gazing/93) | 有壳变形虫的线粒体腺苷插入定位 | 上 1 下 2 | 4 | 0 |
-| [#97](https://conjectures.claude.com/genome-gazing/97) | Filamoeba 模板链断端与 RNA 编辑共定位 | 上 1 下 2 | 4 | 0 |
-| [#99](https://conjectures.claude.com/genome-gazing/99) | 甲藻新生肽可能影响自身 mRNA 修饰 | 上 1 下 2 | 3 | 0 |
-| [#100](https://conjectures.claude.com/genome-gazing/100) | 植物双链 RNA 病毒或借宿主剪接体加工 | 上 1 下 2 | 1 | 0 |
-| [#101](https://conjectures.claude.com/genome-gazing/101) | 弓形虫的短内含子剪接或随发育改变 | 上 1 下 2 | 2 | 0 |
-| [#113](https://conjectures.claude.com/genome-gazing/113) | 棘头虫或独立于剪接体切除发夹内含子 | 上 1 下 2 | 4 | 0 |
-| [#17](https://conjectures.claude.com/genome-gazing/17) | 多毛类蠕虫的信号肽外显子共享 | 上 1 下 2 | 4 | 0 |
-| [#92](https://conjectures.claude.com/genome-gazing/92) | 真菌 HET 蛋白前的单密码子外显子阵列 | 上 1 下 2 | 3 | 0 |
-| [#114](https://conjectures.claude.com/genome-gazing/114) | 纤毛虫长非编码 RNA 或选择前导片段受体 | 上 1 下 2 | 2 | 0 |
-| [#122](https://conjectures.claude.com/genome-gazing/122) | 珊瑚、部分真菌和变形虫或有第三类剪接体 | 上 1 下 2 | 4 | 0 |
-| [#143](https://conjectures.claude.com/genome-gazing/143) | 阿斯加德古菌的倒序 5S rRNA 或环化 | 上 1 下 2 | 4 | 0 |
-| [#144](https://conjectures.claude.com/genome-gazing/144) | 人 HSP70 转录本或与远处基因拼接 | 上 1 下 2 | 1 | 0 |
-| [#148](https://conjectures.claude.com/genome-gazing/148) | 白蚁肠道鞭毛虫的 AU 偏好性编辑 | 上 1 下 2 | 3 | 0 |
-| [#150](https://conjectures.claude.com/genome-gazing/150) | Ⅰ类内含子样元件或拼入其他 RNA | 上 1 下 2 | 2 | 0 |
-| [#157](https://conjectures.claude.com/genome-gazing/157) | 炭疽菌感染伴随核桃 RNA 的 C 到 U 变化 | 上 1 下 2 | 3 | 0 |
-| [#169](https://conjectures.claude.com/genome-gazing/169) | 多鳍鱼或接收病毒来源的外显子 | 上 1 下 2 | 3 | 0 |
-| [#171](https://conjectures.claude.com/genome-gazing/171) | 白僵菌感染与果蝇脂肪体 RNA 编辑 | 上 1 下 2 | 3 | 0 |
-| [#175](https://conjectures.claude.com/genome-gazing/175) | 内含子可能携带自身剪接所需的 RNA | 上 1 下 2 | 3 | 0 |
-| [#186](https://conjectures.claude.com/genome-gazing/186) | 霉菌可能切开特定基序并环化上游 RNA | 上 1 下 2 | 2 | 0 |
-| [#187](https://conjectures.claude.com/genome-gazing/187) | 细菌Ⅱ类内含子或连接远隔的表面蛋白外显子 | 上 1 下 2 | 3 | 0 |
-| [#202](https://conjectures.claude.com/genome-gazing/202) | 噬菌体 tRNA 插入可能由蛋白切除 | 上 1 下 2 | 3 | 0 |
-| [#213](https://conjectures.claude.com/genome-gazing/213) | 锤头核酶与裸藻 mRNA 的前导区切口 | 上 1 下 2 | 3 | 0 |
-| [#226](https://conjectures.claude.com/genome-gazing/226) | 钙质海绵的不同基因或共享 3′ 编码外显子 | 上 1 下 2 | 2 | 0 |
-| [#250](https://conjectures.claude.com/genome-gazing/250) | 放射虫或按读框纠正过早终止密码子 | 上 1 下 2 | 4 | 0 |
-| [#260](https://conjectures.claude.com/genome-gazing/260) | 洛基古菌Ⅱ类内含子可能以 G 结尾 | 上 1 下 2 | 1 | 0 |
-| [#288](https://conjectures.claude.com/genome-gazing/288) | 古菌酪氨酸 tRNA 内含子或指导自身修饰 | 上 1 下 2 | 1 | 0 |
-| [#304](https://conjectures.claude.com/genome-gazing/304) | 人类逆转录拷贝或保存 ADAR 编辑记录 | 上 1 下 2 | 4 | 0 |
-| [#306](https://conjectures.claude.com/genome-gazing/306) | 噬菌体分裂内含肽可能只有 12 残基的前段 | 上 1 下 2 | 1 | 0 |
-| [#308](https://conjectures.claude.com/genome-gazing/308) | 海底沉积物微生物 RNA 的双重脱氨迹象 | 上 1 下 2 | 3 | 0 |
-| [#312](https://conjectures.claude.com/genome-gazing/312) | 数百条单基因 RNA 或组成超大分节基因组 | 上 1 下 2 | 3 | 0 |
-| [#316](https://conjectures.claude.com/genome-gazing/316) | 栖热菌的重排Ⅱ类核酶或接到宿主 RNA 上 | 上 1 下 2 | 2 | 0 |
-| [#322](https://conjectures.claude.com/genome-gazing/322) | 人 MITD1 与罕见 mRNA 片段切除 | 上 1 下 2 | 3 | 0 |
+## [4. Extensions of the central dogma](entries/04.md)
 
-## 4　中心法则的延伸
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#24](entries/04.md#entry-24) | A marine kinetoplastid may assemble mRNA from multiple templates | One above two | 6 | 0 | [Source](https://conjectures.claude.com/genome-gazing/24) |
+| [#26](entries/04.md#entry-26) | RNase L cleavage may precede RNA rejoining and translation in human cells | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/26) |
+| [#40](entries/04.md#entry-40) | A green algal endosymbiont may extensively edit transcripts rich in stop codons | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/40) |
 
-3 条，17 个科研图文件。
+## [5. Genome rearrangement and chromosome biology](entries/05.md)
 
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#24](https://conjectures.claude.com/genome-gazing/24) | 海洋动基体生物或拼用多条模板构建 mRNA | 上 1 下 2 | 6 | 0 |
-| [#26](https://conjectures.claude.com/genome-gazing/26) | 人细胞或重新连接并翻译 RNase L 切开的 RNA | 上 1 下 2 | 4 | 0 |
-| [#40](https://conjectures.claude.com/genome-gazing/40) | 绿藻内共生体可能大幅改写富含终止信号的 RNA | 上 1 下 2 | 4 | 0 |
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#50](entries/05.md#entry-50) | Sea cucumbers may assemble diverse receptors in somatic cells | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/50) |
+| [#49](entries/05.md#entry-49) | Chromosome fragments may combine to form new chromosomes in moths and butterflies | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/49) |
+| [#52](entries/05.md#entry-52) | Shark somatic cells may lose CD3 genes | One above two | 0 | 0 | [Source](https://conjectures.claude.com/genome-gazing/52) |
+| [#9](entries/05.md#entry-9) | Mouse gut bacteria may faithfully copy surface protein segments from stored templates | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/9) |
+| [#296](entries/05.md#entry-296) | Retrotransposition may disrupt ancient groups of linked genes | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/296) |
+| [#8](entries/05.md#entry-8) | Lamprey VLRB cells may lose heterozygosity near a chromosome end | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/8) |
+| [#12](entries/05.md#entry-12) | Gut prophages may reorder repeats within a gene | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/12) |
+| [#19](entries/05.md#entry-19) | Freshwater myxobacteria may restore kinase genes by excising insertions | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/19) |
+| [#54](entries/05.md#entry-54) | Possible neuron-specific DNA deletions in naidid worms | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/54) |
+| [#55](entries/05.md#entry-55) | A DNA inversion may switch between CD2 family genes in gar | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/55) |
+| [#15](entries/05.md#entry-15) | Shuffling of single-codon exons in the cryptophyte Storeatula | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/15) |
+| [#75](entries/05.md#entry-75) | Haploid and somatic cells of Trichoplax may differ in chromosome organization | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/75) |
+| [#78](entries/05.md#entry-78) | Jumbo phages may replace variable protein regions using stored gene cassettes | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/78) |
+| [#80](entries/05.md#entry-80) | Brook lampreys may reconstruct incomplete immunoglobulin V-type genes | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/80) |
+| [#94](entries/05.md#entry-94) | Sequence variation may concentrate on one face of pencil urchin CUB domains | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/94) |
+| [#95](entries/05.md#entry-95) | Equid gut bacteria may diversify entire peptide cores | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/95) |
+| [#103](entries/05.md#entry-103) | A possible additional eukaryotic chromosome complex containing SMC7 and SMC8 | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/103) |
+| [#104](entries/05.md#entry-104) | Sea anemones may assemble SRCR receptor genes in somatic cells | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/104) |
+| [#60](entries/05.md#entry-60) | Widespread DNA segment deletions in a bdelloid rotifer | One above two | 5 | 0 | [Source](https://conjectures.claude.com/genome-gazing/60) |
+| [#73](entries/05.md#entry-73) | Short element excision may restore reading frames in tarsonemid mites | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/73) |
+| [#115](entries/05.md#entry-115) | Possible exchanges of receptor exons in brown algae of the order Ectocarpales | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/115) |
+| [#117](entries/05.md#entry-117) | Fungal helicases near chromosome ends have a predicted recombinase-like fold | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/117) |
+| [#123](entries/05.md#entry-123) | Pigeon lice may retain giant Cryptons only in the germ line | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/123) |
+| [#125](entries/05.md#entry-125) | DNA deletion boundaries may determine seasonal protein variants in ciliates | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/125) |
+| [#128](entries/05.md#entry-128) | Alistipes may recopy the ends of surface protein genes in place | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/128) |
+| [#151](entries/05.md#entry-151) | Some Patescibacteria may use family A polymerases for chromosome replication | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/151) |
+| [#153](entries/05.md#entry-153) | Unusual scarcity of TA dinucleotides across two-fifths of a diatom genome | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/153) |
+| [#164](entries/05.md#entry-164) | Possible somatic loss of intronic and exonic DNA in copepods | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/164) |
+| [#177](entries/05.md#entry-177) | GC skew may mark genome rearrangements in a gut bacterium | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/177) |
+| [#198](entries/05.md#entry-198) | Candidate genes for recombination hotspot regulation in Neurospora | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/198) |
+| [#232](entries/05.md#entry-232) | Genomic imprinting may persist in mature peanut leaves | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/232) |
+| [#237](entries/05.md#entry-237) | Base composition in some bacterial genomes cycles roughly every two DNA turns | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/237) |
+| [#266](entries/05.md#entry-266) | Divergent gene spacing may change preferentially by whole turns of DNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/266) |
 
-## 5　基因组重排与染色体生物学
+## [6. Mobile DNA and gene transfer](entries/06.md)
 
-33 条，125 个科研图文件。
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#34](entries/06.md#entry-34) | Can inteins in animal transposons splice themselves out and spread? | One above two | 2 | 2 | [Source](https://conjectures.claude.com/genome-gazing/34) |
+| [#45](entries/06.md#entry-45) | Two long aquatic phage proteins may pair residue by residue in opposite orientations | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/45) |
+| [#110](entries/06.md#entry-110) | Gut Clostridia may acquire genes by copying complete mRNAs | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/110) |
+| [#39](entries/06.md#entry-39) | Fungi in the Mucorales may inherit fragmented giant virus genomes | One above two | 6 | 0 | [Source](https://conjectures.claude.com/genome-gazing/39) |
+| [#298](entries/06.md#entry-298) | A candidate internal promoter in circular Obelisk RNA | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/298) |
+| [#68](entries/06.md#entry-68) | Freshwater T4-like phages may supply 16S rRNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/68) |
+| [#120](entries/06.md#entry-120) | A seven-base periodicity in the genomes of some DNA viruses | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/120) |
+| [#138](entries/06.md#entry-138) | Some group I introns may persist entirely as RNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/138) |
+| [#141](entries/06.md#entry-141) | Ciliate LINEs may use chromosome ends to prime reverse transcription | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/141) |
+| [#146](entries/06.md#entry-146) | Conidiobolus coronatus may carry its DNA polymerase δ gene outside chromosomes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/146) |
+| [#158](entries/06.md#entry-158) | Truffle and morel mitochondria may have acquired phage capsid genes | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/158) |
+| [#192](entries/06.md#entry-192) | Two separate ciliate LINE elements may encode halves of one reverse transcriptase | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/192) |
+| [#204](entries/06.md#entry-204) | Symbiont DNA as a possible source of spliced transcripts in fruit flies | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/204) |
+| [#206](entries/06.md#entry-206) | A single mobile element may cross between bacteria and archaea | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/206) |
+| [#212](entries/06.md#entry-212) | Maverick elements in hagfish may encode restriction enzymes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/212) |
+| [#216](entries/06.md#entry-216) | Asgard archaea as candidate hosts for sediment RNA viruses | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/216) |
+| [#239](entries/06.md#entry-239) | Evidence for possible DNA transfer between rhizosphere bacteria and fungi | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/239) |
+| [#242](entries/06.md#entry-242) | Small genetic elements arranged in tandem in Patescibacteria | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/242) |
+| [#245](entries/06.md#entry-245) | Phage packaging motors inherited by bacteria may aid gene transfer | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/245) |
+| [#247](entries/06.md#entry-247) | Small DNA molecules with apparent hairpin ends in cyanobacteria | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/247) |
+| [#254](entries/06.md#entry-254) | Soil fungi may retain needle protein genes from bacterial contractile injection systems | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/254) |
+| [#257](entries/06.md#entry-257) | BEL/Pao elements may prime reverse transcription with their own spliced RNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/257) |
+| [#258](entries/06.md#entry-258) | Triplets avoided by algal RNA viruses coincide with host RNA fragment ends | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/258) |
+| [#262](entries/06.md#entry-262) | Both ends of a Sola1 transposon may occupy a single nucleosome | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/262) |
+| [#277](entries/06.md#entry-277) | A small soil DNA virus may have hundreds of circular genome segments | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/277) |
+| [#286](entries/06.md#entry-286) | Long DNA segments may have moved repeatedly between coral and anemone lineages | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/286) |
+| [#300](entries/06.md#entry-300) | LINE-1 may insert copies of mature egg piRNAs into genomic DNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/300) |
+| [#305](entries/06.md#entry-305) | Paternal ant clones may retain copies of maternal RNA from another species | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/305) |
+| [#307](entries/06.md#entry-307) | A natural fusion of Rep and a family A DNA polymerase | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/307) |
+| [#313](entries/06.md#entry-313) | Proteins of large T4-like phages may share signals for localization to the head | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/313) |
+| [#314](entries/06.md#entry-314) | Archaeal viral capsid homologs may coat bacterial chromosomes | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/314) |
+| [#321](entries/06.md#entry-321) | Genes for the protein and RNA components of telomerase may move together | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/321) |
+| [#324](entries/06.md#entry-324) | Aphid gene cassette transcripts may enter foxtail millet root cells | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/324) |
 
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#50](https://conjectures.claude.com/genome-gazing/50) | 海参或在体细胞中组装多样化受体 | 上 1 下 2 | 2 | 0 |
-| [#49](https://conjectures.claude.com/genome-gazing/49) | 蛾蝶染色体或由其他染色体碎片拼成 | 上 1 下 2 | 3 | 0 |
-| [#52](https://conjectures.claude.com/genome-gazing/52) | 鲨鱼体细胞或丢失 CD3 基因 | 上 1 下 2 | 0 | 0 |
-| [#9](https://conjectures.claude.com/genome-gazing/9) | 小鼠肠道菌可能从模板库准确复制表面蛋白片段 | 上 1 下 2 | 3 | 0 |
-| [#296](https://conjectures.claude.com/genome-gazing/296) | 逆转录插入或打散古老的基因连锁群 | 上 1 下 2 | 2 | 0 |
-| [#8](https://conjectures.claude.com/genome-gazing/8) | 七鳃鳗 VLRB 细胞可能发生末端杂合性丢失 | 上 1 下 2 | 3 | 0 |
-| [#12](https://conjectures.claude.com/genome-gazing/12) | 肠道前噬菌体或重排基因内重复 | 上 1 下 2 | 3 | 0 |
-| [#19](https://conjectures.claude.com/genome-gazing/19) | 淡水黏细菌可能切除插入以恢复激酶基因 | 上 1 下 2 | 4 | 0 |
-| [#54](https://conjectures.claude.com/genome-gazing/54) | 仙女虫神经细胞或有特异 DNA 删除 | 上 1 下 2 | 4 | 0 |
-| [#55](https://conjectures.claude.com/genome-gazing/55) | 雀鳝或借倒位切换 CD2 家族基因 | 上 1 下 2 | 1 | 0 |
-| [#15](https://conjectures.claude.com/genome-gazing/15) | 隐藻 Storeatula 的单密码子外显子洗牌 | 上 1 下 2 | 3 | 0 |
-| [#75](https://conjectures.claude.com/genome-gazing/75) | 丝盘虫单倍体与体细胞的染色体排列可能不同 | 上 1 下 2 | 3 | 0 |
-| [#78](https://conjectures.claude.com/genome-gazing/78) | 巨型噬菌体或从基因盒库替换蛋白可变区 | 上 1 下 2 | 1 | 0 |
-| [#80](https://conjectures.claude.com/genome-gazing/80) | 溪七鳃鳗可能重建免疫球蛋白 V 型基因 | 上 1 下 2 | 1 | 0 |
-| [#94](https://conjectures.claude.com/genome-gazing/94) | 铅笔海胆的 CUB 结构域或以单面多样化 | 上 1 下 2 | 2 | 0 |
-| [#95](https://conjectures.claude.com/genome-gazing/95) | 马科肠道菌或改写整段肽核心 | 上 1 下 2 | 3 | 0 |
-| [#103](https://conjectures.claude.com/genome-gazing/103) | 真核生物或另有 SMC7 与 SMC8 复合物 | 上 1 下 2 | 4 | 0 |
-| [#104](https://conjectures.claude.com/genome-gazing/104) | 海葵可能在体细胞组装 SRCR 受体 | 上 1 下 2 | 1 | 0 |
-| [#60](https://conjectures.claude.com/genome-gazing/60) | 蛭态轮虫的广泛片段删除 | 上 1 下 2 | 5 | 0 |
-| [#73](https://conjectures.claude.com/genome-gazing/73) | 跗线螨或切除短元件修复读框 | 上 1 下 2 | 3 | 0 |
-| [#115](https://conjectures.claude.com/genome-gazing/115) | 水云目褐藻的受体外显子交换 | 上 1 下 2 | 4 | 0 |
-| [#117](https://conjectures.claude.com/genome-gazing/117) | 真菌染色体末端解旋酶兼有重组酶样折叠 | 上 1 下 2 | 4 | 0 |
-| [#123](https://conjectures.claude.com/genome-gazing/123) | 鸽虱可能只在生殖系保留大型 Crypton | 上 1 下 2 | 3 | 0 |
-| [#125](https://conjectures.claude.com/genome-gazing/125) | 纤毛虫可能以删除边界产生季节性蛋白变体 | 上 1 下 2 | 1 | 0 |
-| [#128](https://conjectures.claude.com/genome-gazing/128) | Alistipes 或原位重抄表面蛋白基因末端 | 上 1 下 2 | 4 | 0 |
-| [#151](https://conjectures.claude.com/genome-gazing/151) | 部分髌骨细菌或改用 A 家族聚合酶复制染色体 | 上 1 下 2 | 3 | 0 |
-| [#153](https://conjectures.claude.com/genome-gazing/153) | 硅藻基因组约五分之二区域异常缺 TA | 上 1 下 2 | 2 | 0 |
-| [#164](https://conjectures.claude.com/genome-gazing/164) | 剑水蚤类或在体细胞删去内含子乃至外显子 | 上 1 下 2 | 4 | 0 |
-| [#177](https://conjectures.claude.com/genome-gazing/177) | 肠道细菌的 GC 偏斜还可能标记重排 | 上 1 下 2 | 3 | 0 |
-| [#198](https://conjectures.claude.com/genome-gazing/198) | 脉孢菌重组热点调节基因的候选身份 | 上 1 下 2 | 3 | 0 |
-| [#232](https://conjectures.claude.com/genome-gazing/232) | 花生成叶中可能持续存在基因组印记 | 上 1 下 2 | 4 | 0 |
-| [#237](https://conjectures.claude.com/genome-gazing/237) | 细菌基因组的双螺旋两圈周期 | 上 1 下 2 | 3 | 0 |
-| [#266](https://conjectures.claude.com/genome-gazing/266) | 背向转录基因的间距或偏好整圈变化 | 上 1 下 2 | 3 | 0 |
+## [7. Origins of cellular complexity](entries/07.md)
 
-## 6　移动 DNA 与基因转移
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#32](entries/07.md#entry-32) | E. coli EbgAC partially cleaves collagen-associated galactosylhydroxylysine in vitro | Three stacked rows | 0 | 1 | [Source](https://conjectures.claude.com/genome-gazing/32) |
+| [#161](entries/07.md#entry-161) | The coastal mud lineage X11 may lie on the eukaryotic stem | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/161) |
+| [#208](entries/07.md#entry-208) | Bacterial membrane proteins may be distant relatives of Orai calcium channels | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/208) |
+| [#65](entries/07.md#entry-65) | Repeated five-residue motifs in large Omnitrophales proteins | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/65) |
+| [#293](entries/07.md#entry-293) | Marine bacterial tubulin may fold without the CCT chaperonin | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/293) |
+| [#294](entries/07.md#entry-294) | Copepod proteins may form unusually long ladders of disulfide bonds | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/294) |
+| [#295](entries/07.md#entry-295) | A membrane protein’s dependence on the signal recognition particle may vary by host | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/295) |
+| [#181](entries/07.md#entry-181) | An aerobic bacterial symbiont of a ciliate may be evolving into an organelle | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/181) |
+| [#76](entries/07.md#entry-76) | Soil bacterial receptors may recognize short peptides one residue at a time | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/76) |
+| [#13](entries/07.md#entry-13) | Bacteria may import a diiron cofactor for hydrogenase | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/13) |
+| [#112](entries/07.md#entry-112) | Horse gut bacteria may encode fragments resembling host antibodies | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/112) |
+| [#136](entries/07.md#entry-136) | Possible site-specific iodination of a bacterial protein | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/136) |
+| [#137](entries/07.md#entry-137) | Neighboring genes may encode peptide partners for Asgard archaeal repeat proteins | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/137) |
+| [#139](entries/07.md#entry-139) | Acidobacteria may add xylose-containing glycans to EGF repeats | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/139) |
+| [#145](entries/07.md#entry-145) | Repeat proteins may couple RNA recognition to cyclic nucleotide signaling | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/145) |
+| [#156](entries/07.md#entry-156) | Arisong RNA may associate with a relative of ubiquitin-conjugating enzymes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/156) |
+| [#163](entries/07.md#entry-163) | Bacterial polyamine ligases may modify protein tails encoded by neighboring genes | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/163) |
+| [#166](entries/07.md#entry-166) | Mosses may harbor an inflammasome-like system for cell death | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/166) |
+| [#170](entries/07.md#entry-170) | A split jelly-roll domain may bind multiple exported bacterial proteins | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/170) |
+| [#176](entries/07.md#entry-176) | Archaeal Fic proteins may bind their own promoters | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/176) |
+| [#188](entries/07.md#entry-188) | Repeats in bifidobacterial proteins may form one-to-one pairs | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/188) |
+| [#217](entries/07.md#entry-217) | Possible bacterial SLATT homologs in the plant response to microbes | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/217) |
+| [#219](entries/07.md#entry-219) | A nitrogen-fixing organelle may import an algal rRNA methyltransferase | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/219) |
+| [#223](entries/07.md#entry-223) | Deaminases in oomycetes and diatoms may contain domains related to CARF | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/223) |
+| [#269](entries/07.md#entry-269) | Candidate miniature RNA polymerase genes adjacent to sigma factor genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/269) |
+| [#270](entries/07.md#entry-270) | A histone H2A-like domain in a candidate cargo protein from deep-sea bacteria | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/270) |
+| [#275](entries/07.md#entry-275) | A candidate oxygen-independent alternative involving U32 proteins in sterol biosynthesis | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/275) |
+| [#278](entries/07.md#entry-278) | Bacterial defense proteins may detect left-handed Z-DNA | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/278) |
+| [#279](entries/07.md#entry-279) | Animal immunity-related GTPases may descend from a bacterial protein family | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/279) |
+| [#310](entries/07.md#entry-310) | Atlantic pyrosomes may inherit bacterial symbionts with bioluminescence genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/310) |
+| [#311](entries/07.md#entry-311) | RNA polymerase as a possible cargo of contractile injection systems | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/311) |
+| [#315](entries/07.md#entry-315) | Bacterial XPB may work with a p52-like partner | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/315) |
+| [#317](entries/07.md#entry-317) | HET-like domains in Thoeris systems may participate in NAD⁺ hydrolysis | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/317) |
 
-33 条，132 个科研图文件。
+## [8. Animal and human biology](entries/08.md)
 
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#34](https://conjectures.claude.com/genome-gazing/34) | 动物转座子内含肽能否自行剪接与传播 | 上 1 下 2 | 2 | 2 |
-| [#45](https://conjectures.claude.com/genome-gazing/45) | 水生噬菌体的两种长蛋白或反向逐位配对 | 上 1 下 2 | 2 | 0 |
-| [#110](https://conjectures.claude.com/genome-gazing/110) | 肠道梭菌可能通过整条 mRNA 获取基因 | 上 1 下 2 | 2 | 0 |
-| [#39](https://conjectures.claude.com/genome-gazing/39) | 毛霉目或遗传碎片化的巨病毒基因组 | 上 1 下 2 | 6 | 0 |
-| [#298](https://conjectures.claude.com/genome-gazing/298) | Obelisk 环状 RNA 的候选内部启动子 | 上 1 下 2 | 1 | 0 |
-| [#68](https://conjectures.claude.com/genome-gazing/68) | 淡水 T4 样噬菌体或贡献 16S rRNA | 上 1 下 2 | 3 | 0 |
-| [#120](https://conjectures.claude.com/genome-gazing/120) | 某些 DNA 病毒的七碱基组织规律 | 上 1 下 2 | 3 | 0 |
-| [#138](https://conjectures.claude.com/genome-gazing/138) | Ⅰ类内含子或只通过 RNA 存续 | 上 1 下 2 | 3 | 0 |
-| [#141](https://conjectures.claude.com/genome-gazing/141) | 纤毛虫 LINE 或利用染色体末端启动逆转录 | 上 1 下 2 | 3 | 0 |
-| [#146](https://conjectures.claude.com/genome-gazing/146) | 冠状耳霉的关键聚合酶基因或位于染色体外 | 上 1 下 2 | 3 | 0 |
-| [#158](https://conjectures.claude.com/genome-gazing/158) | 松露与羊肚菌线粒体或获得噬菌体衣壳基因 | 上 1 下 2 | 4 | 0 |
-| [#192](https://conjectures.claude.com/genome-gazing/192) | 纤毛虫 LINE 的逆转录酶或分两半编码 | 上 1 下 2 | 2 | 0 |
-| [#204](https://conjectures.claude.com/genome-gazing/204) | 果蝇或转录并剪接共生菌 DNA | 上 1 下 2 | 3 | 0 |
-| [#206](https://conjectures.claude.com/genome-gazing/206) | 同一移动元件或跨越细菌与古菌 | 上 1 下 2 | 2 | 0 |
-| [#212](https://conjectures.claude.com/genome-gazing/212) | 盲鳗基因组中的 Maverick 或编码限制酶 | 上 1 下 2 | 3 | 0 |
-| [#216](https://conjectures.claude.com/genome-gazing/216) | 沉积物 RNA 病毒的候选宿主是阿斯加德古菌 | 上 1 下 2 | 4 | 0 |
-| [#239](https://conjectures.claude.com/genome-gazing/239) | 根际细菌与真菌间的天然 DNA 转移线索 | 上 1 下 2 | 3 | 0 |
-| [#242](https://conjectures.claude.com/genome-gazing/242) | 髌骨细菌门的小型串联遗传元件 | 上 1 下 2 | 4 | 0 |
-| [#245](https://conjectures.claude.com/genome-gazing/245) | 细菌继承的噬菌体包装马达或参与基因转移 | 上 1 下 2 | 4 | 0 |
-| [#247](https://conjectures.claude.com/genome-gazing/247) | 蓝细菌的发夹末端小型 DNA | 上 1 下 2 | 3 | 0 |
-| [#254](https://conjectures.claude.com/genome-gazing/254) | 土壤真菌或保留细菌收缩注射系统的针状蛋白基因 | 上 1 下 2 | 4 | 0 |
-| [#257](https://conjectures.claude.com/genome-gazing/257) | BEL/Pao 元件或用自身剪接 RNA 作引物 | 上 1 下 2 | 3 | 0 |
-| [#258](https://conjectures.claude.com/genome-gazing/258) | 藻类 RNA 病毒的三联体回避与宿主 RNA 断端 | 上 1 下 2 | 3 | 0 |
-| [#262](https://conjectures.claude.com/genome-gazing/262) | Sola1 转座子两端或共享一个核小体 | 上 1 下 2 | 2 | 0 |
-| [#277](https://conjectures.claude.com/genome-gazing/277) | 土壤小型 DNA 病毒或有数百个环状分节 | 上 1 下 2 | 4 | 0 |
-| [#286](https://conjectures.claude.com/genome-gazing/286) | 珊瑚与海葵类群间或多次水平转移长 DNA | 上 1 下 2 | 3 | 0 |
-| [#300](https://conjectures.claude.com/genome-gazing/300) | LINE-1 或将成熟卵细胞 piRNA 写入基因组 | 上 1 下 2 | 3 | 0 |
-| [#305](https://conjectures.claude.com/genome-gazing/305) | 父系克隆蚂蚁或保留另一物种的母源 RNA 拷贝 | 上 1 下 2 | 1 | 0 |
-| [#307](https://conjectures.claude.com/genome-gazing/307) | Rep 与 A 家族 DNA 聚合酶的天然融合 | 上 1 下 2 | 3 | 0 |
-| [#313](https://conjectures.claude.com/genome-gazing/313) | 大型 T4 样噬菌体蛋白或共享头部定位信号 | 上 1 下 2 | 2 | 0 |
-| [#314](https://conjectures.claude.com/genome-gazing/314) | 细菌或借古菌病毒衣壳同源蛋白包覆染色体 | 上 1 下 2 | 4 | 0 |
-| [#321](https://conjectures.claude.com/genome-gazing/321) | 端粒酶蛋白与 RNA 基因可能共同移动 | 上 1 下 2 | 3 | 0 |
-| [#324](https://conjectures.claude.com/genome-gazing/324) | 蚜虫基因盒 RNA 或进入谷子根细胞 | 上 1 下 2 | 2 | 0 |
-
-## 7　细胞复杂性的起源
-
-33 条，124 个科研图文件。
-
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#32](https://conjectures.claude.com/genome-gazing/32) | 大肠杆菌 Ebg 能切开胶原来源的 Gal-Hyl | 纵向三层 | 0 | 1 |
-| [#161](https://conjectures.claude.com/genome-gazing/161) | 海岸淤泥中的 X11 可能位于真核干系 | 上 1 下 2 | 2 | 0 |
-| [#208](https://conjectures.claude.com/genome-gazing/208) | 细菌膜蛋白或与 Orai 钙通道远缘同源 | 上 1 下 2 | 3 | 0 |
-| [#65](https://conjectures.claude.com/genome-gazing/65) | Omnitrophales 大蛋白的五残基重复 | 上 1 下 2 | 4 | 0 |
-| [#293](https://conjectures.claude.com/genome-gazing/293) | 海洋细菌微管蛋白或无需 CCT 折叠 | 上 1 下 2 | 1 | 0 |
-| [#294](https://conjectures.claude.com/genome-gazing/294) | 桡足类蛋白或形成超长二硫键梯状结构 | 上 1 下 2 | 2 | 0 |
-| [#295](https://conjectures.claude.com/genome-gazing/295) | 膜蛋白对信号识别颗粒的依赖或因宿主而异 | 上 1 下 2 | 2 | 0 |
-| [#181](https://conjectures.claude.com/genome-gazing/181) | 纤毛虫的好氧共生菌或向细胞器演化 | 上 1 下 2 | 3 | 0 |
-| [#76](https://conjectures.claude.com/genome-gazing/76) | 土壤细菌受体或逐位识别短肽 | 上 1 下 2 | 4 | 0 |
-| [#13](https://conjectures.claude.com/genome-gazing/13) | 部分细菌可能摄取氢化酶的双铁辅因子 | 上 1 下 2 | 3 | 0 |
-| [#112](https://conjectures.claude.com/genome-gazing/112) | 马肠道菌或编码类似宿主抗体的片段 | 上 1 下 2 | 2 | 0 |
-| [#136](https://conjectures.claude.com/genome-gazing/136) | 细菌蛋白可能存在位点特异性碘化 | 上 1 下 2 | 2 | 0 |
-| [#137](https://conjectures.claude.com/genome-gazing/137) | 阿斯加德古菌重复蛋白或识别邻近短肽 | 上 1 下 2 | 3 | 0 |
-| [#139](https://conjectures.claude.com/genome-gazing/139) | 酸杆菌或给 EGF 重复添加含木糖的糖链 | 上 1 下 2 | 3 | 0 |
-| [#145](https://conjectures.claude.com/genome-gazing/145) | 重复蛋白或把 RNA 识别接入环核苷酸信号 | 上 1 下 2 | 3 | 0 |
-| [#156](https://conjectures.claude.com/genome-gazing/156) | Arisong RNA 或与泛素结合酶同源蛋白成复合物 | 上 1 下 2 | 3 | 0 |
-| [#163](https://conjectures.claude.com/genome-gazing/163) | 细菌多胺连接酶或修饰邻近蛋白尾部 | 上 1 下 2 | 2 | 0 |
-| [#166](https://conjectures.claude.com/genome-gazing/166) | 苔藓或有炎性小体样细胞死亡模块 | 上 1 下 2 | 3 | 0 |
-| [#170](https://conjectures.claude.com/genome-gazing/170) | 分裂的果冻卷结构域或连接多种输出蛋白 | 上 1 下 2 | 4 | 0 |
-| [#176](https://conjectures.claude.com/genome-gazing/176) | 古菌 Fic 蛋白或结合自身启动子 | 上 1 下 2 | 4 | 0 |
-| [#188](https://conjectures.claude.com/genome-gazing/188) | 双歧杆菌蛋白的重复单元或一一配对 | 上 1 下 2 | 4 | 0 |
-| [#217](https://conjectures.claude.com/genome-gazing/217) | 植物微生物应答蛋白或与细菌 SLATT 同源 | 上 1 下 2 | 2 | 0 |
-| [#219](https://conjectures.claude.com/genome-gazing/219) | 固氮细胞器或输入藻类 rRNA 甲基转移酶 | 上 1 下 2 | 3 | 0 |
-| [#223](https://conjectures.claude.com/genome-gazing/223) | 卵菌和硅藻脱氨酶或含 CARF 近缘结构域 | 上 1 下 2 | 4 | 0 |
-| [#269](https://conjectures.claude.com/genome-gazing/269) | 与 σ 因子相邻的微型 RNA 聚合酶候选 | 上 1 下 2 | 3 | 0 |
-| [#270](https://conjectures.claude.com/genome-gazing/270) | 深海细菌的候选载荷含组蛋白 H2A 样区域 | 上 1 下 2 | 2 | 0 |
-| [#275](https://conjectures.claude.com/genome-gazing/275) | U32 蛋白可能替代甾醇合成的某个耗氧步骤 | 上 1 下 2 | 4 | 0 |
-| [#278](https://conjectures.claude.com/genome-gazing/278) | 细菌防御蛋白或感知左手 Z-DNA | 上 1 下 2 | 3 | 0 |
-| [#279](https://conjectures.claude.com/genome-gazing/279) | 动物免疫相关 GTP 酶可能源自细菌家族 | 上 1 下 2 | 2 | 0 |
-| [#310](https://conjectures.claude.com/genome-gazing/310) | 大西洋火体虫可能遗传发光共生菌 | 上 1 下 2 | 3 | 0 |
-| [#311](https://conjectures.claude.com/genome-gazing/311) | 收缩注射系统可能携带 RNA 聚合酶 | 上 1 下 2 | 3 | 0 |
-| [#315](https://conjectures.claude.com/genome-gazing/315) | 细菌 XPB 可能也有 p52 样伙伴 | 上 1 下 2 | 3 | 0 |
-| [#317](https://conjectures.claude.com/genome-gazing/317) | Thoeris 系统中的 HET 样结构域或参与 NAD+ 水解 | 上 1 下 2 | 1 | 0 |
-
-## 8　动物与人类生物学
-
-21 条，75 个科研图文件。
-
-| 官网编号 | 中文题名 | 主图版式 | 证据图 | 实验图 |
-|---|---|---|---:|---:|
-| [#22](https://conjectures.claude.com/genome-gazing/22) | 鲨鱼的主要嗅觉受体或属于 GPR139 样家族 | 上 1 下 2 | 3 | 0 |
-| [#38](https://conjectures.claude.com/genome-gazing/38) | 蜂鸟可能丢失 MHC Ⅰ类呈递及 CD8 T 细胞 | 上 1 下 2 | 3 | 0 |
-| [#111](https://conjectures.claude.com/genome-gazing/111) | 河马或独立演化出仅含重链的 IgG | 上 1 下 2 | 2 | 0 |
-| [#25](https://conjectures.claude.com/genome-gazing/25) | 人 LINC03112 或编码 42 残基微肽 | 上 1 下 2 | 1 | 0 |
-| [#35](https://conjectures.claude.com/genome-gazing/35) | 海绵和刺胞动物祖先或保留组氨酸合成 | 上 1 下 2 | 3 | 0 |
-| [#79](https://conjectures.claude.com/genome-gazing/79) | 深海钻光鱼类或只遗传一对预组装抗体基因 | 上 1 下 2 | 3 | 0 |
-| [#14](https://conjectures.claude.com/genome-gazing/14) | 部分跳鼠可能缺少 γδ T 细胞 | 上 1 下 2 | 3 | 0 |
-| [#152](https://conjectures.claude.com/genome-gazing/152) | 人类热点的短串联重复新增或偏母源 | 上 1 下 2 | 3 | 0 |
-| [#207](https://conjectures.claude.com/genome-gazing/207) | 鲨鱼或有第五类 T 细胞受体样链 | 上 1 下 2 | 2 | 0 |
-| [#220](https://conjectures.claude.com/genome-gazing/220) | 灵长类保留的逆病毒候选基因 cXnorep39 | 上 1 下 2 | 2 | 0 |
-| [#229](https://conjectures.claude.com/genome-gazing/229) | 部分锄足蟾和髭蟾类可能缺失 BRCA1 | 上 1 下 2 | 1 | 0 |
-| [#233](https://conjectures.claude.com/genome-gazing/233) | 睡眠慢波的神经电流或直接影响 MRI 相位 | 上 1 下 2 | 4 | 0 |
-| [#235](https://conjectures.claude.com/genome-gazing/235) | 部分螨形总目物种或在缺少 POLE1 时复制 DNA | 上 1 下 2 | 3 | 0 |
-| [#252](https://conjectures.claude.com/genome-gazing/252) | 穿山甲与跳鼠可能独立丢失 PD-1 | 上 1 下 2 | 1 | 0 |
-| [#36](https://conjectures.claude.com/genome-gazing/36) | 蛭态轮虫可能自主合成分支酸 | 上 1 下 2 | 3 | 0 |
-| [#271](https://conjectures.claude.com/genome-gazing/271) | 刺胞动物谷氨酸受体近缘蛋白或为钾通道 | 上 1 下 2 | 3 | 0 |
-| [#273](https://conjectures.claude.com/genome-gazing/273) | 内耳毛细胞基因或在哺乳动物中多次成组丢失 | 上 1 下 2 | 2 | 0 |
-| [#281](https://conjectures.claude.com/genome-gazing/281) | 人 SRL 常见移码可能降低并缩短长型蛋白 | 上 1 下 2 | 3 | 0 |
-| [#289](https://conjectures.claude.com/genome-gazing/289) | 灯笼鱼等四支鱼类可能缺少促黄体生成素 | 上 1 下 2 | 3 | 0 |
-| [#290](https://conjectures.claude.com/genome-gazing/290) | 同名 MC38 样本可能来自至少四个独立肿瘤 | 上 1 下 2 | 4 | 0 |
-| [#292](https://conjectures.claude.com/genome-gazing/292) | 人内质网蛋白 ERFAD 或参与色氨酸溴化 | 上 1 下 2 | 2 | 0 |
-
-[统计口径与例外](web-standard.md) · [来源与许可边界](../NOTICE.md)
+| Design guide | Entry | Main layout | Evidence | Experimental | Source |
+|---|---|---|---:|---:|---|
+| [#22](entries/08.md#entry-22) | GPR139 relatives may be the predominant olfactory receptors in sharks | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/22) |
+| [#38](entries/08.md#entry-38) | Possible loss of MHC class I presentation and CD8 T cells in hummingbirds | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/38) |
+| [#111](entries/08.md#entry-111) | Heavy-chain-only IgG may have evolved independently in hippos | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/111) |
+| [#25](entries/08.md#entry-25) | Human LINC03112 may encode a micropeptide of 42 amino acids | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/25) |
+| [#35](entries/08.md#entry-35) | Histidine synthesis may have persisted in the ancestor of sponges and cnidarians | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/35) |
+| [#79](entries/08.md#entry-79) | Deep-sea bristlemouths may inherit a single pair of preassembled antibody genes | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/79) |
+| [#14](entries/08.md#entry-14) | Some jerboa species may lack γδ T cells | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/14) |
+| [#152](entries/08.md#entry-152) | New short tandem duplications at human mutation hotspots may show a maternal bias | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/152) |
+| [#207](entries/08.md#entry-207) | Sharks may have a fifth type of T cell receptor-like chain | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/207) |
+| [#220](entries/08.md#entry-220) | Many monkeys and apes retain the candidate retroviral gene cXnorep39 | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/220) |
+| [#229](entries/08.md#entry-229) | Possible loss of BRCA1 in some spadefoots and mustache toads | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/229) |
+| [#233](entries/08.md#entry-233) | Neural currents accompanying sleep slow waves may directly affect MRI phase | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/233) |
+| [#235](entries/08.md#entry-235) | Some acariform mites may replicate DNA without POLE1 | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/235) |
+| [#252](entries/08.md#entry-252) | Pangolins and jerboas may have lost PD-1 independently | One above two | 1 | 0 | [Source](https://conjectures.claude.com/genome-gazing/252) |
+| [#36](entries/08.md#entry-36) | Bdelloid rotifers may synthesize their own chorismate | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/36) |
+| [#271](entries/08.md#entry-271) | Some cnidarian glutamate receptor homologs may conduct potassium selectively | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/271) |
+| [#273](entries/08.md#entry-273) | Mammals may have repeatedly lost groups of inner ear hair cell genes | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/273) |
+| [#281](entries/08.md#entry-281) | A common human SRL frameshift may shorten the long isoform and reduce expression | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/281) |
+| [#289](entries/08.md#entry-289) | Four fish lineages, including lanternfishes, may lack luteinizing hormone | One above two | 3 | 0 | [Source](https://conjectures.claude.com/genome-gazing/289) |
+| [#290](entries/08.md#entry-290) | Samples labeled MC38 may derive from at least four independent tumors | One above two | 4 | 0 | [Source](https://conjectures.claude.com/genome-gazing/290) |
+| [#292](entries/08.md#entry-292) | Human endoplasmic reticulum protein ERFAD may contribute to tryptophan bromination | One above two | 2 | 0 | [Source](https://conjectures.claude.com/genome-gazing/292) |

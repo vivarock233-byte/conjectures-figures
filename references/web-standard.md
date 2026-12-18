@@ -1,63 +1,60 @@
-# 官网图的实测参数与使用边界
+# How the website figures were measured
 
-数据来自 [Genome Gazing](https://conjectures.claude.com/genome-gazing)。清单依据 2026 年 12 月 18 日 [官网公开索引](https://conjectures.claude.com/data/index.json) 的 revision `1797526935`，取 270 条记录各自的当前版本。逐项来源和观测参数见 [atlas.json](atlas.json)。仅收录索引与分析，不提供图像副本。
+The sample covers all 270 entries in [Genome Gazing](https://conjectures.claude.com/genome-gazing) as they appeared on 18 December 2026. The [catalog index](https://conjectures.claude.com/data/index.json) reported revision `1797526935`. The [source index](atlas.json) contains measurements, entry numbers, plain-language titles and design notes. It records the source of each figure. The original site can change.
 
-## 图像计数与例外
+## What counts as a figure?
 
-| 分类 | 文件路径数 | 怎样使用 |
+| Category | Files | Counting rule |
 |---|---:|---|
-| 条目主图 | 270 | 每个编号一幅，先阅读整体布局与线型图例。 |
-| 证据图 | 766 | 762 个有图的证据段。#39、#44、#60、#178 各有一个段落同时包含两幅图。 |
-| 实验结果与验证 | 6 | #31、#34 分别含两图。#32、#33 的结果和验证各自共用同一图。 |
-| 科研图小计 | 1,042 | 正文里一共出现 1,044 次。按条目内文件路径去重得 1,042 个文件，再按 SHA-256 去重得 1,041 个不同图像文件。 |
-| 条目分享图 | 270 | 每条一幅，1200 × 630 像素。 |
-| 章节与站点设计 | 20 | 8 幅章节图，9 个首页图案，1 幅首辑封面和 2 张站点或首辑的分享预览图。 |
-| 配套论文 | 15 | 5 张正文图、10 张补充图。130 个面板已含在这些整图内。 |
-| 来源索引条数 | 1,347 | 按来源与文件路径计。各章的“科研图数”只计算上面前三类。 |
+| Main diagrams | 270 | One for each entry. |
+| Evidence figures | 766 | 762 evidence sections contain images. Entries #39, #44, #60 and #178 each have a section with two images. |
+| Experimental results and validation | 6 | Entries #31 and #34 use two images each. Entries #32 and #33 each reuse one image in two sections. |
+| Scientific figures | **1,042** | 1,044 image references resolve to 1,042 paths and 1,041 unique file contents. |
+| Social previews | 270 | One 1200 × 630 preview per entry. |
+| Site artwork | 20 | Eight chapter illustrations, nine home-page motifs, one issue cover and two site or issue previews. |
+| Paper | 15 | Five main figures and ten supplements. The 130 lettered panels are parts of those figures. |
+| Total | **1,347** | Counted by source and file path. Only the first three rows enter the chapter science totals. |
 
-- 所有条目共 1,312 个文件，原始大小 66,091,265 字节。逐项比对了官网路径标出的 SHA-256 及字节数。#52、#155 只有主图与分享封面，没有独立证据图文件。
-- [#172 的证据图](https://conjectures.claude.com/genome-gazing/172) 与 [#316 的证据图](https://conjectures.claude.com/genome-gazing/316) 文件名不同，字节完全一致。保留各自的上下文。不能把这两份图当成独立证据。
-- 只统计各条目当前发布版本及上述设计、论文文件。未将浏览器控件、网站图标、动态动画的逐帧画面、站外引用文献、非发布版本、Skill 自带示例与缩略预览计入。文件散列只能识别字节相同的文件，不能识别复用过的局部图像。
-- 一张实验结果图或论文裁图不能证明整条推测。266 条标为猜想，其中 18 条在测试，另有 4 条得到特定实验支持。
+The 1,312 entry files totaled 66,091,265 bytes at the time of analysis. Their byte counts and SHA-256 digests matched the catalog paths. Entries #52 and #155 have no separate evidence file. Each has a main diagram and a social preview. A chart appears in both [#172](https://conjectures.claude.com/genome-gazing/172) and [#316](https://conjectures.claude.com/genome-gazing/316) under different filenames with identical bytes. Keep both contexts and count the underlying evidence once.
 
-## 从源 SVG 提取的参数
+The scope excludes interface controls, icons, animation frames, unpublished revisions, external papers cited by the entries, and this project's own example graphics. Hashes identify identical bytes. A cropped panel reused elsewhere may have a different hash.
 
-所有 1,036 张条目 SVG 的根元素宽度均为 800 个 viewBox 单位，均声明 Inter 并嵌入字体。没有将网站图的用户单位直接替代论文排印的 pt。以下计数覆盖每张主图与证据图，按条目文件路径计算。
+At the snapshot date, 266 entries were conjectures, including 18 under testing. Four other entries had experimental support for specific findings. A study can establish a limited result while leaving its proposed mechanism open.
 
-| 指标 | 主图 | 证据图 |
+## SVG geometry
+
+All 1,036 research SVGs use an 800-unit viewBox width, declare Inter and include embedded type. Measurements use SVG user units. The values for the companion paper use print points.
+
+| Measure | Main figures | Evidence figures |
 |---|---|---|
-| 高度范围与中位数 | 640–816，中位数 640 | 254–1,245，中位数 448 |
-| 字母标号 | 269 幅 a–c，1 幅 a–b | 13 幅 a–c，456 幅 a–b，297 幅未标字母 |
-| 最常见版式 | 266 幅上通栏、下方两幅标号同高 | 440 幅左右双栏，16 幅上下两层 |
-| 最常见正文尺寸 | 15、14、16、17 | 15、16、14、17 |
-| 常见描边宽度 | 1、1.5、0.8、0.75 | 0.8、1、0.75、1.5 |
-| 边框图例 | 270 幅含 seen 和以 proposed 起头的文字 | 146 幅有同类图例，虚线也用于统计参照 |
+| Height | 640–816, median 640 | 254–1,245, median 448 |
+| Panel letters | 269 with a–c, one with a–b | 13 with a–c, 456 with a–b, 297 unlettered |
+| Common layouts | 266 with b and c on the same baseline | 440 side-by-side pairs and 16 stacked pairs |
+| Most common text sizes | 15, 14, 16, 17 | 15, 16, 14, 17 |
+| Common stroke widths | 1, 1.5, 0.8, 0.75 | 0.8, 1, 0.75, 1.5 |
+| Evidence key | All 270 use “seen” and a label starting with “proposed” | 146 have a similar key. Dashes can also mark a statistical reference. |
 
-### 颜色的出现频次
+## Color frequency
 
-每幅只要有一个元素显式把该十六进制颜色用于填充或描边即记一次，不按面积或对象数量加权。颜色角色会因具体条目改变。索引中的色样取高频非中性色，优先回到图例判断语义。
+Each file counts once per color explicitly recorded as a hexadecimal fill or stroke, independent of painted area or repeated objects. The roles below are practical starting points. Check the legend before transferring a color mapping.
 
-| 色值 | 主图中出现 | 证据图中出现 | 建议用途 |
+| Color | Main | Evidence | Typical role |
 |---|---:|---:|---|
-| `#1F1E1D` | 270 | 766 | 短标题、主标签 |
-| `#5E5D59` | 270 | 766 | 次级说明、单位 |
-| `#4D4C48` | 270 | 752 | 结构轮廓、轴线 |
-| `#D1CFC5` | 256 | 649 | 分隔线或对照底色 |
-| `#E08057` | 270 | 749 | 关注对象与关键读出 |
-| `#FADFCE` | 251 | 382 | 同一对象的浅色区域 |
-| `#557795` | 258 | 273 | 比较对象 |
-| `#CBD9E5` | 206 | 159 | 对照的浅色区域 |
-| `#F0D174` | 154 | 281 | 重点位点或局部提示 |
+| `#1F1E1D` | 270 | 766 | Titles and primary labels |
+| `#5E5D59` | 270 | 766 | Notes and units |
+| `#4D4C48` | 270 | 752 | Contours and axes |
+| `#D1CFC5` | 256 | 649 | Dividers or control fills |
+| `#E08057` | 270 | 749 | Focal objects and readouts |
+| `#FADFCE` | 251 | 382 | Lighter regions of the same object |
+| `#557795` | 258 | 273 | Comparator |
+| `#CBD9E5` | 206 | 159 | Light comparator fill |
+| `#F0D174` | 154 | 281 | Position or feature of interest |
 
-### 从坐标到可用的版式
+## Reusing the measurements
 
-1. **识别。** 解析 SVG 的文本与上级分组字号、粗细、坐标平移。根据粗体小写 a、b、c 的基线判断布局。这里的“未标字母”只说明没有相应编号。按源文件文字属性统计字号，按显式描边属性统计线宽。单幅记录列出高频值，较少出现的字号可能不在列表内。
-2. **开版。** 对 266 幅 b、c 基线同高的主图，a 的起始位置中位数为 (20, 27)，b 的基线中位数为 433，c 的起始横坐标中位数为 417.5。复制 [可编辑模板](../assets/web-layout.svg) 后，先删掉不需要的面板，按实际数据重算坐标与间距。模板是独立绘制的合成示例。
-3. **换算。** 目标字号 pt = SVG 字号 × 最终宽度 mm × 72 ÷ (25.4 × 800)。描边同理。15 单位在 160 mm 下约为 8.50 pt，在 85 mm 下只有 4.52 pt。后一种情况优先上下分图、精简长句或增大字号。
-4. **核对。** 在目标尺寸下检查同一对象能否从示意图追踪到证据图，轴、单位、分母与对照是否清晰。关闭颜色后再看一遍。若预期与实测在灰阶中混同，增加线型、位置或文字区分。原 SVG 采用嵌入字体，部分桌面编辑器可能回退到本机字体。对照浏览器显示确认字宽。
+1. Panel placement comes from the baseline coordinates of bold lowercase letters a, b and c, including inherited type properties and group translations. An unlettered drawing can contain several visual regions. The file-level lists report frequent font sizes, stroke widths and non-neutral colors. A rare value may be absent.
+2. Across 266 main figures with aligned b and c labels, the median starting coordinates for a are (20, 27). The median baseline for b is 433 and the median horizontal coordinate for c is 417.5. Use the [editable template](../assets/web-layout.svg) to set margins, then fit the data and remove unused panels.
+3. Printed size in points equals the SVG size multiplied by the final width in millimeters and by 72, divided by (25.4 × 800). A 15-unit label prints at 8.50 pt across 160 mm or 4.52 pt across 85 mm. Resize the text and reflow the layout for narrow columns.
+4. Follow each object from diagram to plot at final size. Check axes, controls, denominators, and color-independent cues. Desktop editors can substitute a different font, so compare text wrapping in the exported file with the browser rendering.
 
-## 资料入口
-
-[按章节逐条查看](genome-gazing.md) · [查图索引](atlas.json) · [逐幅主图案例](theme-style.md) · [证据图案例](evidence-style.md) · [论文制图参数](standard.md)
-
-从 Skill 根目录运行 `python3 scripts/atlas.py --verify` 可检查索引覆盖范围及条目关联。重新发表图像前请核实出处与使用权限。
+Use `python3 scripts/atlas.py --verify` to check index coverage. For a specific entry, use `python3 scripts/atlas.py --id 4 --guide`. The [complete index](genome-gazing.md) links all eight chapter guides.

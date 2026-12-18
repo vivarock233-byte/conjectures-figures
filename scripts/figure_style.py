@@ -12,17 +12,11 @@ C = json.loads((Path(__file__).resolve().parents[1]/'assets/palette.json').read_
 WIDTH = 459.75
 
 @contextmanager
-def style(zh=False, fontsize=6.4):
+def style(fontsize=6.4, *, font_family=None):
     """Isolated style, usable with regular pyplot plots and grids."""
     fonts = {f.name for f in fm.fontManager.ttflist}
     latin = next((f for f in ['Arial','Helvetica','Liberation Sans'] if f in fonts),'DejaVu Sans')
-    fam = [latin]
-    if zh:
-        cjk = next((f for f in ['Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',
-                                 'PingFang SC','SimHei','Noto Sans CJK JP','WenQuanYi Zen Hei'] if f in fonts),None)
-        if not cjk:
-            raise RuntimeError('未找到中文字体。请指定已安装的中文字体，或先使用英文示例。')
-        fam.append(cjk)
+    fam = [font_family or latin]
     with mpl.rc_context({
         'font.family':fam,'font.size':fontsize,'text.color':C['ink'],
         'axes.labelsize':fontsize,'axes.labelcolor':C['ink'],'axes.labelpad':2.8,

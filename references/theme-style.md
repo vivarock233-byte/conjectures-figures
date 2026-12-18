@@ -1,139 +1,139 @@
-# Genome Gazing 八章主图画法
+# Comparing main figure layouts across chapters
 
-按官网章节各选三张主图。点击编号可进入相应官网条目。每章先给出落笔顺序，再看三种排法分别如何解决图中的具体问题。题名沿用中文索引，推测的环节按原图保留不确定性。
+For each of the 270 main figures, see the [complete walkthroughs](genome-gazing.md). This shorter guide pairs related examples to show how the drawing changes when the scientific question changes. The numbered links open the corresponding research entries.
 
-## 先决定整幅图怎么分
+## Plan the layout
 
-首辑 270 张主图均宽 800 个 SVG 用户单位，其中 259 张高 640。266 张的 **b、c** 字母在同一条水平线上。起稿可先把 **a** 放在左上角，给标题右侧留出线型图例的位置。在下方排两幅较小的图，各配一句能单独读懂的小标题。再依内容调宽度和高度。
+All 270 main figures in the first collection span 800 SVG user units. Of these, 259 are 640 units tall and 266 place the labels **b** and **c** on the same baseline. Start with **a** at the upper left and leave room for a line-style key to the right of its title. Below it, place two smaller panels, each with a short title that makes sense on its own. Adjust the column widths and row heights to fit the content.
 
-- **先用一个对象串起全图。** 在 a 里画清它的形状、方向和颜色。到 b、c 里，把它缩成条形图的行标。长名称可以换行，数字和单位留在坐标旁。
-- **分开画身份与证据。** 常见蓝色 `#557795` 画参照，橙色 `#E08057` 画关注对象，黄色 `#F0D174` 标局部位置，暖灰 `#DEDCD1` 画共有部分。具体含义按每幅图确定。原图常用实线框标 seen、虚线框标 proposed。统计图中的虚框也可能指期望值，应在旁边另写含义。
-- **根据内容换版。** 对照图很宽时，让它占满一行。结构很高时，改成左图右表。三段内容都需要横向展开时，加高画布并依次通栏。下面的 #191 和 #032 分别给出后两种排法。
+- **Carry one object through the figure.** Establish its shape, orientation and color in a. Reduce it to a row label for the bar charts in b and c. Wrap long names and keep numbers and units close to the axes.
+- **Give identity and evidence separate visual cues.** A common palette uses blue `#557795` for the reference, orange `#E08057` for the subject, yellow `#F0D174` for a particular site and warm gray `#DEDCD1` for shared features. Check the key in each figure. Solid outlines often mean “seen” and dashed outlines “proposed.” In a chart, a dashed outline can also indicate an expected value. Label it locally.
+- **Let the comparison determine the layout.** Give a wide comparison a full row. Place a tall structure on the left and stack the charts on the right, as in #191. If all three panels need the full width, make the canvas taller and stack them, as in #032.
 
-## 1　新核苷酸与遗传密码
+## 1. New nucleotides and genetic codes
 
-先找两种读法中不动的那一列，把序列、识别结构和产物的中心对齐。给发生变化的字符或基团上色。缩小后若仍能从底部的产物逆向找到对应字符，两层之间的连线就已足够。
+Find a column that stays fixed across both readings. Align the centers of the sequence, the recognition structure and the product. Color the characters or chemical groups that change. At the final size, try tracing each product back to its corresponding characters. Add connectors only where the alignment leaves room for doubt.
 
-**[004　GAA 可能指定第 23 种氨基酸](https://conjectures.claude.com/genome-gazing/4) · 成对比较中的局部放大**
+**[#004 GAA may encode a 23rd amino acid in some soil bacteria](https://conjectures.claude.com/genome-gazing/4) · Paired close-ups**
 
-a 的左右两组都按 GAG、GAA 排列。四个密码子各向下对准一枚 tRNA 和肽链上的一个大圆。底部两个放大框把相同的化学骨架放在同一高度，只给末端基团加蓝、橙底。照此起稿时先复制两组骨架，再改差异处。右侧 165 Da 和下方候选结构的依据不同，保留 X、虚框和推测措辞，避免把质量直接写成已知身份。
+Both halves of a show GAG followed by GAA. Each of the four codons lines up with a tRNA and a large circle on the peptide chain. In the two insets below, duplicate the chemical backbone at the same height and use blue and orange shading only behind the terminal groups. The measured mass of 165 Da on the right leaves the residue’s identity open. Keep the X, the dashed outline and the tentative wording around the candidate structure.
 
-**[119　耐格里阿米巴的间隔回文甲基化](https://conjectures.claude.com/genome-gazing/119) · 同一位置的两种投影**
+**[#119 Naegleria may methylate gapped palindromes](https://conjectures.claude.com/genome-gazing/119) · Two views of the same sites**
 
-上、下两排各从左侧的双螺旋转为右侧的平行双链。上下链用相同的格子表示，圆形 Me 标记跟着目标碱基走。下排的间隔用跨两格中心的尺寸线标出，b、c 则只保留小格和连线。把盘曲对象画直时核对 5′、3′ 与标记所在链，尺寸线落在位点上，读者就无需从螺旋形状估距离。
+Each row opens with a double helix and ends with two straight strands drawn on matching grids. Keep each circular Me label on its target base. In the lower row, a dimension line joins the centers of the two relevant cells. Panels b and c retain just the cells and connectors. When straightening the helix, check the 5′ and 3′ ends and the strand carrying each mark. Measure the gap on the grid so readers can read it directly.
 
-**[191　丝状噬菌体样病毒或以 UCG 编码甘氨酸](https://conjectures.claude.com/genome-gazing/191) · 纵向结构配侧栏**
+**[#191 Some inovirus-like phages may read UCG as glycine](https://conjectures.claude.com/genome-gazing/191) · Tall structures beside stacked charts**
 
-a 占左侧约六成宽度，两个纵向展开的 tRNA 下端对齐同一行密码子。b、c 从横坐标 484 起上下排列。b 用两行小图说明对应关系，c 把两类结果并排成两幅共用行名的小图。结构较高时优先保留两组的共同基线。侧栏中的 0 与小于 1% 分别直标，防止短条一起消失。
+Panel a takes up roughly 60% of the width. The two upright tRNAs meet their codons on a common baseline. Panels b and c start at x = 484, one above the other. Two rows of small diagrams in b show the correspondence. In c, two side-by-side plots share row labels. Preserve the common baseline when fitting the tall structures and label 0 and <1% directly in the charts. At this scale both bars can disappear.
 
-## 2　自然界的基因编辑机制
+## 2. Nature's gene editors
 
-先画承载位点的细长底轨，再把上方单元的中心对准下方格子。需要比较数量时用轮廓和间距，需要比较位置时用垂直投影。模型中看不见的联系用虚线，在线旁给出它代表的关系。
+Draw a narrow track for the target sites. Center each recognition unit over the cells it contacts. Shape and spacing show how many sites each unit covers. Vertical alignment shows which ones. Use dashed lines for inferred contacts and label the relationship beside the line.
 
-**[051　GIY-YIG 核酸酶或每个重复识别两碱基](https://conjectures.claude.com/genome-gazing/51) · 用形状表示对应数目**
+**[#051 Some GIY-YIG nucleases may recognize two bases per repeat](https://conjectures.claude.com/genome-gazing/51) · Counting contacts by shape**
 
-上排蓝色模块各带一个凸起，下排橙色模块各带两个浅黄色凸起，对应格子上沿有相配的凹口。右端短标签概括一对一和一对二的差别。可先定格宽，再以格宽的整数倍排模块。中间标作 any 的格子单独留白。若将它也染成橙色，容易让人多读出一个对应位点。
+Each blue module in the top row has one projection. Each orange module below has two pale yellow projections. Matching notches run along the tops of the target cells. Short labels on the right summarize the one-to-one and one-to-two patterns. Set the cell width first and make each module a whole number of cells wide. Leave the central cell labeled “any” unfilled. An orange fill would imply another specific contact.
 
-**[183　CRISPR 相关转座子或替换两端之间的 DNA](https://conjectures.claude.com/genome-gazing/183) · 让连接面的宽度表达差异**
+**[#183 CRISPR-associated transposons may replace DNA between two targets](https://conjectures.claude.com/genome-gazing/183) · A point versus an interval**
 
-a 左侧从一个位置向下展开蓝色三角，右侧从两处边界向下铺开淡橙色矩形。右侧移出的三个黄色箭头另列在框外，b、c 把两端的标记缩成行标。先定位上下边界，再填连接面。若两边都画成扇形，单点与区间的区别就会消失。
+On the left of a, a blue triangle opens downward from a single site. On the right, a pale orange rectangle extends down from two boundaries. Three displaced yellow arrows sit outside the box. Panels b and c reuse the end markers as row labels. Mark the boundaries on both tracks before shading the area between them. A fan on both sides would hide the distinction between a single insertion site and a replaced interval.
 
-**[319　动物转座酶或跨核小体两圈读取 DNA](https://conjectures.claude.com/genome-gazing/319) · 从一条线换到空间视图**
+**[#319 An animal transposase may read two turns of nucleosomal DNA](https://conjectures.claude.com/genome-gazing/319) · Sequence to spatial model**
 
-左下两枚黄色区块用尺寸线标出 80 bp。右侧把同色区块放在相邻两圈，橙色螺旋竖跨其间，整个空间模型置于虚框中。由平面转到立体时保留区块颜色和残基编号，让前后遮挡交代深度。将 80 bp 标在链路上，避免让它像两圈间的直线高度。
+A dimension line at lower left places two yellow blocks 80 bp apart. On the right the same blocks sit on neighboring turns, with an upright orange helix bridging them. A dashed box encloses the proposed model. Keep the colors and residue numbers across views and use overlap to show depth. Put the 80 bp label along the DNA path so readers can distinguish sequence distance from the height between turns.
 
-## 3　剪接的新机制与例外
+## 3. Novelties and oddities in splicing
 
-先选读者需要追踪的对象。追踪片段来源时画汇聚线，追踪同一位置时画窄色带，追踪首尾关系时标明端点。给每种连线一个明确用途，能靠坐标对齐的地方就省掉箭头。
+Decide what the reader needs to follow. Converging lines trace fragment origins, narrow bands mark a shared position and labeled ends show how segments join. Assign each connector one role. Omit arrows where alignment alone establishes the correspondence.
 
-**[001　纤毛虫或用 1 和 2 nt 外显子拼密码子](https://conjectures.claude.com/genome-gazing/1) · 从分散小块到连续读框**
+**[#001 Some ciliates may assemble codons from 1- and 2-nt exons](https://conjectures.claude.com/genome-gazing/1) · From scattered exons to a reading frame**
 
-a 右侧把黄色窄块和橙色宽块交替放在长轴上，再用细箭头依次收拢到下方。短括框圈出每一对，c 把同一串小块配上错位的括线。画这类图时锁住块的顺序和相对宽度，只移动分组括线。若把格子一起平移，就很难看出读框变了多少。
+On the right of a, narrow yellow blocks alternate with wider orange ones along a track. Fine arrows gather them in order on the row below, where short brackets group them in pairs. Panel c shows the same blocks with offset brackets. To compare reading frames, fix the order and relative widths of the blocks and shift only the brackets. Moving the cells with them hides the size of the shift.
 
-**[097　Filamoeba 模板链断端与 RNA 编辑共定位](https://conjectures.claude.com/genome-gazing/97) · 三条轨道共用位置**
+**[#097 Filamoeba template-strand ends coincide with RNA editing sites](https://conjectures.claude.com/genome-gazing/97) · One coordinate across three tracks**
 
-a 右侧两条浅黄窄带从上方的片段末端穿过中间的断口，落在下方的加号和叉号上。b 又以同色圆点标出中间一列。画的时候先定断点的横坐标，把长短不同的片段向同一端对齐。色带说明位置重合，带有因果方向的箭头仍需保留推测标记。
+On the right of a, two pale yellow bands run from fragment ends through proposed breaks to the plus and cross symbols for RNA gains and losses. Yellow dots mark the central column in b. Set the horizontal coordinate of each break first and align the relevant ends of fragments of different lengths. The bands show coincidence. Mark any arrow suggesting a causal link as a hypothesis.
 
-**[143　阿斯加德古菌的倒序 5S rRNA 或环化](https://conjectures.claude.com/genome-gazing/143) · 用端点追踪拓扑变化**
+**[#143 Permuted 5S rRNA in Asgard archaea may form a circle](https://conjectures.claude.com/genome-gazing/143) · Following the ends**
 
-左侧两根交叉箭头交代深浅两段互换。中间的橙色曲线两端各有黄点，转为圆形后，在圆顶合成一个接点。右端再给出折叠形状，c 用小圆和弧箭头回指主图。先画两端，再定接点，最后画圆。保留不同深浅与虚线轮廓，让读者分清片段顺序与推测的闭合状态。
+Crossed arrows at left show the light and dark segments trading places. Yellow dots at the ends of the orange curve meet at a single junction at the top of the circle. The folded form appears on the right, and a small circle with a curved arrow recalls it in c. Draw the ends first, then the junction and finally the circle. Retain the two shades for segment order and a dashed outline for the proposed closure.
 
-## 4　中心法则的延伸
+## 4. Extensions of the central dogma
 
-涉及多个连续状态时，先决定读者要逐步读、沿分支读，还是逐列核对。三种读法分别适合编号分格、共用起点的岔路和上下对齐的矩阵。本章三张主图恰好各示范一种。
+For a series of states, decide whether readers should follow steps in time, trace alternative outcomes or compare positions one by one. The three examples use numbered frames, branches from a shared starting point and a matrix of aligned characters, respectively.
 
-**[024　海洋动基体生物或拼用多条模板构建 mRNA](https://conjectures.claude.com/genome-gazing/24) · 编号四格**
+**[#024 A marine kinetoplastid may build mRNA from several guide RNA templates](https://conjectures.claude.com/genome-gazing/24) · Four numbered steps**
 
-a 顶部用两行交代蓝、橙色段的含义，接着按左上、右上、左下、右下排四步。深灰段、蓝色段和浅色下链在各格重复，橙色段随步骤累积。画布高 710，给下方证据留出空间。先复制同一套条带再逐格修改，固定文字方向和格距。序列过长时缩短非重点区，并明确标出省略处。
+Two lines at the top of a explain the blue and orange segments. The four frames read left to right across the top row, then the bottom row. Copy the dark gray and blue segments and pale lower strand into each frame, adding orange segments as the steps progress. Keep the lettering upright and the gaps uniform. The canvas is 710 units tall to accommodate the evidence below. Mark any omissions when shortening long stretches of sequence outside the region of interest.
 
-**[026　人细胞或重新连接并翻译 RNase L 切开的 RNA](https://conjectures.claude.com/genome-gazing/26) · 一个起点分两路**
+**[#026 Human cells may rejoin and translate RNase L cleavage products](https://conjectures.claude.com/genome-gazing/26) · Two possible outcomes**
 
-上方的切开状态向右通往逐渐变小的碎片，向下的两根橙色虚线则在新接头处汇合。窄橙条在下排重复，最后又出现在 c 右侧的小图里。让常见去向沿水平实线走，把候选去向错开一层。只给推测分支加虚线，别让同一条连续箭头串起两个备选结果。
+From the cleaved RNA at the top, a solid path runs right toward progressively smaller fragments. Two dashed orange lines descend to a proposed new junction. The narrow orange strip recurs along the bottom row and at the right of c. Draw the familiar outcome horizontally and give the proposed branch its own level. Dash only that branch. One continuous arrow through both outcomes would imply a sequence of events.
 
-**[040　绿藻内共生体可能大幅改写富含终止信号的 RNA](https://conjectures.claude.com/genome-gazing/40) · 逐列对照的字符带**
+**[#040 A green algal endosymbiont may extensively edit transcripts rich in stop codons](https://conjectures.claude.com/genome-gazing/40) · Comparing characters by column**
 
-左右两列共用 DNA、转录本、编码 mRNA 和蛋白质行名。窄块的高矮区分两类碱基，黄色和橙色分别标出关注的片段与差异位点。右列用短虚箭头逐一连接变化，b、c 沿用缩小的字符带。先固定列距和两档高度，紧邻色带给出图例，免得高低格被当作定量柱形图。
+The two columns share row labels for DNA, transcript, coding mRNA and protein. Two block heights distinguish base classes. Yellow marks the region of interest and orange picks out differences. Short dashed arrows connect individual changes on the right. Panels b and c reuse smaller versions of these strips. Fix the column spacing and both heights first, then place a key beside the strips to make clear that height encodes a category.
 
-## 5　基因组重排与染色体生物学
+## 5. Genome rearrangement and chromosome biology
 
-先把不变的侧翼、边界或参照轨道画好。重排只改边界内的内容。全长与局部各配自己的尺度，给关键方向加箭头或端点。最后从统计图的分类行标反查主图，确认每一类都有可指认的图形。
+Draw the unchanged flanks, boundaries or reference track first. Alter only the sequence inside the boundaries. Give the full view and close-up separate scales and mark important directions with arrows or labeled ends. Check that each category in the charts has a recognizable counterpart in the main diagram.
 
-**[049　蛾蝶染色体或由其他染色体碎片拼成](https://conjectures.claude.com/genome-gazing/49) · 从全长到细部**
+**[#049 Moth and butterfly chromosomes may incorporate fragments of other chromosomes](https://conjectures.claude.com/genome-gazing/49) · Whole chromosome and close-up**
 
-上排用三块长蓝条交代常规拼接。下排从多根染色体上的细橙条，经过虚框中的短单元，汇入右侧一段密纹。密纹下方的梯形放大窗另标片段数、中位长度和接头。画到单线快小于输出分辨率时，改用概括性纹理和放大窗，实际数量靠数字交代，避免读者逐条数纹理。
+Three long blue blocks show conventional joining in the top row. Below, thin orange strips from several chromosomes pass through short units in a dashed box and converge into a dense pattern at right. A trapezoidal enlargement underneath shows junctions, fragment count and median length. When individual lines approach the resolution limit, switch to a representative texture with an inset. Print the actual count so readers have no reason to count the strokes.
 
-**[055　雀鳝或借倒位切换 CD2 家族基因](https://conjectures.claude.com/genome-gazing/55) · 固定边界看方向**
+**[#055 DNA inversion may switch CD2-family gene expression in gars](https://conjectures.claude.com/genome-gazing/55) · Fixed boundaries and reversed arrows**
 
-上下两行用同一对竖线框定橙色片段，片段里的箭头反向，两条交叉虚线精确连接相反的端点。右侧由同一条鱼引出两种图符，b 的鱼形行标逐个对准条形。先锁住断点和两侧基因，再翻转中间箭头。右下 c 的橙色条从非零位置起，表示范围，重画时要保留左右端点和范围标签。
+The same two vertical lines bound the orange segment in both rows. Fix the breakpoints and flanking genes, reverse the internal arrows and join opposite ends with crossed dashed lines. At right, two symbols branch from a single fish. In b, each fish icon lines up with its bar. The orange bar in c starts above zero because it spans a range. Preserve both endpoints and the range label.
 
-**[177　肠道细菌的 GC 偏斜还可能标记重排](https://conjectures.claude.com/genome-gazing/177) · 轮廓与地标对齐**
+**[#177 GC skew may mark rearrangements in a gut bacterium](https://conjectures.claude.com/genome-gazing/177) · Aligning a profile to landmarks**
 
-a 上排用一个蓝色台阶示意整体变化。下排橙色折线多次回落、跃升，三个上跳位置分别对准下方的重复块或断口。b 将重复、断口和两者皆无缩成三个行标，c 再分组画出各自结果。先排地标再画折线，给示意轮廓和下方定量坐标分配独立空间，避免读者从示意高度估算数值。
+The blue reference profile in a steps up once. The orange profile below falls and rises repeatedly. Three upward steps align with repeat blocks or breaks on the track beneath. Panel b reduces repeats, breaks and neither feature to three row labels. Panel c groups the results by category. Place the landmarks before tracing the profile. Keep the schematic heights visually separate from the quantitative axes below so readers know where to read values.
 
-## 6　移动 DNA 与基因转移
+## 6. Mobile DNA and gene transfer
 
-先区分容器和内容物。宿主用轮廓、剪影或文字定位，跨场景追踪的片段保留同一颜色。再决定连线要表示包含、对应、共同来源还是推测移动。方向未定时写明不确定性，避免仅凭箭头朝向指定来源。
+Distinguish the host from the material it carries. Identify hosts by outlines, silhouettes or names and keep the tracked segment the same color throughout. Decide whether a line means containment, correspondence, shared ancestry or proposed movement. State when direction is unknown and use an undirected link in that case.
 
-**[039　毛霉目或遗传碎片化的巨病毒基因组](https://conjectures.claude.com/genome-gazing/39) · 容器里的重复单元**
+**[#039 Mucorales molds may inherit fragmented giant-virus genomes](https://conjectures.claude.com/genome-gazing/39) · Repeated units inside a host**
 
-左侧六边形里是一根连续折返的线，中间宿主边界里是一组分散小环，右侧孢子内的小环进一步缩小。黄色短段帮助追踪其中一类成分。先画实线外轮廓，再在内部单独圈出虚线假设区。环的疏密用于提示形态，具体数量交给标注。b 的虚框另有 expected 字样，表示预期的数量。
+A continuous line folds back and forth inside the hexagon on the left. Scattered small rings fill the host in the center, and smaller rings appear inside the spore on the right. Short yellow segments track one component. Draw the solid outer boundary and enclose the proposed state inside it with a separate dashed outline. Use ring density to suggest the arrangement and labels to give counts. In b, the dashed box labeled “expected” denotes an expected count.
 
-**[206　同一移动元件或跨越细菌与古菌](https://conjectures.claude.com/genome-gazing/206) · 一物分两端**
+**[#206 One mobile element may insert into both bacterial and archaeal DNA](https://conjectures.claude.com/genome-gazing/206) · One element in two hosts**
 
-左边是一条蓝色参照路径，右边一个环向下分到两个宿主。左支黄菱形、右支绿圆形，橙色主体沿两支保持一致。b 把菱形和圆形直接做成行标，c 则换成两种宿主外形。作图时让左右分支分别垂直落下，把推测的横向关系单独放在两宿主之间，避免与上方连线交叉。
+A blue reference path runs down the left. At right a ring branches toward two hosts. The left branch carries a yellow diamond and the right a green circle, while the element stays orange on both. Panel b uses the diamond and circle as row labels. Panel c uses host silhouettes. Drop each branch vertically and place the proposed horizontal connection between the hosts, clear of the lines above.
 
-**[286　珊瑚与海葵类群间或多次水平转移长 DNA](https://conjectures.claude.com/genome-gazing/286) · 两根立柱之间放比较量**
+**[#286 Corals and anemones may have exchanged long DNA segments repeatedly](https://conjectures.claude.com/genome-gazing/286) · Comparing two chromosomes**
 
-两侧物种剪影各靠一根竖直染色体。顶部的蓝线从共同祖先分叉，中间两条 0–100% 的横条比较一致性，下方的大虚箭头连接橙色片段。先给百分比条留出相同的宽度，把片段长度括号放在外侧。若材料只支持相似性，保留横条并用无向连接标明对应，单向推断须另加说明。
+Each species silhouette sits beside an upright chromosome. A blue line branches from a common ancestor above, two 0–100% bars compare sequence identity in the middle and a large dashed arrow joins the orange segments below. Reserve equal widths for the percentage scales and put length brackets on the outside. When the evidence establishes only similarity, keep the bars and use an undirected link. Explain the basis for any proposed direction of transfer separately.
 
-## 7　细胞复杂性的起源
+## 7. Origins of cellular complexity
 
-让分子、基因、结构或谱系在不同面板间保持可追踪。跨层次时至少保留一项共同识别特征，例如同名同色、相同的轮廓缺口或同一个分叉点。每次换尺度都重新交代图中长度的意义。
+Keep each molecule, gene, structure or lineage recognizable across panels. When moving between levels, retain at least one shared cue, such as a name and color, a notch in an outline or a branch point. Explain what length represents whenever the scale changes.
 
-**[032　大肠杆菌 Ebg 能切开胶原来源的 Gal-Hyl](https://conjectures.claude.com/genome-gazing/32) · 三条通栏**
+**[#032 Purified E. coli Ebg cleaves collagen-derived Gal-Hyl](https://conjectures.claude.com/genome-gazing/32) · Three full-width rows**
 
-原图加高到 800 × 770，a、b、c 的标号都从 x = 20 起。上层画两排分子，中层画带 1 kb 比例尺的基因邻域，下层画横跨膜区的候选通路。橙色 Ebg 与绿色伙伴跨层对应。先排最长的横行，再按名称配色。比例尺只留在基因行，底部路径单独保留虚线，避免把局部证据扩展成整条通路的确认。
+On an 800 × 770 canvas, the labels a, b and c all start at x = 20. Two rows of molecules sit above a gene neighborhood with a 1 kb scale bar. A proposed pathway spans the membrane below. Lay out the longest row first and carry orange Ebg and its green partner across panels. Keep the scale bar on the gene map alone. The dashed pathway preserves the distinction between the cleavage demonstrated with purified Ebg and the proposed sequence of cellular steps.
 
-**[161　海岸淤泥中的 X11 可能位于真核干系](https://conjectures.claude.com/genome-gazing/161) · 参照树与候选枝**
+**[#161 X11 from coastal mud may branch from the eukaryote stem](https://conjectures.claude.com/genome-gazing/161) · A reference tree and a candidate branch**
 
-左侧窄栏给出简化参照树，右侧宽栏在相似骨架上加橙色虚枝。末端用细胞图符作标签，候选细胞里的问号与虚线相呼应。b、c 的横轴都标明支持度，并用浅色块标出范围。先把两幅树的共同类群排成相同顺序，再插入新枝。未给分支长度尺度时，枝长只为安排版面，支持度另读下方的轴。
+The narrow left column holds a simplified reference tree. The wider tree on the right adds a dashed orange branch to a similar backbone. Cell icons label the tips, with a question mark inside the candidate cell. Order the shared taxa consistently before inserting the new branch. Without a branch-length scale, use branch lengths for spacing alone. Read support from the horizontal axes in b and c, where pale bands show ranges.
 
-**[223　卵菌和硅藻脱氨酶或含 CARF 近缘结构域](https://conjectures.claude.com/genome-gazing/223) · 结构域轮廓和真实细节分开排**
+**[#223 Oomycete and diatom deaminases may contain a CARF-like domain](https://conjectures.claude.com/genome-gazing/223) · Domain outlines and structural detail**
 
-a 上下两排都把有缺口的结构域放在相同位置，右侧接灰色伙伴。橙色虚框、问号和向下虚箭头分别标明结构域、配体和演化关系的不确定性。b 的条形图旁另放橙灰两色的折叠叠合图，并配独立图例。先用简化轮廓讲清相对位置，再为有来源的结构渲染留出独立位置。简图中的凹槽不能用来量取结合口袋尺寸。
+Both rows in a place the notched domain in the same position with a gray partner on its right. An orange dashed box, a question mark and a dashed downward arrow flag uncertainty about the domain, ligand and evolutionary relationship, respectively. Beside the bars in b, an orange and gray structural superposition has its own key. Use simple outlines for relative positions and reserve a separate space for the rendering from structural data. The schematic notch gives no measure of binding-pocket size.
 
-## 8　动物与人类生物学
+## 8. Animal and human biology
 
-先确定比较单位是物种、亲本还是样本组。给它们分配稳定的行、列或形状，并在下方统计图复用。用文字明确“未检出”“不完整”“零计数”和“推测缺失”，避免用同一种空白代替这些状态。
+Choose the unit of comparison first, whether species, parent or sample group. Assign each a consistent row, column or shape and reuse it in the charts. Label “undetected,” “incomplete,” “zero events” and “proposed loss” separately. A blank cell alone cannot distinguish them.
 
-**[038　蜂鸟可能丢失 MHC Ⅰ类呈递及 CD8 T 细胞](https://conjectures.claude.com/genome-gazing/38) · 在原位保留空轮廓**
+**[#038 Hummingbirds may have lost MHC class I antigen presentation and CD8 T cells](https://conjectures.claude.com/genome-gazing/38) · Empty outlines in place**
 
-蓝色雨燕与橙色蜂鸟上下排列。上排实心块、下排锯齿断块、虚线空框和两排共有的灰块，分别交代不同状态。右侧保留与上排同位置的空轮廓，b 复用破损图标，c 复用鸟形。先复制完整行，再逐格替换状态，保留未变的参照块。虚线框边应写清未找到的是哪一项。
+A blue swift sits above an orange hummingbird. Copy the complete upper row, then replace individual solid blocks with jagged fragments or empty dashed boxes while keeping the shared gray blocks fixed. At right, leave the empty outline aligned with its counterpart above. Panel b reuses the broken icon and c the bird silhouettes. Name the feature that went undetected beside each dashed box.
 
-**[152　人类热点的短串联重复新增或偏母源](https://conjectures.claude.com/genome-gazing/152) · 跨两行的热点带**
+**[#152 New short tandem duplications at human hotspots may be predominantly maternal](https://conjectures.claude.com/genome-gazing/152) · A hotspot across two tracks**
 
-父母两条水平轨道上用倒三角表示事件，淡黄色竖带同时穿过两条轨道。局部的橙色三角向上堆叠，右边另有亲子两排数字格说明重复。c 把蓝、橙两类做成等长的百分比堆叠条。先画贯穿两行的底色，再加符号，最后补分母。示意图的三角数量与下方实际比例要分开读。
+Inverted triangles mark events on the two parental tracks. Draw a pale yellow band through both tracks, then stack orange triangles at the hotspot. Two rows of numbered cells at right show the repeat in parent and child. Panel c uses equal-length blue and orange percentage stacks. Add the denominators last. Read the proportions from those bars, since the triangles above illustrate clustering and need not reproduce the observed counts.
 
-**[290　同名 MC38 样本可能来自至少四个独立肿瘤](https://conjectures.claude.com/genome-gazing/290) · 用形状保持分组身份**
+**[#290 MC38 samples may come from at least four independent tumors](https://conjectures.claude.com/genome-gazing/290) · Keeping groups distinct by shape**
 
-左侧从一个来源分出三支，共有圆点与新增星形分别出现。右侧四列各自上下对应，以方形、三角、菱形和五边形区分，其中前三组都用橙色。b、c 继续沿用前两组的小符号。先分配形状，再加颜色和组名。缩到成稿大小时检查方形与菱形能否分清，保留各列研究数和候选来源的限定词。
+On the left, one source gives rise to three branches with dots for shared mutations and stars for new ones. On the right, four vertically aligned groups use a square, triangle, diamond and pentagon. The first three share the same orange. Panels b and c reuse the first two symbols. Assign shapes before adding colors and names. Check that square and diamond remain distinct at final size. Retain each column’s study count and the qualifiers on the proposed origins.

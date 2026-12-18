@@ -1,148 +1,148 @@
-# Genome Gazing 证据图选型
+# Choosing an evidence figure for Genome Gazing
 
-先确定读者需要判断什么，再找对应的图形。下列 16 个例子取自 16 条不同记录，链接打开官网条目，请在页面内查阅相应证据段。文中数字用于解释原图的读法，迁移时须换成当前数据。
+Start with the judgment the reader needs to make. Each of the 16 examples links to a different entry. The number after “Evidence figure” counts charts in the evidence sections, skipping sections without a chart. All values describe the source figures. Substitute your own data when adapting a layout.
 
-| 读者要判断的问题 | 优先查看 |
+| What does the reader need to judge? | Examples |
 |---|---|
-| 两个候选值能否区分，某种差异是否跨样本出现？ | 01 质量差与检出状态、02 窄区间、03 对数排名、04 双向比例 |
-| 差异有多大，哪些数字容易被忽略？ | 05 零与低频、06 观测与期望、07 位点范围、08 倍数与区间 |
-| 哪些位置或分子支持图中的关系？ | 09 读段覆盖、10 多对一连接、11 上游位置、12 逐位匹配 |
-| 一项推断用了哪些信息，结论能走多远？ | 13 隐藏位置、14 分箱趋势、15 结构与序列、16 多项阴性结果 |
+| Can two candidates be distinguished? Does a difference recur across samples? | 01 Mass and detection, 02 Narrow ranges, 03 Ranks on a log scale, 04 Mirrored percentages |
+| How large is the difference? Which values are easy to miss? | 05 Zero and rare events, 06 Observed and expected counts, 07 Ranges across sites, 08 Fold changes and intervals |
+| Which positions or molecules support a relationship? | 09 Read coverage, 10 Many-to-one connections, 11 Upstream distances, 12 Site-by-site matches |
+| What information supports the inference? How far does it extend? | 13 Masked positions, 14 Binned trends, 15 Structure and sequence, 16 Negative results |
 
-**从原图读版面。** 这组 SVG 的 `viewBox` 宽度均为 800 个用户单位。多面板图常用 21 号粗体小写字母、19 号短句和 14–17 号图内文字。按 160 mm 等比输出时，15 个用户单位约合 8.5 pt。正文常为 `#1F1E1D`，次要说明为 `#5E5D59`，主要数据常为橙色 `#E08057`，第二对象可用蓝色 `#557795`，对照常用暖灰 `#D1CFC5`。先看本图图例再决定虚线含义。第 06 例用虚线表示期望，第 15 例下半图用虚框表示未找到相应特征。
+**Reading the source layouts.** These SVGs have a `viewBox` width of 800 user units. Common type sizes are 21 units for bold lowercase panel letters, 19 for short titles and 14–17 for labels. At an output width of 160 mm, 15 units corresponds to about 8.5 pt. Typical colors are `#1F1E1D` for text, `#5E5D59` for secondary notes, orange `#E08057` for the main series, blue `#557795` for a second series and warm gray `#D1CFC5` for controls. Check the local key for dashed lines. They mark expected values in example 06 and features that went undetected in the lower panel of example 15.
 
-## 一、直接比较两个解释
+## 1. Compare two explanations directly
 
-### 01　把可计量的差异与仅有的检出记录分开
+### 01 Separate mass measurements from detection records
 
-[#004 · 证据 1](https://conjectures.claude.com/genome-gazing/4) 左侧蓝、橙两柱下方各有一个残基圆和一个密码子框，柱顶标 18、37 次测量，细括号标出 +36 Da。右侧上方按土壤样本成对画出匹配谱图数，下方两行只标“检出”。
+[#004 · Evidence figure 1](https://conjectures.claude.com/genome-gazing/4) A residue symbol and a boxed codon sit below each of the blue and orange bars on the left. The bars carry counts of 18 and 37 measurements, with a fine bracket marking +36 Da. On the right, the upper rows pair counts of matched spectra by soil sample. The bottom two rows say only “detected.”
 
-**用法**　同一对象在不同来源中的证据精度不一时，让数值共用坐标轴，让有无记录单列。比较差值时，括号两端直接对齐两个读数。
+**Design.** Where sources differ in precision, put measured values on a shared axis and give presence or absence a separate column. Align the tips of the difference bracket with the two readings.
 
-**易误读之处**　测量次数、谱图匹配数和检出样本数分属不同层次。只知道检出时画一根长度为 1 的条，会凭空增加一次定量测量。
+**Pitfall.** Measurements, matched spectra and positive samples are different units of observation. A bar of length 1 for a detection alone would invent a quantitative result.
 
-### 02　用窄区间判断候选值与测量结果是否相容
+### 02 Check candidate masses against a narrow range
 
-[#020 · 证据 1](https://conjectures.claude.com/genome-gazing/20) 左侧交代肽段计数，右侧把 11 张谱图给出的 128.055–128.062 Da 画成橙色短横带，向下投影到质量轴。两个候选值 128.059 和 128.095 Da 分别落在带内和带外。
+[#020 · Evidence figure 1](https://conjectures.claude.com/genome-gazing/20) Peptide counts appear on the left. On the right, a short orange band projects the range from 11 spectra, 128.055–128.062 Da, onto a mass axis. Glutamine at 128.059 Da falls inside the band. Lysine at 128.095 Da falls outside.
 
-**用法**　候选值相近时单列一条局部数轴，标全单位、端点和候选值的有效数字。让候选标记的中心落在真实坐标上，名称可以移到侧边。
+**Design.** Give closely spaced candidates a magnified number line with units, endpoints and all reported significant digits. Center the marks on their true coordinates and shift the labels sideways if needed.
 
-**易误读之处**　测量范围、仪器容差和置信区间不能混用。窄轴适合点和范围，若改成截断起点的柱图，会夸大质量差。
+**Pitfall.** Distinguish the observed range from instrument tolerance and a confidence interval. A narrow axis works for points and ranges. Bars with a truncated baseline would exaggerate the mass difference.
 
-### 03　用对数点图呈现相差几个数量级的名次
+### 03 Plot ranks that span orders of magnitude
 
-[#023 · 证据 2](https://conjectures.claude.com/genome-gazing/23) 左边两幅小图只改变位点位置，右边把真实位点和打乱位点的几何平均名次放在同一条对数轴上。刻度从 1、10、100、1,000 延伸到约 3,100，轴两端给出优劣方向。
+[#023 · Evidence figure 2](https://conjectures.claude.com/genome-gazing/23) Two diagrams on the left differ only in site position. On the right, dots show geometric mean ranks for known and shuffled sites on one log axis. Ticks run from 1 through 10, 100 and 1,000 to about 3,100. Labels at the ends show which direction is better.
 
-**用法**　适合比较检索或排序结果。将每个条件的示意与对应点排在同一行，轴题写明汇总方法，另注明参与汇总的组数和候选总数。
+**Design.** For a search or ranking task, align each condition diagram with its dot. Name the summary statistic in the axis title and state how many groups and candidates contributed.
 
-**易误读之处**　等宽距离代表相同倍数。名次 1 才是最好，零不能落在对数轴上。各组候选池大小差异很大时，应同时给出相对名次或分组展示。
+**Pitfall.** Equal distances represent equal ratios. Rank 1 is best, and zero has no position on a log scale. When candidate pools vary greatly in size, also show relative ranks or plot the groups separately.
 
-### 04　用镜像条形图比较两类匹配的构成
+### 04 Mirror the percentages of two match types
 
-[#048 · 证据 1](https://conjectures.claude.com/genome-gazing/48) 上方两幅比对示意分别高亮 Trp 和 Arg，下方从中心零线向左画蓝条、向右画橙条。左右刻度都从 0 增至 100%，其中一行明确注明 37% 的位点两类均不匹配，已略去。
+[#048 · Evidence figure 1](https://conjectures.claude.com/genome-gazing/48) Two alignment sketches highlight Trp and Arg. Below them, blue bars extend left and orange bars right from a common zero line. Both sides run from 0 to 100%. One row explicitly excludes the 37% of sites matching neither residue.
 
-**用法**　比较两种互斥的归类时，在轴两侧写出各自的类别和单位。行名下给两类计数，明确百分比的分母是全部位点还是成功归类的位点。
+**Design.** For two mutually exclusive categories, label the category and unit on each side. Put both counts below the row name and specify whether percentages use all sites or only classified sites.
 
-**易误读之处**　向左延伸的数值仍为正比例。若无法归类的比例本身影响判断，增加第三类或另列覆盖率，避免只展示成功匹配的部分。
+**Pitfall.** Leftward percentages are positive. If the unclassified fraction affects interpretation, add a third category or report the fraction classified alongside the chart.
 
-## 二、让小数值、参照和不确定性可读
+## 2. Make small values, reference levels and uncertainty legible
 
-### 05　把零和接近零的数直接写在基线上
+### 05 Label zero and near-zero values at the baseline
 
-[#069 · 证据 3](https://conjectures.claude.com/genome-gazing/69) 两个物种共用 0–100% 纵轴。两组对照在图上几乎看不见，基线旁分别印有 0/618 和 2/7,199。橙柱下方还标出各自只有 16 和 2 个位点。
+[#069 · Evidence figure 3](https://conjectures.claude.com/genome-gazing/69) Two species share a 0–100% vertical axis. The nearly invisible controls carry the labels 0/618 and 2/7,199 at the baseline. Labels under the orange bars show that those groups contain just 16 and 2 sites.
 
-**用法**　高比例与稀有事件并排时，保留真实柱高，将低频组的分子和分母放在基线上方。组名过长时，把分母另排一行。
+**Design.** When high percentages sit beside rare events, keep bar heights proportional and print the rare-event counts and denominators just above the baseline. Put the denominator on a separate line under a long group name.
 
-**易误读之处**　强行设置最小柱高会放大低频事件。小样本的 100% 也需要分母。未测、无有效分母和实际零次分别标明。
+**Pitfall.** A minimum bar height inflates rare events. Even a value of 100% needs a denominator, especially in a small sample. Distinguish zero observed events, no valid denominator and no measurement.
 
-### 06　让每组观测值紧邻自己的期望值
+### 06 Pair each observation with its own expectation
 
-[#264 · 证据 3](https://conjectures.claude.com/genome-gazing/264) 每组左侧是虚线空心的期望柱，右侧是实心观测柱。前两组用细箭头标出缺口，第三组两柱接近，标注“无缺口”。横轴下用简图说明各组具备哪些特征。
+[#264 · Evidence figure 3](https://conjectures.claude.com/genome-gazing/264) Each pair starts with a hollow dashed bar for the expected count and ends with a solid bar for the observed count. Thin arrows mark deficits in the first two pairs. The nearly equal third pair reads “no deficit.” Diagrams beneath the axis identify the features in each group.
 
-**用法**　各组基线不同时，在组内固定“期望、观测”的顺序，沿用同一计数轴。把期望的计算依据写进图注，让读者先比较同组相邻两柱。
+**Design.** When baselines vary by group, keep the order fixed and use a common count axis. Explain in the caption how the expectations were calculated so readers can compare the adjacent bars within each group.
 
-**易误读之处**　缺口箭头只说明读数差异，不能替代不确定性或统计检验。组间观测机会不等时，原始计数不足以比较事件发生率。
+**Pitfall.** Arrows show the size of a gap. They provide no uncertainty estimate or statistical test. Comparing rates across groups with different opportunities for events requires more than raw counts.
 
-### 07　区分跨位点范围与合并样本的单一比例
+### 07 Distinguish ranges across sites from pooled proportions
 
-[#142 · 证据 3](https://conjectures.claude.com/genome-gazing/142) 左图橙色线段两端带圆点，表示不同位点所见比例的范围。灰色单点旁直写合并后 3,000 条读段中仅 1 条。右图换成计数轴，分开显示 8 个预测位点的结果。
+[#142 · Evidence figure 3](https://conjectures.claude.com/genome-gazing/142) At left, orange lines with dots at both ends span the proportions observed across sites. One gray dot represents a pooled result of 1 in 3,000 reads. At right, a count axis shows the breakdown for 8 predicted sites.
 
-**用法**　每行先列对象和状态，再用同一百分比轴排布范围或单点。图例注明端点的定义。若还要比较位点个数，另设一幅计数图。
+**Design.** Begin each row with the subject and its status, then plot the point or range on a shared percentage scale. Define the endpoints in the key. Use a separate count chart to compare numbers of sites.
 
-**易误读之处**　跨位点最小值至最大值无法说明均值估计的精度。合并读段的比例也不能代表每个位点等权计算的平均比例。
+**Pitfall.** A minimum-to-maximum range across sites says little about the precision of an estimated mean. Pooling reads weights sites by coverage, so the result can differ from an equally weighted mean of site proportions.
 
-### 08　给倍数图同时标出无差异值和区间性质
+### 08 Mark the reference ratio and define the interval
 
-[#164 · 证据 2](https://conjectures.claude.com/genome-gazing/164) 右侧横轴从 0 开始，另用贯穿各行的虚线标出随机期望 1。橙色主条标有带端帽的 95% 区间，另一行用浅灰块标范围。左侧两组序列只突出要比较的两个中央位置。
+[#164 · Evidence figure 2](https://conjectures.claude.com/genome-gazing/164) The horizontal axis on the right starts at 0. A dashed line at 1 marks the chance expectation across rows. The main orange bar carries a capped 95% interval, while a pale gray block shows a range in another row. The two sequence diagrams at left highlight only the two central positions.
 
-**用法**　当指标为观测值除以期望值时，保留零起点和 1 倍参考线。区间线跨过深浅不同的底色时可分段调整线色，确保两端可见。
+**Design.** For bars showing observed divided by expected, retain both a zero baseline and a reference line at 1. Change the interval line’s color where it crosses a contrasting background if needed to keep both ends visible.
 
-**易误读之处**　看到“95% 区间”只能沿用已知定义。需查明计算方法后才能进一步写成置信区间、可信区间或其他区间。
+**Pitfall.** Preserve the source’s term “95% interval” until the calculation establishes whether it is a confidence interval, a credible interval or another kind of interval.
 
-## 三、让序列位置与读段证据对应
+## 3. Connect sequence positions to read evidence
 
-### 09　用读段堆叠区分单分子跨越和多段拼接
+### 09 Distinguish a spanning molecule from a chain of reads
 
-[#075 · 证据 2](https://conjectures.claude.com/genome-gazing/75) 左图蓝色短线分别跨过参考序列的两个边界。右图橙色短线首尾重叠，并注明 33 个分子来自 4 个克隆，没有单个分子跨越全段。两幅图下方另用共尺度的条形图表示 RNA 分子数。
+[#075 · Evidence figure 2](https://conjectures.claude.com/genome-gazing/75) At left, individual blue lines cross one or the other reference boundary. At right, orange lines overlap end to end. The annotation identifies 33 molecules from 4 clones and states that no single molecule spans the whole region. The bar charts below share a scale for RNA molecule counts.
 
-**用法**　展示连接关系时先标边界，再按真实覆盖范围画短线。若只有汇总信息，明确标示为覆盖示意，旁注实际分子数。把另一种数据来源放在独立的轴上。
+**Design.** Mark the boundaries first and draw each line to its actual extent. If only totals are available, label the coverage diagram as schematic and print the molecule counts beside it. Give a different data source its own axis.
 
-**易误读之处**　把重叠片段连成一条长线会暗示存在完整跨越的分子。原图的 1.6 Mb 和 7.0 kb 片段占宽相近，迁移时应声明各面板独立缩放或给出比例尺。
+**Pitfall.** Joining overlapping fragments into one line implies a single spanning molecule. The source gives similar widths to 1.6 Mb and 7.0 kb segments. Provide scale bars or specify that each panel uses its own scale.
 
-### 10　用汇合线表示多对一关系，另图表达丰度
+### 10 Separate many-to-one connections from abundance
 
-[#085 · 证据 1](https://conjectures.claude.com/genome-gazing/85) 左图多个橙色外显子用等粗细线汇到同一个黄色受体位点，蓝色区段保持原位。省略号、约 500 种末端及 811 对读段分别说明图形省略和两种计数。右图用百分比表示丰度。
+[#085 · Evidence figure 1](https://conjectures.claude.com/genome-gazing/85) Equal-width lines connect several orange host exons to one yellow viral splice acceptor. The blue segment stays fixed. An ellipsis signals omitted examples, and labels distinguish about 500 different exon ends from 811 read pairs. The right panel reports abundance as a percentage.
 
-**用法**　当多个来源共享一个位置时，固定公共锚点，错开各条连线的起点。用文字给出来源种类数，另画比例并写明分母所含读段。
+**Design.** Fix the common site and stagger the origins of the lines. State the number of distinct sources, then show proportions separately and specify which reads enter the denominator.
 
-**易误读之处**　连线条数仅代表示例数。缺少逐来源计数时改变线宽，会使示意图看起来具有定量流向信息。
+**Pitfall.** The drawn lines count examples only. Varying line width without counts for each source would imply measured flow.
 
-### 11　让分子示意和统计位置共用同一个零点
+### 11 Give the molecule and the distance axis a common zero
 
-[#099 · 证据 2](https://conjectures.claude.com/genome-gazing/99) 左图把参照碱基放在右端 0 处，上游距离向左递增。浅橙竖带贯穿肽链、mRNA 和坐标轴，标记约 155–171 个密码子的窗口。每个圆珠代表 5 个残基。右侧只连接最低与最高两档的读数。
+[#099 · Evidence figure 2](https://conjectures.claude.com/genome-gazing/99) The reference base sits at 0 on the right, with upstream distance increasing to the left. A pale orange band crosses the peptide, mRNA and axis about 155–171 codons upstream. Each bead denotes 5 residues. At right, lines connect only the lowest and highest score groups.
 
-**用法**　表示距某位点多远时，先固定方向、零点和一个图符对应的单位，再把窗口边界投影到每条轨道上。必要时另用小图比较分组结果。
+**Design.** Fix direction, origin and units per symbol before projecting the window boundaries onto each track. Add a small plot for grouped comparisons if needed.
 
-**易误读之处**　示意链的弯曲程度不提供空间距离。只连接两档的线段也无法说明中间各档的变化规律。
+**Pitfall.** Curvature in a schematic peptide gives no spatial distance. A line between two extreme groups leaves the trend in the intervening groups unknown.
 
-### 12　用离散位点矩阵和全长比例尺回答两个问题
+### 12 Pair a site matrix with a full-length map
 
-[#305 · 证据 1](https://conjectures.claude.com/genome-gazing/305) 上方 4 行、10 列的蓝橙圆点按鉴别位点对齐，细竖线连接相同状态，右侧括号给出 10/10 和 8/10。下方另画全长 2,147 nt 的方向条，注明 5′ 端所占比例和 500 nt 标尺。
+[#305 · Evidence figure 1](https://conjectures.claude.com/genome-gazing/305) A matrix of 4 rows and 10 columns aligns blue and orange dots at diagnostic sites. Fine vertical lines connect matches. Brackets at right show 10/10 and 8/10. A separate directional map below spans 2,147 nt, labels the fraction at the 5′ end and includes a 500 nt scale bar.
 
-**用法**　需要同时展示“哪些位点匹配”和“集中在序列哪一段”时，上图等距排列标记位点，下图按真实长度排布。两层分别给出统计范围和分母。
+**Design.** Space the diagnostic sites evenly to show which ones match. Draw the lower map to scale to show where differences cluster. Define the sites counted and the denominator for each view.
 
-**易误读之处**　等距列只能表示位点次序。上方 10 个鉴别位点与下方所述 15 处差异属于不同统计集合，不能沿用同一个总数。
+**Pitfall.** Equal column spacing conveys order alone. The 10 diagnostic sites above and the 15 differences along the full sequence below belong to distinct sets and require separate totals.
 
-## 四、呈现模型评估与证据边界
+## 4. Show how a model was evaluated and where the evidence ends
 
-### 13　把可用信息、隐藏信息和实际评分对象分开
+### 13 Separate visible, hidden and scored positions
 
-[#056 · 证据 2](https://conjectures.claude.com/genome-gazing/56) 上方用三格一组表示密码子，深灰问号遮住整组三个位置，虚线箭头只指向待预测的前两位。下方橙色实线柱表示留出数据上的正确率，灰色虚框柱标明期望来自碱基频率。
+[#056 · Evidence figure 2](https://conjectures.claude.com/genome-gazing/56) Cells at the top form codons in groups of three. Dark gray question marks mask all three bases, while dashed prediction arrows point only to the first two. A solid orange bar below gives accuracy on held-out data. The gray dashed bar gives the expectation from base frequencies.
 
-**用法**　画预测任务时，用括号框出用于检索的数据段，再单独圈出计分范围。成绩旁同时列出评分单位和独立分组层级，如原图的 488 个碱基、20 个家族。
+**Design.** Bracket the sequence available to the search and outline the scored positions separately. Beside the result, report both the scoring unit and the level of independent grouping. Here the evaluation covers 488 bases across 20 families.
 
-**易误读之处**　整段隐藏与整段计分是两个问题。把碱基数直接写成独立家族数，或把经验频率基线换成均匀随机值，都会改变读者对准确率的判断。
+**Pitfall.** Masking a whole segment can still leave only a subset for scoring. Treating bases as independent families or replacing empirical frequencies with a uniform baseline changes the interpretation of accuracy.
 
-### 14　用正负柱显示分箱指标何时跨过中性值
+### 14 Show where a binned statistic crosses its neutral value
 
-[#090 · 证据 1](https://conjectures.claude.com/genome-gazing/90) 上方标出两个相邻 GG 之间的距离。下方以 0 为中性值，橙柱分别向下和向上延伸，轴边直标回避和偏好。最右侧用细线隔开只针对长间距的对照范围和最大值。
+[#090 · Evidence figure 1](https://conjectures.claude.com/genome-gazing/90) The diagram above marks the distance between adjacent GG motifs. Below, orange bars extend downward or upward from 0, with avoidance and preference labeled beside the axis. A fine divider on the right sets off the control range and maximum for long gaps alone.
 
-**用法**　比较不同区间的对数优势时，给每箱写全边界和单位。等宽柱适合按类别展示每箱统计量。对照若只覆盖部分区间，在对照区标题中写清范围。
+**Design.** For log odds across distance bins, give the full bounds and units of each bin. Equal-width bars can treat bins as categories. When controls cover only some distances, identify that range in the control heading.
 
-**易误读之处**　原图的 30–35 和 100–130 区间宽度不同。柱面积不能当成事件频数。对数优势的中性值是 0，换成优势比时中性值应改为 1。
+**Pitfall.** The 30–35 and 100–130 bins have different widths. Bar area cannot stand for event frequency. The neutral value is 0 for log odds and 1 for an odds ratio.
 
-### 15　把结构叠合与序列特征的有无分层
+### 15 Separate structural overlap from sequence features
 
-[#282 · 证据 1](https://conjectures.claude.com/genome-gazing/282) 上排依次是橙色预测结构、灰色已解析结构和叠合图，分别标注数据库编号与 TM-score 0.50。下排结构域按列对齐，实框勾号表示找到，虚框叉号表示未找到，未报告项另写文字。
+[#282 · Evidence figure 1](https://conjectures.claude.com/genome-gazing/282) The top row shows an orange predicted structure, a gray experimentally determined structure and their superposition. Labels give database identifiers and a TM-score of 0.50. Domains line up by column below. Solid boxes with checks mark detected features, dashed boxes with crosses mark undetected features and text identifies unreported results.
 
-**用法**　有真实模型和参考结构时，采用同一叠合变换、视角和缩放比例。下排为每项序列特征分别给出分母，保留检查范围不同的列。
+**Design.** Use the same superposition transform, viewing angle and magnification for the model and reference. Supply a denominator for each sequence feature below and retain separate columns when the sets examined differ.
 
-**易误读之处**　结构相似度、特征检出率和功能活性需要分别表述。未报告的项目不能填成 0，预测结构也不能标成已解析结构。
+**Pitfall.** Report structural similarity, feature detection and functional activity separately. Keep unreported values distinct from zero and identify which structure was predicted.
 
-### 16　用逐行证据表汇集多种阴性结果
+### 16 Compare negative results one row at a time
 
-[#318 · 证据 3](https://conjectures.claude.com/genome-gazing/318) 五行分别展示要寻找的图样、样本结果和可用对照。前四行用短轨道和橙色位点画出模式，末行嵌入小柱图，保留样本与对照均有事件但未见明显超出的信息。
+[#318 · Evidence figure 3](https://conjectures.claude.com/genome-gazing/318) Five rows show the pattern sought, the sample result and any available control. The first four use orange sites on short tracks. A small bar chart in the last row shows events in both samples and controls with no clear excess in the samples.
 
-**用法**　当各项检查的读出或样本单位不一致时，固定列标题，每行写独立的观察量和判断。能给出数值的行保留数值，缺少对照信息的格子标“未报告”。
+**Design.** When tests use different readouts or sampling units, keep the column headings fixed and state the measurement and interpretation in each row. Preserve numerical values where available and label missing control information “unreported.”
 
-**易误读之处**　“未检出”“有检出但未见富集”“未评估”应使用不同文字。整列都画叉会抹去数据量、检出能力和结果类型的差异。
+**Pitfall.** Distinguish “undetected,” “detected without clear enrichment” and “unevaluated.” A column of identical crosses would obscure differences in data volume, detection power and outcome.

@@ -1,238 +1,238 @@
-# 论文 15 幅图与 130 个面板的构图分析
+# A visual guide to all 15 figures and 130 panels in the paper
 
-原图出自 [Yoon 等，2026](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena)。下列文字说明面板各自采用的视觉策略，保留图中字母。用法见 [章节索引](chapters.md)。
+The following notes describe the visual choices in [Yoon et al. (2026)](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena) and retain the original panel letters. Use the [section index](chapters.md) to find the figures associated with each part of the paper.
 
-## F1　三类数据如何产生研究线索
+## F1 How three data sources yield research leads
 
-结果 · 不同数据来源，PDF 第 5 页。总流程占一整行，三条来源各占一行。每行从输入、放大细节到候选结果，竖向对齐相同角色。
+Results · Data sources, PDF page 5. A full row introduces the workflow. Each of the next three rows traces one source from input through a magnified detail to candidate findings. Corresponding stages align vertically.
 
-[F1 · 查看论文第 5 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=5)
+[F1 · Open PDF page 5](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=5)
 
-- **a**　研究全流程。靠上方细括号区分智能体与科学家，数量写在动作图标下。
-- **b**　原始序列。用斜线接出放大窗，等宽字符局部着色，右端列三类模式。
-- **c**　已整理数据。先画密集基因簇，放大框内只给选中行铺浅黄底。
-- **d**　结构比较。从蛋白轮廓转到近邻网络，再用相同颜色指认共享结构域。
+- **a** Research workflow. Fine brackets above the icons separate the work of agents and scientists. Counts sit below the corresponding actions.
+- **b** Raw sequences. Diagonal lines lead into a magnified window of monospaced bases with selective highlighting. Three classes of patterns appear at right.
+- **c** Processed data. A dense array of gene clusters opens into a detail view. Only the selected row has a pale yellow background.
+- **d** Structural comparisons. Protein outlines lead to a network of structural neighbors. Repeated colors identify the shared domain in the final comparison.
 
-## F2　发现速度、评分与代表性事件
+## F2 Discovery rates, ratings and milestones
 
-结果 · 三个月的研究进程，PDF 第 7 页。评分表先定义后复用。中间两行对齐各项测量，底部跨栏曲线把案例放回时间背景。
+Results · Three months of research, PDF page 7. The figure defines the rating rubric once and reuses it. The middle two rows align the measurements. A full-width curve at the bottom places individual cases on the timeline.
 
-[F2 · 查看论文第 7 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=7)
+[F2 · Open PDF page 7](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=7)
 
-- **a**　记录与评分。并列图标沿同一水平线排布，保持流程图的视觉词汇。
-- **b**　五级量表。纵向色阶贴着定义，左侧括号指出高分范围。
-- **c**　线索积累。深锈色细线承担趋势，浅色时间窗和竖虚线标注模型阶段。
-- **d**　评级构成。等高堆叠柱用细线对应分界，数字放在色块内部。
-- **e**　单位计算量产出。散点与折线同时出现，浅带示区间，背景窗沿用 c。
-- **f**　外显子识别。任务缩图在上，能力曲线在下，工具水平用虚线参照。
-- **g**　遗传系统识别。沿用 f 的横轴和布局，便于跨任务读出变化。
-- **h**　工具构建。速度与敏感度用散点呈现，横轴时间从大到小，点旁直标。
-- **i**　代表事件。跨页宽累计线，短引线上下错开案例名，点色区分验证状态。
+- **a** Recording and rating leads. A row of icons on a common baseline continues the visual conventions of the workflow in F1.
+- **b** Five-point rubric. A vertical color scale sits beside the definitions. A bracket on the left marks the top ratings.
+- **c** Cumulative leads. A thin, dark rust line traces the trend. Pale shading and vertical dashed lines mark the periods when each model was in use.
+- **d** Rating distribution. Fine lines connect matching boundaries on equal-height stacked bars. Percentages sit inside segments where space allows.
+- **e** Leads per unit of computation. A line joins weekly points, a pale band shows the interval and background shading matches panel c.
+- **f** Exon detection. A small task diagram sits above a performance curve plotted against model capability. Dashed lines mark reference tools.
+- **g** Genetic system identification. The horizontal axis and layout match panel f so readers can compare changes across tasks.
+- **h** Tool building. A scatterplot compares speed and sensitivity. CPU time decreases to the right, with labels beside the points.
+- **i** Milestones. Short leaders stagger case names above and below the full-width cumulative curve. Point color indicates experimental validation status.
 
-## F3　四组实验的设计与读出
+## F3 Design and readouts of four experimental studies
 
-结果 · 实验检验，PDF 第 11 页。按研究问题组织为四区。每区把结构或设计紧邻真实读出，保留实验图的尺度、背景与通道。
+Results · Experimental tests, PDF page 11. Four groups each address one question. Each group places the structure or design beside the experimental readout and preserves the scale, background and channels of the original images.
 
-[F3 · 查看论文第 11 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=11)
+[F3 · Open PDF page 11](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=11)
 
-- **a**　Ebg 基因座与反应。相关基因和酶用金黄，糖基图符在反应前后保持一致。
-- **b**　薄层色谱。原图按显色方式上下排，条件表与泳道对齐，用小分子图符标行。
-- **c**　三种系统。左侧基因排列与右侧配对示意逐行对应，目标行铺极浅底。
-- **d**　检测设计。试管旁拉出细线放大框，压缩非关键过程。
-- **e**　双链读出。两种通道用不同色星号标记，靶与非靶、同源物顺序平行排版。
-- **f**　限制酶亲缘比较。浅色带连接同源区域，虚框明确缺失部分。
-- **g**　珊瑚实验示意。复用 d 的试管和放大框，框内只放解释读出必需的元素。
-- **h**　珊瑚凝胶。物种、样本号和条件分层排在上方，星号指向异常条带。
-- **i**　内含肽所在位置。两个蛋白共享比例尺，金色插入区用收束形色带对应。
-- **j**　报告体系。上下两行比较两种结果，通道色与 k 的图像一致。
-- **k**　荧光凝胶。样本按物种分组，分子量在外侧，箭头标全长和剪接产物。
+- **a** The *ebg* locus and proposed reaction. Gold links the relevant genes and enzyme. The sugar symbol stays the same on both sides of the reaction.
+- **b** Thin-layer chromatography. Images from different stains are stacked vertically. A condition table aligns with the lanes and small molecular symbols label the rows.
+- **c** Three genetic systems. Each gene arrangement on the left aligns with its pairing diagram on the right. A very pale tint highlights the FRIDGE row.
+- **d** Assay design. Fine lines lead from a tube to an enlarged view that omits intermediate steps.
+- **e** Readouts for both strands. Stars in two colors identify the channels. Target status and ortholog order repeat across channels.
+- **f** Restriction enzymes and coral homologs. A pale band connects homologous regions. A dashed box marks the missing segment.
+- **g** Coral assay. The tube and inset from panel d reappear with just the elements needed to interpret the readout.
+- **h** Coral gel. Species, sample IDs and conditions form a hierarchy above the lanes. Asterisks identify the additional bands.
+- **i** Intein positions. Two proteins share a scale bar. A tapered band connects the gold insertions.
+- **j** Reporter design. Two rows compare splicing outcomes using the same channel colors as the images in panel k.
+- **k** Fluorescence gel. Species define the sample groups. Molecular masses appear along the outer edge and arrowheads mark full-length and spliced products.
 
-## F4　模型规模、团队规模与重新推导
+## F4 Model capability, team size and rederivation
 
-结果 · 自主发现的规模效应，PDF 第 13 页。上方解释测试条件，中部以小图共享坐标，下方由全体热图进入重点样本。全图只用一处主分隔。
+Results · Scaling autonomous discovery, PDF page 13. The top row explains the test conditions. Small multiples in the middle share axes where appropriate. At the bottom, an overview heatmap leads into selected examples. A single main divider separates the comparisons.
 
-[F4 · 查看论文第 13 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=13)
+[F4 · Open PDF page 13](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=13)
 
-- **a**　受控任务。输入、模型、团队、评审、量表排成横向链，模型在起点建立色序。
-- **b**　总线索。多线同轴比较，末端用直标与细折线避让。
-- **c**　高评分线索。沿用 b 的时间轴，用量表小图标指出筛选范围。
-- **d**　原始数据子集。蓝色来源标记在上，曲线颜色继续编码模型。
-- **e**　整理数据子集。金色来源标记与 d 同位，纵轴保持同一范围。
-- **f**　结构数据子集。紫色来源标记与独立纵轴并用，读值时注意量级变化。
-- **g**　能力与效率。每个模型一个带轮廓的点，拟合线与观测点分开识读。
-- **h**　等效耗时。横向范围线配中心点和时长直标，参考线较淡。
-- **i**　重推任务。用划去的物种名示匿名化，矩阵缩图预告下一行的结果。
-- **j**　全部条目。按平均值排序，多行窄热图共用一个非等距标值的色条。
-- **k**　重点案例。沿用 j 的色标，进一步画出单元格，顶部小点独立编码证据状态。
+- **a** Controlled campaigns. A horizontal sequence links input, model, team, graders and rubric. The model list establishes the color order early.
+- **b** All leads. Several lines share one set of axes. Fine angled leaders separate labels at the endpoints.
+- **c** Top-rated leads. The time axis matches panel b. A miniature rubric highlights the ratings included.
+- **d** Raw data. A blue source symbol sits above the plot, leaving line color free to identify models.
+- **e** Processed data. The gold source symbol occupies the same position as in panel d. The time range is unchanged and the vertical scale adjusts to the smaller counts.
+- **f** Structural data. A purple source symbol accompanies a separate vertical scale. Check the change in magnitude before comparing curve heights.
+- **g** Capability and efficiency. Each outlined point represents one model. The fitted curve remains visually distinct from the observations.
+- **h** Equivalent time. Horizontal ranges carry a central point and a direct duration label. Reference lines are faint.
+- **i** Rederivation task. Crossed-out species names indicate anonymization. A miniature matrix previews the next row of results.
+- **j** All conjectures. Narrow heatmap rows show conjectures ordered by mean recovery. They share one color bar with unevenly spaced numerical values.
+- **k** Selected cases. Larger individual cells use the scale from panel j. Small dots above the columns independently indicate evidence status.
 
-## F5　六项等待检验的生物学猜想
+## F5 Six biological conjectures awaiting experimental tests
 
-结果 · 重点猜想，PDF 第 18 页。固定三列两行。每格先认生物，再读机制，最后看支持证据。重复骨架允许不同读出并存。
+Results · Selected conjectures, PDF page 18. A three-column, two-row grid gives each case the same reading order. The organism comes first, followed by the proposed mechanism and supporting evidence. The repeated structure accommodates different readouts.
 
-[F5 · 查看论文第 18 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=18)
+[F5 · Open PDF page 18](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=18)
 
-- **a**　土壤细菌。基因与翻译模型接到肽段和质谱，下方只标能区分残基的关键峰。
-- **b**　海洋鞭毛生物。阶梯形短模板示意拼装，横条对照预期与观察。
-- **c**　纤毛虫。放大极短外显子，单元格示读框组合，底部横条按物种排列。
-- **d**　鲨鱼。受体家族数量、跨膜示意和转录占比共用金色突出候选，未知配体加问号。
-- **e**　昆虫与共生菌。上下对位残基和碱基，颜色与字母同时编码，底部展示组间比例。
-- **f**　毛霉。环状分子和单环放大示意在上，箱线图与密度图在下区分两类长度分布。
+- **a** Soil bacteria. A gene and translation model leads into a peptide and mass spectrum. Labels pick out the peaks that distinguish candidate residues.
+- **b** Marine flagellate. Short, staggered templates illustrate stepwise assembly. Horizontal bars compare expected and observed frequencies.
+- **c** Ciliates. A magnified view reveals extremely short exons. Boxed bases show how they could form codons. Bars below are ordered by species.
+- **d** Sharks. Gold follows a candidate receptor family through gene counts, a transmembrane diagram and transcript fractions. Question marks flag unknown ligands.
+- **e** Insects and symbionts. Residues and bases align vertically, with both letters and colors indicating identity. Group proportions appear below.
+- **f** Mucorales molds. Circular molecules and a detail of one ring appear above box plots and density curves comparing ring and gene length distributions.
 
-## S1　基因组序列判读的基准测试
+## S1 Benchmarks for interpreting genome sequences
 
-补充材料 · 基准测试，PDF 第 43 页。全套最密的一张。按任务分成三条水平带，每带由方法小图带入结果。跨图比较时保留相同的模型顺序。
+Supplementary material · Benchmarks, PDF page 43. This is the densest figure in the set. Each of three horizontal bands introduces a task with a small methods diagram before presenting the results. Keep model order consistent across plots.
 
-[S1 · 查看论文第 43 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=43)
+[S1 · Open PDF page 43](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=43)
 
-- **a**　外显子任务。预测和参考画两条轨道，连带颜色指示命中或漏检。
-- **b**　单个样本。用折线映射到逐位矩阵，右边另列命中数和总数。
-- **c**　找回比例。横排散点展示物种差异，均值和区间叠在同一行。
-- **d**　确认比例。保持 c 的物种点位语法与百分比轴，改用另一分母。
-- **e**　输出量。水平条和区间线共用 c、d 的方法次序。
-- **f**　注释任务。先用简短序列和图符给出输入、输出，再标各类特征的图形。
-- **g**　编码区。首幅小图给出模型行名，其余五幅通过行位共享。
-- **h**　CRISPR。相同横轴基准，小条末端保留细区间。
-- **i**　tRNA。沿用模型顺序和色阶，强调跨小图比较。
-- **j**　rRNA。给接近上限的区间留出空白，避免端点被截。
-- **k**　其他非编码 RNA。短条和区间仍从同一基线开始。
-- **l**　核开关。把类别名放在同高的位置，共用整组轴标题。
-- **m**　系统辨认。两条输入路径在判断节点汇合，显示比较关系。
-- **n**　预测区域。排名分块，模型分行，条段与上方基因座共享水平位置。
-- **o**　时间划分。每行一对深浅色横条，细线给出不确定性。
+- **a** Exon prediction. Two tracks show the reference and predictions. Colored ribbons distinguish hits from misses.
+- **b** One example. Connecting lines map each exon to a matrix column. A separate column on the right gives hits and totals.
+- **c** Junctions recovered. Horizontal strips of points show variation among species. Each row includes the mean and interval.
+- **d** Calls confirmed. Species markers and the percentage axis match panel c, with a different denominator.
+- **e** Output tokens. Horizontal bars and intervals follow the model order in panels c and d.
+- **f** Annotation task. A short sequence and symbols introduce the input and output, followed by a key to feature shapes.
+- **g** Coding regions. The first small plot labels the model rows. The other five share those labels through alignment.
+- **h** CRISPR. Short bars share a horizontal scale with the other plots and retain fine intervals at their tips.
+- **i** tRNA. Model order and color progression stay consistent for comparison across plots.
+- **j** rRNA. Space near the upper limit keeps the interval endpoints visible.
+- **k** Other noncoding RNAs. Even very short bars with intervals retain the same zero baseline.
+- **l** Riboswitches. The category title aligns with the others. A single axis title serves the entire group.
+- **m** Genetic system identification. Two input paths converge at a judgment step to show what the grader compares.
+- **n** Predicted regions. Rank defines each block and model defines each row. The horizontal spans align with the locus above.
+- **o** Training cutoffs. Each row pairs dark and light horizontal bars for the two periods. Thin lines show uncertainty.
 
-## S2　研究线索、评分与来源分解
+## S2 Research leads, ratings and sources
 
-补充材料 · 发现过程，PDF 第 44 页。沿用 F1 的来源色和 F2 的评分。通过紧凑图例区分数据来源、模型和时期三类变量。
+Supplementary material · Discovery process, PDF page 44. The source colors come from F1 and the ratings from F2. Compact legends distinguish data source, model and time period.
 
-[S2 · 查看论文第 44 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=44)
+[S2 · Open PDF page 44](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=44)
 
-- **a**　原始序列筛查。沿流程逐步标数量和单位，避免不同统计口径混算。
-- **b**　各类群读入量。单一蓝色横条，长类群名贴左轴。
-- **c**　新颖性示例。固定基因图样，每行只改变判别所需的元素。
-- **d**　新颖性占比。类别与 c 对齐，把示意和量化配对。
-- **e**　不同类群的产出。归一化分母直接写进轴题。
-- **f**　评分标准。重复 F2b 的量表，便于独立阅读补充图。
-- **g**　不同门槛。深浅橙配对柱，纵轴用对数标度。
-- **h**　评审方式。水平区间点图以倍数 1 为无变化参照。
-- **i**　周度输出量。线连离散点，淡色时间窗与 F2 一致。
-- **j**　起始数据。蓝、金、紫三柱对应三种来源。
-- **k**　团队间贡献。灰色柱只比较长度，类别分行写全。
+- **a** Raw sequence screening. Counts and units appear at each step so readers can tell which quantities are comparable.
+- **b** DNA read by taxonomic group. Horizontal bars use one blue. Long group names sit beside the left axis.
+- **c** Novelty classes. A common gene diagram changes only where a feature determines the classification.
+- **d** Share of leads by novelty. Categories line up with panel c, pairing each example with its frequency.
+- **e** Yield by taxonomic group. The axis title states the denominator used for normalization.
+- **f** Rating rubric. The scale from F2b appears again so the supplementary figure can stand alone.
+- **g** Rating thresholds. Paired bars in light and dark orange use a logarithmic vertical axis.
+- **h** Grading methods. A horizontal dot plot with intervals uses a fold change of 1 as the reference for no change.
+- **i** Weekly output. A line joins discrete points. Pale time windows match F2.
+- **j** Starting data. Blue, gold and purple bars represent the three sources.
+- **k** Contributions from other teams. Gray bars focus attention on length. Full category names wrap across lines.
 
-## S3　VIA-align 的设计与性能比较
+## S3 VIA-align design and performance
 
-补充材料 · 结构方法，PDF 第 45 页。先画算法，再用图表混合的比较矩阵解释差异。多方法时保留稳定色序，图例在不遮挡数据的位置复用。
+Supplementary material · Structural alignment, PDF page 45. An algorithm diagram precedes a comparison table combining symbols, graphics and text. Keep method colors consistent and reuse the legend where it leaves the data visible.
 
-[S3 · 查看论文第 45 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=45)
+[S3 · Open PDF page 45](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=45)
 
-- **a**　算法路径。将局部结构、筛选、距离矩阵、间接对齐与排名画成五段。
-- **b**　方法对照表。浅紫列底强调主方法，符号、文字与小图按同一列对齐。
-- **c**　共享结构域。每方法以深浅双条分难度，区间线置于条末。
-- **d**　孤立结构域与整链。双端连线图读同一方法的变化，行尾直标。
-- **e**　家族层级。两组水平多色条，类别顺序在组内固定。
-- **f**　搜索排序。曲线沿查询分位排列，共用紧凑图例。
-- **g**　评测原理。用箭头和矩形区分二级结构，实虚连线区分对齐结果。
-- **h**　结构核心。自大至小的横轴让结构域占比与趋势直接相连。
-- **i**　活性位点。以对齐比例排列水平条，方法名直接靠轴。
-- **j**　耗时。按时间重排，改用对数轴，方法颜色仍与 i 一致。
-- **k**　性能权衡。横轴时间向右递减，点旁直标方法名，避免反复查看图例。
+- **a** Algorithm. Five stages show local structure encoding, screening, distance matrices, indirect alignment and ranking.
+- **b** Method comparison. A pale purple column highlights VIA-align. Symbols, text and small diagrams align within each method column.
+- **c** Shared domains. Each method has paired dark and light bars for two difficulty levels. Intervals sit at the bar ends.
+- **d** Isolated domains and whole chains. Lines connect the two values for each method. Direct labels sit at the right endpoints.
+- **e** Classification levels. Groups of colored horizontal bars retain the same method order across family, superfamily and fold.
+- **f** Search ranking. Curves run across query quantiles and share a compact legend.
+- **g** Evaluation design. Arrows and rectangles distinguish secondary structures. Solid and dashed connectors indicate aligned and missed elements.
+- **h** Structural core. The horizontal axis runs from larger to smaller domain fractions so readers can follow the trend as domain coverage falls.
+- **i** Active sites. Horizontal bars are ordered by alignment rate. Method names sit next to the axis.
+- **j** Runtime. The methods are reordered by time on a logarithmic scale. Their colors match panel i.
+- **k** Performance trade-off. Time decreases to the right. Method labels beside the points save repeated trips to the legend.
 
-## S4　FRIDGE 的预测与实验对照
+## S4 FRIDGE predictions and experimental controls
 
-补充材料 · 实验读出，PDF 第 46 页。上半区横排示意和定量，下半区整行留给凝胶。缩短整图高度以保留图像可读性。
+Supplementary material · Experimental readouts, PDF page 46. Schematics and quantitative plots share the upper row. The gel spans the full lower row. A wide, shallow layout keeps the images legible.
 
-[S4 · 查看论文第 46 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=46)
+[S4 · Open PDF page 46](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=46)
 
-- **a**　预测逻辑。竖向短流程把序列、预期位置和计数对象接起来。
-- **b**　观察与预期。等值虚线是判断基准，彩色点和灰色点分别代表两组。
-- **c**　位点比较。灰色条并列，单个重点条用橙色，细线为 95% 区间。
-- **d**　基因组组成。单条水平堆叠，色块上方就近放图例。
-- **e**　筛查结果。沿用 d 的堆叠结构，用橙色深浅和白色区分结果。
-- **f**　对照凝胶。对称布局与上缘通道色标对应，重用 F3e 的图像须在图注披露。
+- **a** Prediction logic. A short vertical workflow connects the sequence, predicted site and unit counted.
+- **b** Observed and expected counts. A dashed equality line serves as the reference. Colored and gray points distinguish the two groups.
+- **c** Site comparison. One orange bar stands out among adjacent gray bars. Thin lines show 95% intervals.
+- **d** Genome composition. A single stacked horizontal bar has a legend just above its segments.
+- **e** Screening outcomes. The stacked layout from panel d uses shades of orange and white to distinguish outcomes.
+- **f** Control gel. A symmetrical layout aligns with the channel colors along the top. Disclose the reuse of wild-type lanes from F3e in the caption.
 
-## S5　珊瑚同源蛋白的多层证据
+## S5 Evidence for coral nuclease homologs
 
-补充材料 · 序列与图像，PDF 第 47 页。从基因组定位、结构域和序列一路排到真实泳道。位置关系优先于装饰，局部加宽在图注说明。
+Supplementary material · Sequences and images, PDF page 47. The figure moves from genomic position through domains and sequences to experimental lanes. Preserve positional relationships and explain any local widening in the caption.
 
-[S5 · 查看论文第 47 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=47)
+[S5 · Open PDF page 47](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=47)
 
-- **a**　多物种基因座。物种名右对齐，用比例尺表示真实长度，局部加宽区域另注。
-- **b**　蛋白结构。各行锚定到相同残基，右边并列给出观察结果。
-- **c**　序列比对。等宽字符成列，只给关键列铺金色或蓝色，编号置于顶端。
-- **d**　浓度系列。多层括线把样本与泳道对应，密集标签旋转，分子量靠左。
-- **e**　对照组。与 d 共享泳道方向和标尺规范，分组线明确条件。
+- **a** Loci across species. Species names align at their right edges. A scale bar gives genomic distances, with widened regions identified separately.
+- **b** Protein architecture. Rows align at the first catalytic residue. Observed outcomes appear alongside each row on the right.
+- **c** Sequence alignment. Monospaced characters form columns. Gold and blue highlight only key positions, with residue numbers above.
+- **d** Dilution series. Tiered headings and rules connect samples to lanes. Dense labels rotate vertically and the DNA size ladder in kb sits on the left.
+- **e** Controls. Lane orientation and scale conventions match panel d. Grouping lines distinguish conditions.
 
-## S6　动物内含肽的分布与剪接
+## S6 Distribution and splicing of animal inteins
 
-补充材料 · 蛋白证据，PDF 第 48 页。上排讲分布，中间通栏保留全套荧光图，底部把演化推断单独配图，避免把不同命题混成一个结论。
+Supplementary material · Protein evidence, PDF page 48. The upper row shows distribution. The full set of fluorescence images spans the middle row. A separate diagram at the bottom keeps the evolutionary inference distinct from the splicing results.
 
-[S6 · 查看论文第 48 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=48)
+[S6 · Open PDF page 48](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=48)
 
-- **a**　拷贝数。点代表基因组，纵向轻微错开重叠点，注意零值的独立处理。
-- **b**　最小量与范围。单侧箭头表达下限，窄黄块表示范围，图例同时给出。
-- **c**　荧光图。物种分组、同一通道颜色、箭头与标尺贯穿全行，白缝表示泳道重排。
-- **d**　比较原理。两个拷贝平行排，中央同色区和两侧异色区解释所比较的差异。
-- **e**　差异度。分组柱沿用 d 的三段颜色，物种名斜体置于下方。
+- **a** Copy number. Points represent genomes. Slight vertical offsets separate overlapping points. Zero has a separate position on the scale.
+- **b** Lower bounds and ranges. One-sided arrows show lower bounds and narrow yellow blocks indicate ranges. The legend explains both symbols.
+- **c** Fluorescence images. Species groups, channel colors, arrowheads and a common scale carry across the row. White seams indicate reordered lanes.
+- **d** Basis of comparison. Two parallel copies show a similar central region and divergent flanks. Color distinguishes the central region from the flanks.
+- **e** Divergence. Grouped bars repeat the three-part color pattern from panel d. Italic taxon names appear below.
 
-## S7　团队规模、评审者与任务角色
+## S7 Team size, graders and agent roles
 
-补充材料 · 对照分析，PDF 第 49 页。多曲线优先末端直标。次要模型走灰阶，主模型走橙色阶。底部把角色定义收成一条横带。
+Supplementary material · Controlled comparisons, PDF page 49. Direct endpoint labels help readers follow multiple curves. Secondary models use grays and focal models use shades of orange. A single horizontal strip at the bottom defines the agent roles.
 
-[S7 · 查看论文第 49 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=49)
+[S7 · Open PDF page 49](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=49)
 
-- **a**　全部线索。团队规模为横轴，点配标准误，文字用短引线避让。
-- **b**　高评分子集。复用 a 的刻度和排序，纵轴量级独立。
-- **c**　长时过程。标出终点和基准交叉位置，不延长未观察到的线。
-- **d**　计算量横轴。虚框圈出 e 放大的原点附近范围。
-- **e**　局部细节。使用 d 的线色，给出放大后的实际轴值。
-- **f**　发现重合。等高堆叠柱区分重复发现和未发现。
-- **g**　重评设计。图标压缩匿名化与重复评分过程，数量写在对应图标下方。
-- **h**　评分一致性。小型矩阵直接写数值，独立色条注明截取的数值范围。
-- **i**　不同评审的比值。竖虚线标原始评审，点估计配 95% 区间，区别于 a、b。
-- **j**　角色图谱。统一的角色小图由横括号归类，短名称和职能分两层。
+- **a** All leads. Team size runs along the horizontal axis. Points carry standard errors and short leaders keep labels apart.
+- **b** Top-rated leads. Horizontal ticks and ordering match panel a. The vertical axis has its own range.
+- **c** Longer runs. Endpoints and a reference line show where trajectories reach the benchmark. Curves stop at the last observation.
+- **d** Computational effort. Output tokens form the horizontal axis. A dashed rectangle near the origin marks the region enlarged in panel e.
+- **e** Detail near the origin. The lines retain their colors from panel d. Tick labels give the actual values in the expanded view.
+- **f** Overlap in discoveries. Equal-height stacked bars distinguish leads found again from those missed by another team.
+- **g** Regrading design. Icons summarize anonymization and repeated grading. Counts sit beneath the corresponding icons.
+- **h** Grader agreement. Each cell of the small matrix displays its value. A separate color bar identifies the restricted range shown.
+- **i** Ratios by grader. A vertical dashed line marks the original grading result. Point estimates carry 95% intervals, distinct from the standard errors in panels a and b.
+- **j** Agent roles. Horizontal brackets group matching role icons. Short role names and descriptions occupy separate lines.
 
-## S8　重新推导与特异性对照
+## S8 Rederivation and specificity controls
 
-补充材料 · 证据等级，PDF 第 50 页。将可用证据分为有次序的级别。中排四个面板共用百分比范围，底排增加剂量关系与特异性对照。
+Supplementary material · Evidence levels, PDF page 50. The figure orders the available evidence by level. Four middle panels share a percentage range. The bottom row shows performance as evidence increases and adds a specificity control.
 
-[S8 · 查看论文第 50 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=50)
+[S8 · Open PDF page 50](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=50)
 
-- **a**　信息等级。图标从空白页逐步增加信息，括线只覆盖输入部分。
-- **b**　有无数据。条和圆点共用尺度，近零对照点也保留轮廓。
-- **c**　恢复比例。分级堆叠条以红、浅橙、浅蓝、白编码完整到缺失。
-- **d**　主张范围。圆点与菱形并置，避免把定义变更误作性能提升。
-- **e**　线索类型。圆点与方块作对照，模型行沿用 b。
-- **f**　信息量与表现。折线连接离散证据等级，模型标签放在曲线旁。
-- **g**　特异性设计。两条支路汇入一个判断步骤，上色区分输入关系。
-- **h**　新颖性判断。实色与白色条成对，保留白条边框。
+- **a** Information levels. Icons progress from a blank page to increasingly rich inputs. The bracket spans only the input stages.
+- **b** Data supplied or withheld. Bars and dots share a scale. Outlines keep control points visible near zero.
+- **c** Recovery rates. Red, pale orange, pale blue and white divide stacked bars into levels ranging from recovery on every attempt to no recovery.
+- **d** Scope of the claim. Circles and diamonds distinguish the original and narrower claims so a change in definition is visible.
+- **e** Lead types. Circles and squares distinguish the two groups. Model rows align with panel b.
+- **f** Evidence and performance. Lines connect discrete evidence levels. Each model name sits beside its curve.
+- **g** Specificity control. Two branches converge on a single judgment. Color distinguishes the input conditions.
+- **h** Novelty judgments. Solid and white bars appear in pairs. Outlines keep the white bars visible.
 
-## S9　新氨基酸、引导 RNA 与极短外显子
+## S9 A candidate amino acid, guide RNAs and very short exons
 
-补充材料 · 猜想一至三，PDF 第 51 页。三条水平带各有一个灰色物种小图。复用 F5a–c 的实体颜色，增加对照、序列细节和参考基线。
+Supplementary material · Conjectures one to three, PDF page 51. Each of three horizontal bands starts with a small gray drawing of an organism. The figure reuses entity colors from F5a–c and adds controls, sequence details and reference lines.
 
-[S9 · 查看论文第 51 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=51)
+[S9 · Open PDF page 51](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=51)
 
-- **a**　基因检出。灰与金的横条成对，类别长标签换行，物种小图锚定顶部。
-- **b**　密码子偏好。形状编码残基集合，颜色编码群体，细线只连相关位置。
-- **c**　质量匹配。竖虚线标无效应预期，短横条仍清晰可见。
-- **d**　片段丰度。白色与灰色表示两种预期，金色突出观察，近零值用点辅助定位。
-- **e**　模板覆盖。短线按共同坐标平铺，以蓝色深浅标配对类别，保留比例尺。
-- **f**　单条读段。方向明确，等宽碱基逐列对齐，色底局限到对应片段。
-- **g**　多层放大。基因座、局部序列、成熟 RNA 和蛋白各占一行，标注短外显子已加宽。
-- **h**　三个读框。左侧小格示起始偏移，右侧条图和虚线给出观察与期望的比值。
+- **a** Gene detection. Gray and gold horizontal bars form pairs. Long category labels wrap onto multiple lines. The organism drawing anchors the top.
+- **b** Codon usage. Shape identifies residue sets and color identifies populations. Thin lines connect only related positions.
+- **c** Mass matches. A vertical dashed line marks the expectation under no codon effect. Even the short horizontal bar remains visible.
+- **d** Fragment abundance. White and gray encode two expectations. Gold marks the observations, with dots locating values near zero.
+- **e** Template coverage. Short segments tile a common coordinate axis. Shades of blue distinguish pairing classes. A scale bar preserves the length reference.
+- **f** One read. Strand direction is explicit. Monospaced bases align in columns and colored backgrounds stop at the boundaries of the corresponding segments.
+- **g** Successive magnifications. The locus, local sequence, mature RNA and protein each occupy a row. The caption identifies the widened short exons.
+- **h** Three reading frames. Small boxes on the left show each starting offset. Bars on the right give observed-to-expected ratios against a dashed reference line.
 
-## S10　鲨鱼受体、共生菌重复蛋白与小环 DNA
+## S10 Shark receptors, symbiont repeat proteins and small DNA rings
 
-补充材料 · 猜想四至六，PDF 第 52 页。三条水平带分别讲受体、重复识别与环状基因组。基因量、表达量、准确率和组成比例各用适配的图形。
+Supplementary material · Conjectures four to six, PDF page 52. Three horizontal bands cover receptors, recognition by repeat proteins and circular DNA. The plots distinguish gene counts, expression, prediction accuracy and composition.
 
-[S10 · 查看论文第 52 页](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=52)
+[S10 · Open PDF page 52](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena#page=52)
 
-- **a**　受体数量。每行代表物种，细线连接同一物种的多类受体，横轴跨数量级。
-- **b**　表达。保留样本点，用轻微水平错开显示密集区域，零值单列在基线。
-- **c**　蛋白模块。各结构域共享比例尺，重复单元逐格画，图例纵向排列。
-- **d**　推断流程。按筛选、对齐、推断与留出预测排列小图，问号仅用于未知位置。
-- **e**　阳性序列。双色短柱用统一基线给出两组比例。
-- **f**　近缘物种对。与 e 同色同高，纵轴明确统计单位已改变。
-- **g**　残基与碱基。小矩阵印出整数，金色色阶强调局部集中。
-- **h**　留出表现。横向小矩形显示各次划分的范围，避免误读成均值的误差线。
-- **i**　基因保留。三个金色柱按所要求的基因集合排列，完整标签分行写出。
-- **j**　单环组成。按属对齐的百分比堆叠条，金紫灰编码三种基因数目。
+- **a** Receptor counts. Each species occupies a row. A fine line links receptor families within a species across a horizontal scale spanning orders of magnitude.
+- **b** Expression. Individual sample points remain visible through slight horizontal offsets in dense areas. Zeros sit separately on the baseline.
+- **c** Protein modules. Domains share a scale bar. Each repeat occupies one box and the legend runs vertically.
+- **d** Inference workflow. Small diagrams lead from screening and alignment through inference to prediction on held-out data. Question marks appear only at unknown positions.
+- **e** Sequence hits. Short bars in two colors compare group proportions from a common baseline.
+- **f** Pairs of related species. Colors and plot height match panel e. The vertical axis names the new unit of analysis.
+- **g** Residues and bases. The small matrix displays integer percentages. A gold color scale highlights concentrations in particular cells.
+- **h** Held-out performance. Small horizontal rectangles show the range across data splits. Identify this range explicitly to distinguish it from uncertainty in a mean.
+- **i** Gene retention. Three gold bars correspond to the required gene sets. Full labels wrap across lines.
+- **j** Individual ring composition. Percentage bars align by host genus. Gold, purple and gray distinguish three gene-count categories.

@@ -1,52 +1,52 @@
-# 制图参数与例外
+# Design specifications for the paper figures
 
-## 测量依据
+## What the PDF shows
 
-论文 53 个 PDF 页内有 15 个 JPEG 图像对象，均宽 2,000 px，实际放置宽度 459.75 pt，约 162.2 mm、313 ppi。正文五图宽高比分别约 1.07、1.06、1.06、1.06、1.06。补图 S4、S5、S6、S8 较宽，约 1.64、1.41、1.50、1.31。按数据留出实际高度，勿强裁成正方形。
+The 53-page paper contains 15 JPEG images. Each is 2,000 px wide and appears at 459.75 pt in the PDF, equivalent to about 162.2 mm at 313 ppi. The width-to-height ratios of F1–F5 are approximately 1.07, 1.06, 1.06, 1.06 and 1.06. S4, S5, S6 and S8 are wider, with ratios of about 1.64, 1.41, 1.50 and 1.31, respectively. Let the data determine the height. Avoid cropping figures to a square.
 
-图内标签已栅格化。抽样的面板字母 a 墨迹高度约 17–22 px，S2b 的边线常约 1–3 px。下表是按相似字面比例选取的复现值。图内字体名称和设计软件无法由这份 PDF 确认。图下标题与图注可从 PDF 字体对象及变换确认使用 Lora 粗体、常规和斜体，常见字号 9 pt。图题与图内标签不要混成同一字号。
+Labels inside the figures are rasterized. The visible height of the lowercase panel letter **a** measures about 17–22 px in sampled figures. Outlines in S2b are typically 1–3 px thick. The estimates below reproduce similar proportions. The PDF does not identify the fonts inside the figures or the software that produced them. Font objects and text transformations in the PDF establish that the titles and captions below the figures use Lora in bold, regular and italic, typically at 9 pt. Size figure titles separately from internal labels.
 
-| 参数 | 近似原图密度 | 常规投稿起点 |
+| Element | Approximate match to the paper | Starting point for journal submission |
 |---|---|---|
-| 全宽 | 162.2 mm | 按期刊设置，双栏常可从 170–180 mm 起排 |
-| 面板字母 | 7.5–9 pt 粗体小写 | 9–10 pt |
-| 轴题与注释 | 6–6.5 pt | 7–8 pt |
-| 刻度、图例、序列 | 5.5–6 pt | 6.5–7.5 pt |
-| 轮廓、坐标轴 | 0.32–0.50 pt | 0.45–0.65 pt |
-| 数据线与引线 | 0.85–1.1 pt、0.28–0.4 pt | 1–1.3 pt、0.4–0.5 pt |
-| 圆点直径 | 2.5–3.5 pt | 3–4 pt |
-| 面板间的净空 | 2–5 mm 为起点 | 计入轴名和直标后再分配 |
+| Full width | 162.2 mm | Follow the journal’s specifications. For two columns, start around 170–180 mm. |
+| Panel letters | 7.5–9 pt, bold lowercase | 9–10 pt |
+| Axis titles and annotations | 6–6.5 pt | 7–8 pt |
+| Tick labels, legends and sequences | 5.5–6 pt | 6.5–7.5 pt |
+| Outlines and axes | 0.32–0.50 pt | 0.45–0.65 pt |
+| Data lines and leader lines, respectively | 0.85–1.1 pt and 0.28–0.4 pt | 1–1.3 pt and 0.4–0.5 pt |
+| Marker diameter | 2.5–3.5 pt | 3–4 pt |
+| Clear space between panels | Start with 2–5 mm | Adjust after placing axis titles and direct labels. |
 
-英文图内用 Arial、Helvetica 或 Liberation Sans。序列用 Liberation Mono 等等宽字体。中文图内用思源黑体或 Noto Sans CJK SC，图注用思源宋体或 Noto Serif CJK SC。中文与英文混排时检查负号、希腊字母和上下标。做幻灯片时保留图形关系，按投影阅读距离加大字号、减少每页面板，勿把整页论文图直接缩到角落。
+Use Arial, Helvetica or Liberation Sans for figure text and a monospaced face such as Liberation Mono for sequences. Check minus signs, Greek letters, subscripts and superscripts in mixed scripts. For slides, preserve the visual relationships, enlarge text for the viewing distance and spread a full-page figure across fewer panels per slide.
 
-## 颜色按任务选
+## Choose colors by function
 
-在图像内取水平和垂直正负 2 px 位置颜色差小于 4 个通道值的平坦区域，统计常见 RGB。JPEG 压缩、颜色配置和边缘混合会使同色有小幅变化。色值为可复用近似，少量线色为视觉匹配。完整键名见 [palette.json](../assets/palette.json)。
+The palette comes from common RGB values in flat areas of the images. Sampling compared each pixel with pixels 2 px away in both directions along each axis, allowing differences of less than 4 levels per channel. JPEG compression, color profiles and edge blending introduce slight variations. Treat these values as approximations. A few line colors were matched by eye. See [palette.json](../assets/palette.json) for the complete set of keys.
 
-| 视觉任务 | 建议色码 | 参照 |
+| Visual function | Suggested colors | Examples |
 |---|---|---|
-| 背景、字、细边 | #FFFFFF、#151515、#231F20 | 全组 |
-| 普通对象与对照 | #D2D3D5、#C7C8CA、#949599、#58595B | F1、S6 |
-| 重点对象与浅次级对象 | #FBC740、#FDDF96、#FFF1CA | F3、F5、S9 |
-| 原始数据、核酸标识 | #1FA8DF、#69BEE7、#CBEFFB | F1、S1、S2 |
-| 结构相关来源或第二实体 | #C9A1D6、#874F9F | F1、S3 |
-| 模型主次与累积线 | #DA7757、#F4B7A2、#8C301B | F2、F4、S7 |
-| 有含义的局部浅底 | #FCF3EE、#FFFBEF、#F6EEFB | F2 时间段、F3c 目标行、S3b 方法列 |
+| Background, text and fine outlines | #FFFFFF, #151515, #231F20 | Throughout |
+| Other objects and controls | #D2D3D5, #C7C8CA, #949599, #58595B | F1, S6 |
+| Focal objects and lighter secondary features | #FBC740, #FDDF96, #FFF1CA | F3, F5, S9 |
+| Raw data and nucleic acids | #1FA8DF, #69BEE7, #CBEFFB | F1, S1, S2 |
+| Structure-derived data or a second entity | #C9A1D6, #874F9F | F1, S3 |
+| Primary and secondary models, cumulative curves | #DA7757, #F4B7A2, #8C301B | F2, F4, S7 |
+| Subtle shading for a specific region | #FCF3EE, #FFFBEF, #F6EEFB | Time periods in F2, target row in F3c, method column in S3b |
 
-保留局部语义。例如 F1 的金色指加工数据，F3 中同色可指功能结构域。跨图比较同一对象时以稳定身份为先。通道原色、序列惯例和结构置信度色标优先。按多个基准方法比较时允许扩色，见 S3。浅蓝与淡紫靠轮廓、形状和直标区分。长文与浅底用深墨色，避免浅色小字。
+Color meanings depend on context. Gold denotes processed data in F1 and can identify a functional domain in F3. Keep colors consistent when readers follow the same entity across figures. Give priority to original imaging channels, sequence conventions and established scales for structural confidence. Expand the palette for comparisons across many methods, as in S3. Use outlines, shapes and direct labels to distinguish pale blue from lavender. Use dark ink for long text and for labels on pale backgrounds. Avoid small, light-colored text.
 
-## 选图与几何关系
+## Choose a layout and preserve spatial relationships
 
-- **流程和缩放**　先用一条水平基线连接步骤，按内容分配宽度。概览中圈出或着色局部，细斜线接向放大窗的两个角。括号标共同条件。短箭头表方向，普通连线表示对应。F1、S2a、S7j。
-- **数据图**　同类面板尽量共用单位、组序和轴范围。条图从零开始。量级跨度大时改为点图并明确对数标度。零值可另画一行或设置断轴并解释。线末重叠用短折线错开，不移动数据点。真实区间有定义才绘制，估计范围、标准误和 95% 区间分别写清。F2、F4、S7。
-- **矩阵与比较表**　小矩阵加数值，大矩阵保留整体纹理和独立色条。颜色有非线性映射时给实际刻度，缺失值与零分开。辅助表优先横细线，底色只标一列或一行。S3b、S7h、S10g。
-- **基因座与蛋白**　连续线表示骨架，扁平箭头指示基因方向，矩形显示结构域。按坐标成比例时带 bp、kb 或 aa 标尺。示意需写明未按比例，缺口、断轴和人为加宽均说明。基因名按物种惯例斜体，蛋白名称正体。S5、S9。
-- **序列与结构**　一个字符占一格，标链方向、编号和保守位点。比对间隙与未知位点区别显示。结构图尽量使用真实模型，统一视角和结构域色。手绘拓扑仅作示意，勿据其推断构象或结合。F1d、S3g、S5c。
-- **机制图与 GEM**　给反应方向、跨膜转运、区室和关联证据各自的符号。不确定性另加文字。通量、浓度、蛋白量应分别给单位，流量箭头粗细只有在数值映射已定义时才变化。示意与数据共用实体色，预测与实验另外用线型、形状或直标区分。此项是基于 F3a–b 的延伸。
-- **实验图像**　保留原始分辨率和数据关系，标通道、方向、分子量或比例尺。对比组采用一致的全图显示设置，记录处理方式。标出拼接缝、裁剪、泳道重排与复用来源。不可描摹或合成实验结果。F3、S4–S6。
+- **Workflows and magnified views.** Arrange the steps on a horizontal baseline and allocate width according to content. Circle or tint a region in the overview and connect it to two corners of the inset with fine diagonal lines. Brackets group shared conditions, short arrows show direction and plain lines indicate correspondence. See F1, S2a and S7j.
+- **Quantitative plots.** Match units, group order and axis ranges across comparable panels where possible. Start bars at zero. For values spanning orders of magnitude, use a dot plot and label the logarithmic scale. Give zeros a separate row or explain an axis break. Stagger overlapping line labels with short angled leaders while keeping the data points fixed. Draw intervals only when their definition is known. Distinguish ranges of estimates, standard errors and 95% intervals in the caption. See F2, F4 and S7.
+- **Matrices and comparison tables.** Print values in small matrices. Preserve the overall pattern in large matrices and add a separate color bar. Label nonlinear scales with the actual tick values and distinguish missing values from zeros. Use fine horizontal rules in supporting tables and limit shading to one row or column. See S3b, S7h and S10g.
+- **Genomic loci and proteins.** Use a continuous backbone, flat arrows for gene orientation and rectangles for domains. Add a scale bar in bp, kb or aa when distances follow sequence coordinates. Mark unscaled schematics explicitly. Explain gaps, axis breaks and features widened for visibility. Follow species conventions for italic gene names and set protein names upright. See S5 and S9.
+- **Sequences and structures.** Give each character one cell. Mark strand direction, numbering and conserved sites. Distinguish alignment gaps from unknown positions. Use actual structural models where possible, with consistent views and domain colors. Label hand-drawn topology diagrams as schematic. They cannot establish conformation or binding. See F1d, S3g and S5c.
+- **Mechanisms and genome-scale metabolic models (GEMs).** Assign distinct symbols to reaction direction, membrane transport, compartments and evidence of association. State uncertainties in words. Label flux, concentration and protein abundance with their own units. Vary arrow width only when the numerical mapping is defined. Keep entity colors consistent across schematics and data plots. Distinguish predictions from experiments with line styles, shapes or direct labels. This guidance extends the approach in F3a–b.
+- **Experimental images.** Preserve native resolution and the relationships among samples. Label channels, orientation, molecular mass or scale bars as appropriate. Use consistent whole-image display settings across comparison groups and document processing. Identify splice boundaries, crops, reordered lanes and the sources of reused images. Never trace or synthesize experimental results. See F3 and S4–S6.
 
-## 图注和交付
+## Captions and delivery
 
-短结论需限定样本和证据层级。把“图号 + 主张”与分面板说明接成一段，面板字母加粗，最后解释符号、误差条、重复次数、异常比例、重复使用及数据出处。仅在有依据时使用机制性动词。
+Limit the main claim to the samples and strength of evidence shown. Start one paragraph with the figure number and a short claim, then describe each panel using bold panel letters. Finish with symbols, error bars, replicate counts, departures from scale, reused material and data sources. Use verbs that imply a mechanism only when the evidence supports it.
 
-导出原则为可编辑文字 SVG、嵌字 PDF、满足目标分辨率的无损 PNG。PDF 嵌入字体不等同于分析源文件。保存数据、脚本和必要元数据。对跨平台 SVG 另交可核对的 PDF。检查彩色和灰阶阅读、最小字号、错位、图例遮挡和分辨率。期刊有明确要求时以期刊为准。
+Export SVG with editable text, PDF with embedded fonts and lossless PNG at the target resolution. Keep the underlying data, analysis scripts and essential metadata alongside the exports. A PDF with embedded fonts still requires separate analysis files. Supply a reference PDF for checking how an SVG renders across platforms. Inspect color and grayscale legibility, minimum type size, alignment, legend placement and resolution. Follow any specific journal requirements.

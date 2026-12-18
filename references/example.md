@@ -1,7 +1,9 @@
-# 示例数据与图注
+# Example figure and caption
 
-[绘图代码](../scripts/demo.py) 使用固定的公开汇总数据，示范如何把整辑的统计与一个具体问题连接起来。画新图时替换内容、样本、色码绑定和图注。脚本会写入同名的 PDF、PNG 和 SVG 文件，选择新的输出目录以免覆盖旧图。
+Run `python3 scripts/demo.py --out out` from the skill directory. The [example script](../scripts/demo.py) uses fixed aggregate values. It writes `example-en.svg`, `example-en.pdf` and `example-en.png` and stops if any of them already exists.
 
-**图 1　Genome Gazing 中的数据分布与 Ebg 水解证据。** **(a)** 依据 [Yoon 等技术论文](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena) 的研究进程，选取五个统计节点。部分环节略去，数量经原作者约整。**(b–d)** 根据 2026 年 12 月 18 日 [目录](https://conjectures.claude.com/genome-gazing) 的 270 条记录汇总。主题顺序在三图保持一致。矩阵内文字为条目数，色深为该主题内含此标签的比例，多个标签可以共存。散点只标出 18 条正在测试与 4 条获初步实验支持的记录。**(e)** 大肠杆菌基因邻域示意，长度未按比例。虚线表示推测的加工和输入环节，实线表示体外底物转化。**(f)** [第 32 条](https://conjectures.claude.com/genome-gazing/32) 中报告的单次薄层色谱估计区间。矩形表示估计下限与上限，不能解释为置信区间或重复测量的变异度。
+## Suggested caption
 
-分组标签按网站数据类型排列。DNA、RNA 是读段，protein 为蛋白数据库，MS 为质谱，Ribo-seq 为核糖体测序。没有用重复样本补全缺失结果。脚本不依赖在线数据，中文排版需本机有支持汉字的字体。
+**Figure 1. Distribution of evidence across Genome Gazing and a case study of Ebg activity.** **(a)** Five stages in the discovery process reported in the [companion paper](https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena). The authors rounded some counts. Intermediate stages are omitted. **(b–d)** The [catalog](https://conjectures.claude.com/genome-gazing) contained 270 entries on 18 December 2026. All three panels use the same chapter order. **(b)** Bars show entry counts. **(c)** Numbers give the counts of entries carrying each data tag. Color gives the percentage within the chapter. A single entry may have several tags. **(d)** Points show the counts for just two statuses, 18 entries under testing and four with experimental support. **(e)** Schematic of the *Escherichia coli ebg* locus. Gene lengths are illustrative. Dashed arrows denote proposed processing and uptake. The solid arrow denotes a conversion observed in vitro. **(f)** Estimates from one thin-layer chromatography experiment reported in [entry #32](https://conjectures.claude.com/genome-gazing/32). Rectangles show the lower and upper estimates. The experiment provides no replicate-based variance estimate or confidence interval.
+
+DNA and RNA denote reads, protein denotes database records, MS denotes mass spectrometry and Ribo-seq denotes ribosome profiling. When adapting the example, change the values, labels, color mappings, source notes and caption together.
