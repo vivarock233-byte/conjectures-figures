@@ -1,0 +1,10 @@
+{
+  "paper":"#FFFFFF", "ink":"#151515", "outline":"#231F20", "rule":"#B2B3B7",
+  "gray_pale":"#E6E7E9", "context":"#D2D3D5", "control":"#C7C8CA",
+  "gray_mid":"#949599", "gray_dark":"#78797D", "gray_deep":"#58595B",
+  "gold":"#FBC740", "wheat":"#FDDF96", "cream":"#FFF1CA", "wash_gold":"#FFFBEF",
+  "cyan":"#1FA8DF", "sky":"#69BEE7", "ice":"#CBEFFB",
+  "lilac":"#C9A1D6", "plum":"#874F9F", "wash_lilac":"#F6EEFB",
+  "terra":"#DA7757", "peach":"#F4B7A2", "rust":"#8C301B", "wash_terra":"#FCF3EE",
+  "deep_red":"#7A2415", "teal":"#009D94", "green":"#4A9F65"
+}

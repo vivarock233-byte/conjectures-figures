@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="Inter, Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#1F1E1D">
+<title>双状态对照与两项读出 · 可编辑示例</title>
+<desc>示意对象和全部数值均为虚构的排版示例。用自己的内容替换文字、轮廓和坐标。比例图宽 200 单位，横条宽度等于比例乘 200。右图每单位为 25 个画布单位。</desc>
+<defs>
+ <marker id="solid" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4"><path fill="#4D4C48" d="M0 0L8 4L0 8Z"/></marker>
+ <marker id="proposed" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4"><path fill="#B9542C" d="M0 0L8 4L0 8Z"/></marker>
+</defs>
+<rect width="800" height="640" fill="white"/>
+<g id="panel-a">
+ <text x="20" y="27" font-size="21" font-weight="700">a</text>
+ <text x="44" y="27" font-size="19">两种状态下的信号分布与候选解释</text>
+ <g id="legend" font-size="14" fill="#5E5D59">
+  <rect x="604" y="14" width="20" height="14" rx="2" stroke="#4D4C48" fill="#fff"/><text x="631" y="26">观察</text>
+  <rect x="686" y="14" width="20" height="14" rx="2" stroke="#4D4C48" stroke-dasharray="4 3" stroke-width="1.5" fill="#fff"/><text x="713" y="26">推测</text>
+ </g>
+ <g text-anchor="middle">
+  <text x="207" y="80" font-size="17">参照组</text><text x="593" y="80" font-size="17">比较组</text>
+  <path d="M400 60V365" stroke="#D1CFC5" stroke-width=".75"/>
+  <g id="reference">
+   <g stroke="#4D4C48"><rect x="67" y="122" width="280" height="34" rx="17" fill="#F0EEE6"/>
+   <rect x="173" y="113" width="68" height="52" rx="10" fill="#CBD9E5"/>
+   <circle cx="105" cy="139" r="8" fill="#D1CFC5"/><circle cx="309" cy="139" r="8" fill="#D1CFC5"/></g>
+   <text x="207" y="145">状态 A</text>
+   <path d="M207 166V263" stroke="#4D4C48" marker-end="url(#solid)"/>
+   <text x="224" y="221" text-anchor="start" fill="#5E5D59">记录</text>
+   <rect x="132" y="270" width="150" height="48" rx="24" fill="#CBD9E5" stroke="#4D4C48"/>
+   <text x="207" y="300" font-size="16">信号 A</text>
+  </g>
+  <g id="comparison">
+   <g stroke="#4D4C48"><rect x="453" y="122" width="280" height="34" rx="17" fill="#F0EEE6"/>
+   <rect x="559" y="113" width="68" height="52" rx="10" fill="#FADFCE"/>
+   <circle cx="491" cy="139" r="8" fill="#D1CFC5"/><circle cx="695" cy="139" r="8" fill="#D1CFC5"/></g>
+   <text x="593" y="145">状态 B</text>
+   <path d="M593 166V263" stroke="#4D4C48" marker-end="url(#solid)"/>
+   <text x="576" y="221" text-anchor="end" fill="#5E5D59">记录</text>
+   <rect x="518" y="270" width="150" height="48" rx="24" fill="#FADFCE" stroke="#4D4C48"/>
+   <text x="593" y="300" font-size="16">信号 B</text>
+   <rect x="644" y="196" width="105" height="36" rx="18" fill="#F8F0C9" stroke="#B9542C" stroke-dasharray="4 3"/>
+   <text x="696" y="220">候选因素</text>
+   <path d="M696 233V294H672" fill="none" stroke="#B9542C" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#proposed)"/>
+  </g>
+  <text x="207" y="354" fill="#5E5D59">基准状态</text><text x="593" y="354" fill="#5E5D59">候选因素的作用仍待确认</text>
+ </g>
+</g>
+<path d="M20 391H780M400 415V602" stroke="#D1CFC5" stroke-width=".75"/>
+<g id="panel-b">
+ <text x="20" y="433" font-size="21" font-weight="700">b</text><text x="44" y="433" font-size="19">两组的信号检出比例</text>
+ <text x="32" y="481">参照组</text><text x="32" y="531">比较组</text>
+ <rect x="126" y="462" width="50" height="26" fill="#557795" stroke="#4D4C48" stroke-width=".8"/>
+ <rect x="126" y="512" width="150" height="26" fill="#E08057" stroke="#4D4C48" stroke-width=".8"/>
+ <text x="184" y="481">6/24</text><text x="284" y="531">18/24</text>
+ <path d="M126 452V557H326M126 557v5M226 557v5M326 557v5" fill="none" stroke="#4D4C48" stroke-width=".8"/>
+ <g text-anchor="middle" font-size="14"><text x="126" y="580">0</text><text x="226" y="580">50</text><text x="326" y="580">100</text><text x="226" y="604" font-size="15">检出比例（%）</text></g>
+</g>
+<g id="panel-c">
+ <text x="418" y="433" font-size="21" font-weight="700">c</text><text x="442" y="433" font-size="19">各次记录的信号强度</text>
+ <text x="431" y="481">参照组</text><text x="431" y="531">比较组</text>
+ <g fill="#557795" stroke="#4D4C48" stroke-width=".8"><circle cx="545" cy="475" r="6"/><circle cx="570" cy="475" r="6"/><circle cx="595" cy="475" r="6"/></g>
+ <g fill="#E08057" stroke="#4D4C48" stroke-width=".8"><circle cx="620" cy="525" r="6"/><circle cx="645" cy="525" r="6"/><circle cx="695" cy="525" r="6"/></g>
+ <path d="M520 452V557H720M520 557v5M620 557v5M720 557v5" fill="none" stroke="#4D4C48" stroke-width=".8"/>
+ <g text-anchor="middle" font-size="14"><text x="520" y="580">0</text><text x="620" y="580">4</text><text x="720" y="580">8</text><text x="620" y="604" font-size="15">强度（任意单位）</text></g>
+</g>
+<text x="780" y="631" text-anchor="end" fill="#5E5D59" font-size="14">排版示例 · 全部为模拟数值</text>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "paper":"#FFFFFF", "ink":"#1F1E1D", "note":"#5E5D59", "outline":"#4D4C48",
+  "line":"#87867F", "divider":"#D1CFC5", "neutral":"#DEDCD1", "neutral_light":"#F0EEE6", "warm_white":"#FAF9F5",
+  "orange":"#E08057", "orange_light":"#FADFCE", "orange_dark":"#7B3C20",
+  "blue":"#557795", "blue_light":"#CBD9E5", "blue_dark":"#37556E",
+  "yellow":"#F0D174", "yellow_light":"#F8F0C9"
+}
